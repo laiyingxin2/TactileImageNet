@@ -2876,6 +2876,325 @@ html[lang=zh-CN] #pairTitle14{letter-spacing:-.025em;line-height:1.27}
  #numbers12 dl>div:not(:first-child){padding-left:clamp(12px,1.6vw,17px)}
  #numbers12 dd{font-size:clamp(12px,1.55vw,14px)}
 }
+
+/* Five touch questions: keep the unknown field free of captions until it is solved. */
+#challenge .task{min-width:0}
+#challenge #question{font-weight:510;line-height:1.18;margin:.52em 0 .65em}
+#challenge #qNo,#challenge #points{font-variant-numeric:tabular-nums;color:#56585b}
+#challenge #markers button{position:relative}
+#challenge #markers button.checked16:after{position:absolute;content:"";bottom:-7px;left:calc(50% - 6px);width:12px;height:2px;background:#818183}
+#challenge #markers button.solved:after{background:var(--rust12)}
+#challenge #answers button{border:1px solid #e3e3e0;border-radius:3px;background:#f7f7f6;transition:border-color .16s ease;color:var(--ink)}
+#challenge #answers img{transition:transform .25s}
+#challenge #answers button:hover{box-shadow:none;border-color:#b64415}
+#challenge #answers button:focus-visible{outline:2px solid var(--focus13);outline-offset:2px}
+#challenge #answers span{font-size:clamp(13px,1.06vw,17px);font-weight:480}
+#challenge #answers .solvedView span{display:flex;align-items:center;justify-content:center;gap:6px;background:white;padding:9px 3px}
+#challenge #answers .solvedView span svg{width:14px;height:14px}
+#challenge #answers .solvedView{cursor:zoom-in}
+#challenge #response:not(:empty){color:#434448;line-height:1.52;font-size:clamp(14px,1.09vw,17px);margin:16px 0 3px;max-width:49em}
+#review16,#return16{color:#a1370b;letter-spacing:0;white-space:nowrap;align-items:center;display:inline-flex;font:500 14px/1.3 var(--text);text-transform:none;gap:9px;min-height:40px}
+#review16[hidden],#return16[hidden]{display:none!important}
+#review16{align-self:flex-start;margin:0 0 10px}
+#return16{margin-left:auto}
+#review16 svg,#return16 svg{width:16px;height:16px;stroke:currentColor;stroke-width:1.6;fill:none}
+#review16:hover span,#return16:hover span{text-decoration:underline;text-underline-offset:4px}
+#challenge .task>.line:last-child{padding-top:13px;border-top:1px solid var(--rule)}
+#challenge #reveal{min-height:40px}
+#challenge #nextStudy{min-height:42px}
+#challenge #printView span{background:rgba(10,10,12,.78);width:36px;height:36px}
+#modal.unknown16 #getFile{display:none}
+#records7 .eyebrow:has(#return16:not([hidden])){flex-wrap:wrap;row-gap:4px}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){
+ #challenge #answers button:not(.solvedView):hover img{transform:scale(1.47)}
+}
+@media(max-width:900px){
+ #challenge #answers span{font-size:12px}
+ #challenge .task{padding:16px}
+ #challenge #answers{gap:8px}
+ #challenge #answers .solvedView span{gap:4px}
+ #challenge #answers .solvedView span svg{width:11px;height:11px}
+}
+@media(max-width:650px){
+ #challenge .task{padding:14px}
+ #challenge .task>.line:last-child{padding-top:9px}
+ #challenge #answers span{font-size:clamp(11px,3.15vw,14px)}
+ #challenge #question{margin:10px 0 12px}
+ #challenge #response:not(:empty){margin:11px 0 1px;font-size:14px}
+ #challenge #response:empty{margin:7px 0}
+ #review16{margin-bottom:4px}
+ #review16,#return16{font-size:13px;gap:6px}
+ #challenge .sectionhead{margin-bottom:22px}
+ #challenge #markers{width:100%;justify-content:space-between}
+ #challenge #markers button{width:39px;height:39px}
+ #challenge #printView span{right:9px;top:9px}
+ #return16{min-height:34px}
+}
+@media(max-width:375px){
+ #challenge .task{padding-inline:10px}
+ #challenge #nextStudy{padding-inline:12px}
+ #challenge #answers .solvedView span svg{display:none}
+ #challenge #answers{gap:6px}
+ #challenge #markers button{width:36px;height:36px}
+}
+
+
+/* A comparison plate: the original sampled dots or the complete 96 x 128 depth field. */
+#letters .eyebrow b{color:#ff966d}
+#letters .eyebrow b:after{background:currentColor}
+#letters #letterwall,#letters .blocks7,#letters .foot7{max-width:none;width:100%;gap:clamp(9px,1.3vw,20px)}
+#letters .foot7{margin:0 0 17px;border-bottom:1px solid #ffffff38;align-items:stretch;display:flex;flex-wrap:nowrap}
+#letters .foot7 button{display:flex;gap:8px;align-items:center;min-height:46px;font:475 clamp(14px,1.08vw,18px)/1.25 var(--text);color:#c5c6c7;border:none;border-radius:0;padding:0;background:none;position:relative;white-space:nowrap}
+#letters .foot7 button[aria-pressed=true]{color:#fff}
+#letters .foot7 button[aria-pressed=true]:after{position:absolute;content:"";bottom:-1px;height:2px;width:100%;background:var(--rust12)}
+#letters #runLetters7{margin-left:auto;color:#fff}
+#letters .foot7 button:hover,#letters #runLetters7:hover{color:#ffa179}
+#letters .foot7 button svg{width:16px;height:16px}
+#letters #letterwall button{position:relative;border-radius:3px 3px 0 0;display:grid;place-items:center;border:0;background:#1b1c1e;transform:none}
+#letters #letterwall button canvas{display:block;width:65%;height:auto;margin:7% 0 0}
+#letters #letterwall button canvas[hidden]{display:none}
+#letters #letterwall button:before{content:attr(data-id16);position:absolute;left:5.8%;top:6.5%;font:430 clamp(11px,.94vw,15px)/1 var(--mono);color:#ccc}
+#letters .blocks7{margin-top:0}
+#letters .blocks7 button{display:flex;align-items:center;gap:clamp(10px,1.18vw,20px);padding:4% 5%;background:#1b1c1e;border-radius:0 0 3px 3px;border-top:1px solid #ffffff24}
+#letters .blocks7 img{width:25%;height:auto;display:block;border-radius:2px}
+#letters .blocks7 span{position:static;display:flex;flex-direction:row-reverse;flex:1;justify-content:space-between;background:none;padding:0;font:480 clamp(20px,1.85vw,34px)/1.15 var(--text)}
+#letters .blocks7 span svg{height:31px;width:31px;padding:8px;border:1px solid #ffffff4a;border-radius:50%}
+#letters :is(.blocks7,#letterwall) button.lit16{background:#292a2c}
+#letters .blocks7 button.lit16 svg{color:#151515;background:#fff}
+#letters .lens16{display:flex;align-items:center;gap:8px;font:430 clamp(12px,.98vw,16px)/1.4 var(--text);margin:18px 0 0;color:#cecece;flex-wrap:wrap}
+#letters .lens16 i{width:clamp(50px,5.7vw,96px);height:5px;background:linear-gradient(90deg,#1b1c1e,#52616a,#dabca3,#ff844b,#fc5324);border:1px solid #ffffff40}
+#letters .lens16 small{font:430 .94em/1.5 var(--mono);margin-left:auto;color:#cdcdcd}
+#letters .lens16[hidden]{display:none}
+/* Keep affiliations readable without an extra tooltip layer. */
+#team .credit h2{max-width:28em;hyphens:none}
+#team #links16{display:grid;grid-template-columns:1fr 1.06fr;column-gap:clamp(26px,4vw,66px);row-gap:15px;margin-top:clamp(27px,3.1vw,60px)}
+#team #links16 .authors,#team #links16 .aff{margin:0;display:grid;grid-template-columns:1fr 1fr;align-content:start;gap:1px 14px}
+#team #links16 .aff{grid-template-columns:.9fr 1.15fr}
+#team #links16 .head16{font:480 clamp(11px,.92vw,14px)/1.35 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:#545557;border-bottom:1px solid #cfcfcb;padding-bottom:11px;display:flex;align-items:center;gap:10px}
+#team #links16 .head16:before{content:"";background:var(--rust12);width:5px;height:5px}
+#team #links16 [role=button]{cursor:pointer;min-height:42px;padding:8px 0 6px;transition:color .13s;position:relative;display:block}
+#team #links16 .aff [role=button]{padding-left:1.28em}
+#team #links16 .aff sup{position:absolute;top:10px;left:0}
+#team #links16 [role=button].lit16{color:#a03912;text-decoration:underline;text-decoration-thickness:1.5px;text-underline-offset:5px;text-decoration-color:#d65c2e}
+#team #links16 [role=button]:focus-visible{outline:2px solid #bc5022;outline-offset:3px}
+#team .caption{margin-top:16px}
+#team .creditActions14{border-top:1px solid #dededb;padding-top:22px;margin-top:25px}
+#team #cite14{min-width:162px}
+@media(max-width:1120px){
+ #team #links16{grid-template-columns:1fr;row-gap:10px}
+ #team #links16 .head16:nth-child(2){grid-row:3;margin-top:8px}
+ #team #links16 .authors{grid-template-columns:repeat(4,1fr)}
+ #team #links16 .aff{grid-template-columns:repeat(3,1fr)}
+}
+@media(max-width:740px){
+ #letters .foot7{gap:18px;margin-bottom:12px}
+ #letters .foot7 button{font-size:13px;gap:5px}
+ #letters .foot7 .wide16{display:none}
+ #letters #imprint16{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+ #letters #imprint16 :is(.blocks7,#letterwall){display:contents}
+ #letters #letterwall button{grid-column:var(--col16);grid-row:var(--row16)}
+ #letters .blocks7 button{grid-column:var(--col16);grid-row:calc(var(--row16) + 1);margin-top:-12px}
+ #letters #letterwall button canvas{width:76%;margin-top:4%}
+ #letters .blocks7 img{width:32%}
+ #letters .blocks7 span{font-size:18px}
+ #letters .blocks7 span svg{width:28px;height:28px;padding:6px}
+ #letters .lens16{font-size:11px;gap:6px}
+ #team #links16 .authors,#team #links16 .aff{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:12px}
+ #team #links16 .aff span{line-height:1.36;font-size:13px}
+ #team #links16 .aff span:last-child{grid-column:span 2}
+ #team #links16 .head16{padding-bottom:8px}
+ #team #links16 .authors span{font-size:clamp(13px,3.95vw,17px)}
+ #team #links16 [role=button]{min-height:38px}
+ #team .caption{font-size:13px}
+ #team #cite14{min-width:auto}
+ #team .creditActions14{gap:12px 16px}
+}
+@media(max-width:366px){
+ #letters .foot7{gap:10px}
+ #letters .foot7 button{font-size:12px}
+ #team .creditActions14 button,#team .creditActions14 a{font-size:13px}
+ #team .creditActions14 button{padding-inline:13px}
+ #team #links16 .aff span{font-size:12px}
+}
+
+/* Time differences use capture time; the three physical units retain their own scales. */
+#dynamics .sectionhead #peakStory{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:8px clamp(16px,1.5vw,31px);width:auto;max-width:100%;text-wrap:initial;margin:0}
+#delta16{grid-row:span 2;align-self:stretch;display:flex;align-items:center;gap:.16em;font:450 clamp(35px,3.45vw,60px)/1 var(--text);font-variant-numeric:tabular-nums;letter-spacing:-.046em;color:#fff;border-right:1px solid #ffffff3a;padding-right:clamp(17px,1.6vw,31px);white-space:nowrap}
+#delta16 small{font-size:.66em;color:#ff996d}
+#timing16{color:#f4f4f4;font:460 clamp(15px,1.2vw,19px)/1.4 var(--text);letter-spacing:-.016em}
+#peakLinks16{display:flex;align-items:center;gap:10px;font:440 clamp(13px,1vw,16px)/1.42 var(--text);color:#bcbdbf}
+#peakLinks16 button{position:relative;white-space:nowrap;color:#faf9f5;display:flex;align-items:center;gap:6px}
+#peakLinks16 button:before{content:'';position:absolute;inset:-8px -2px}
+#peakLinks16 button[data-peak16=depthPeak]{color:#ff996d}
+#peakLinks16 button span{font:420 .95em/1.3 var(--mono)}
+#peakLinks16 button:is(:hover,:focus-visible){text-decoration:underline;text-underline-offset:4px}
+#dynamics .syncPanel{border-radius:4px;background:#1a1b1d;border:1px solid #ffffff20}
+#dynamics .labData{grid-template-columns:minmax(244px,25%) minmax(0,1fr);align-items:center;gap:4%;margin:21px 0 16px}
+#dynamics .channels{gap:0}
+#dynamics .channels button{display:grid;grid-template-columns:12px 1fr auto;gap:2px 9px;padding:9px 0;line-height:1.28;font-size:clamp(13px,1.02vw,17px);text-align:left;align-items:center}
+#dynamics .channels button+button{border-top:1px solid #ffffff1c}
+#dynamics .channels button i{width:10px;height:10px;grid-row:1/3;align-self:start;margin-top:.28em}
+#dynamics .channels button b{grid-column:3;grid-row:1/3;font-weight:460;letter-spacing:-.02em}
+#dynamics .channels button small{grid-row:2;grid-column:2;color:#bfc0c3;font:400 clamp(11px,.83vw,14px)/1.3 var(--mono);letter-spacing:0}
+#dynamics .channels button:is(:hover,:focus-visible) span{color:#fff;text-decoration:underline;text-underline-offset:4px}
+#dynamics .channels button[aria-pressed=false]{opacity:.77}
+#dynamics .channels button[aria-pressed=false] b{color:#e4e5e6}
+#dynamics #values{font-size:clamp(10.3px,.82vw,15px);color:#c7c8c9;padding-top:10px;border-top:1px solid #ffffff1c;margin:0}
+#dynamics .graphArea{padding-top:21px;--bar16:#ffffff4a}
+#dynamics #ticks{font-size:clamp(11px,.85vw,14px);margin-top:0}
+#dynamics #trace{height:clamp(140px,11vw,190px)}
+#dynamics #scrub{z-index:1}
+#dynamics .graphArea #window16{position:absolute;top:0;left:var(--start16);width:var(--width16);height:100%;pointer-events:none}
+#window16:before{content:'';position:absolute;inset:19px 0 auto;height:6px;border:solid #ffffff77;border-width:1px 1px 0}
+#window16 span{position:absolute;left:50%;transform:translateX(-50%);top:-2px;color:#f3e2d7;font:450 clamp(11px,.88vw,15px)/1.25 var(--mono);letter-spacing:-.015em;white-space:nowrap}
+#dynamics .graphArea[data-pair16="false"] #window16,#dynamics .graphArea[data-pair16="false"] #span16{display:none}
+#dynamics #phaseMarks button{background:#ffffff05;color:#ececed;border:1px solid #ffffff40;border-radius:4px;padding:9px 13px}
+#dynamics #phaseMarks button:is(:hover,:focus-visible){background:#ffffff11;color:#fff}
+#dynamics #phaseMarks button[aria-pressed=true],#dynamics #phaseMarks button[aria-pressed=true] b{background:#f3f3f1;color:#191a1d}
+#dynamics #phaseMarks button[data-event=depthPeak]:before{background:#ff986c}
+#dynamics .timeline{border-color:#ffffff30}
+#dynamics .timeline .row{gap:6px}
+#dynamics .timeline .row button{width:37px;height:37px;flex:none}
+#dynamics .timeline .row .step16{display:grid;place-items:center;color:#fafafa;border:1px solid #ffffff45;border-radius:50%}
+#dynamics .timeline .step16[aria-disabled=true]{opacity:.48}
+#dynamics .timeline .step16:hover{background:#ffffff1c}
+#dynamics .timeline #clock{margin-left:9px;min-width:0;font:440 clamp(12px,.95vw,15px)/1.4 var(--mono)}
+#dynamics .notes{color:#cdced1}
+@media(max-width:1180px){
+ #dynamics #phaseMarks button{font-size:13px;padding:8px 10px;gap:7px}
+ #dynamics .timeline{flex-wrap:wrap}
+ #dynamics .sectionhead h2{min-width:0}
+}
+@media(max-width:1010px){
+ #dynamics #phaseMarks{flex:1 0 100%}
+ #dynamics #phaseMarks button{flex:1;justify-content:center}
+ #dynamics .labData{gap:3%}
+ #dynamics .sectionhead #peakStory{gap:6px 14px}
+ #dynamics #delta16{padding-right:14px}
+}
+@media(max-width:950px){
+ #dynamics .sectionhead{align-items:start;flex-direction:column}
+}
+@media(max-width:740px){
+ #dynamics #peakStory #timing16{font-size:14px}
+ #dynamics .sectionhead #peakStory{gap:4px 12px}
+ #dynamics #delta16{font-size:clamp(28px,7.6vw,39px);padding-right:11px}
+ #peakLinks16{gap:7px;font-size:12px}
+ #peakLinks16 button{gap:4px}
+ #dynamics .labData{margin:9px 0 11px}
+ #dynamics .channels{grid-template-columns:repeat(3,minmax(0,1fr));gap:0}
+ #dynamics .channels button{border:0;grid-template-columns:8px minmax(0,1fr);row-gap:4px;column-gap:4px;align-content:start;font-size:clamp(10.6px,2.75vw,14px);white-space:normal;letter-spacing:-.022em}
+ #dynamics .channels button i{grid-row:1;width:7px;height:7px}
+ #dynamics .channels button b{grid-column:1/-1;grid-row:2;font-size:clamp(14px,3.55vw,18px);margin:0}
+ #dynamics .channels button small{grid-column:1/-1;grid-row:3;font-size:10.7px}
+ #dynamics #values{font-size:11px;padding:7px 0;margin-bottom:11px}
+ #dynamics #trace{height:114px}
+ #dynamics #ticks{font-size:10px;gap:4px}
+ #dynamics .timeline #clock{margin-left:auto;font-size:12px}
+ #dynamics .timeline .row{width:100%;gap:9px}
+ #dynamics #phaseMarks button{padding:8px 0;gap:3px;font-size:clamp(11px,2.75vw,14px)}
+ #dynamics #phaseMarks button b{font-size:clamp(11px,2.85vw,13px)}
+ #dynamics #phaseMarks button[data-event]:before{display:none}
+ #dynamics #phaseMarks button[data-event=depthPeak][aria-pressed=false] b{color:#ffb08c}
+ #dynamics #choices{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));overflow:visible;gap:7px}
+ #dynamics #choices .sample{white-space:normal;min-width:0;font-size:clamp(10px,2.6vw,13px);line-height:1.24;align-self:start}
+ #dynamics #choices .sample img{width:100%}
+}
+@media(max-width:379px){
+ #dynamics #timing16{font-size:13px}
+ #peakLinks16{gap:4px;font-size:11px}
+ #dynamics #peakStory #delta16{font-size:25px;padding-right:8px}
+ #dynamics .sectionhead #peakStory{gap:5px 8px}
+ #dynamics #ticks span:nth-child(even){display:none}
+ #dynamics .channels button{grid-template-rows:2.6em auto auto;align-items:start}
+ #dynamics #choices{gap:4px}
+ #dynamics #values{font-size:10px}
+}
+/* A camera/contact diptych and a rotatable depth field share one frame clock. */
+#right16,#lower16,#toggle16[hidden]{display:none}
+#toggle16{margin-left:auto;flex:none;display:flex;align-items:center;gap:7px;color:#ececec;font:510 13px/1.1 var(--text);padding:9px 14px;border:1px solid #ffffff48;border-radius:40px}
+#toggle16 svg,#reset16 svg{width:16px;height:16px;stroke:currentColor;stroke-width:1.45;fill:none;stroke-linejoin:round;stroke-linecap:round}
+#toggle16[aria-pressed=true]{background:#edece8;color:#101113;border-color:#edece8}
+#toggle16:hover{border-color:#fff}
+#toggle16:not([hidden])+#videoTools15{margin-left:0}
+#modal.three16 #stage16{display:grid;grid-template-columns:min(33%,36dvh) minmax(0,1fr);grid-template-rows:1fr 1fr;border-block:1px solid #ffffff18;isolation:isolate;background:#111213}
+#modal.three16 #preview{grid-area:1/1;min-width:0;min-height:0;aspect-ratio:4/3;align-self:center;border:0}
+#modal.three16 #preview video{min-height:0;width:200%;height:100%;max-width:none;object-fit:fill;margin:0}
+.three16 #preview:after,.three16 #lower16 span{position:absolute;left:11px;top:10px;font:460 12px/1.25 var(--text);padding:4px 9px;border-radius:3px;background:#101114bc;color:white;pointer-events:none}
+.three16 #preview:after{content:'Camera'}
+.three16:lang(zh-CN) #preview:after{content:'相机画面'}
+.three16 #lower16{grid-area:2/1;display:block;position:relative;min-width:0;min-height:0;aspect-ratio:4/3;align-self:center}
+#lower16 canvas{display:block;width:100%;height:100%}
+.three16 #right16{background:#111213;grid-area:1/2/3/3;position:relative;display:flex;justify-content:center;align-items:center;min-width:0;min-height:0}
+#relief16{display:block;position:absolute;width:100%;height:calc(100% - 56px);object-fit:contain;touch-action:none;cursor:grab}
+#relief16:active{cursor:grabbing}
+#relief16:focus-visible{outline:1px solid #fb9364;outline-offset:-4px}
+.hd16,.ft16{position:absolute;left:var(--g14);right:var(--g14);display:flex;align-items:center;justify-content:space-between;pointer-events:none;color:#b9bab9;font-size:13px;line-height:1.3}
+.hd16{top:12px}.ft16{bottom:16px}
+.hd16>span,#read16{font:440 11.5px/1.2 var(--mono);letter-spacing:.08em;text-transform:uppercase}
+.hd16>span{display:flex;align-items:center;gap:10px;color:#edece9}
+.hd16>span:before{content:'';height:6px;width:6px;background:var(--rust12)}
+#reset16{display:flex;align-items:center;gap:7px;pointer-events:auto;min-height:36px;color:#dfdfdf}
+#reset16:hover{color:#ffad89}
+#hint16{display:flex;align-items:center;gap:7px}
+#hint16:before{content:'↔';font-size:16px;line-height:1}
+@media(min-width:761px) and (max-height:720px){
+ #modal.three16 #stage16{grid-template-columns:min(33%,28dvh) minmax(0,1fr)}
+}
+@media(max-width:760px) and (orientation:portrait){
+ #modal.three16 #stage16{grid-template-columns:minmax(0,1fr);grid-template-rows:auto auto}
+ #modal.three16 #preview{width:100%;aspect-ratio:8/3;grid-area:1/1}
+ #modal.three16 #preview video{object-fit:contain;width:100%}
+ #modal.three16 #preview:after,#modal.three16 #lower16{display:none}
+ .three16 #right16{grid-area:2/1;width:100%;height:clamp(160px,min(73vw,calc(91dvh - 37vw - 300px)),350px)}
+ #relief16{height:calc(100% - 46px)}
+}
+@media(max-width:760px),(max-height:520px){
+ #toggle16{gap:5px;padding:8px 10px;font-size:12px}
+ #toggle16 svg{width:14px;height:14px}
+ .hd16{top:3px}.ft16{bottom:7px}.hd16,.ft16{font-size:11.5px}
+ .hd16>span,#read16{font-size:10.5px}
+ #reset16{gap:4px}
+}
+@media(max-width:560px){
+ #modal:has(#toggle16:not([hidden])) #modalTitle{font-size:15px}
+ #modal:has(#toggle16:not([hidden]))>.line{gap:6px}
+ #toggle16{padding:9px}
+ #toggle16 svg{display:none}
+ #modal:has(#toggle16:not([hidden])) #videoTools15{width:28px}
+}
+@media(max-height:520px) and (orientation:landscape){
+ #modal.three16 #stage16{grid-template-columns:min(30%,calc((96dvh - 160px)*.666)) minmax(0,1fr)}
+ #relief16{height:calc(100% - 25px)}
+ .three16 #preview:after,.three16 #lower16 span{display:none}
+}
+@media(max-width:370px){
+ #modal:has(#toggle16:not([hidden])) #modalTitle{font-size:14px}
+ #modal:has(#toggle16:not([hidden])) #closeBtn{width:28px}
+ #modal:has(#toggle16:not([hidden])) #videoTools15{width:25px}
+ #toggle16{padding-inline:8px;font-size:11.5px}
+}
+
+.hd16,.ft16{z-index:1}
+.lensTools16,.frame16,#link16,.lensTools16 button{display:flex;align-items:center;justify-content:center;gap:5px;pointer-events:auto}
+.lensTools16 button{width:34px;height:36px;border-radius:4px;color:#eeefef}
+.lensTools16 button[aria-disabled=true]{opacity:.45}
+.lensTools16 button:is(:hover,:focus-visible){background:#ffffff15}
+#more16 svg,#less16 svg,#link16 svg{width:17px;height:17px;display:block;fill:none;stroke:currentColor;stroke-width:1.55;stroke-linecap:round}
+#reset16{width:auto;min-width:38px;padding:0 6px;margin-left:5px}
+#link16{padding:5px 0 5px 14px;min-height:32px;gap:7px;color:#edece7}
+#link16:hover,#link16.copied16{color:#ff9c77}
+#link16.copied16 svg{stroke-width:2.8}
+#copyURL16{position:absolute;right:0;bottom:36px;width:min(300px,85vw);font-size:14px;background:#212123;color:white;border:1px solid #eee;padding:8px;border-radius:4px}
+.ft16{bottom:8px}
+@media(max-width:760px),(max-height:520px){
+ .ft16{bottom:0}
+ #reset16 span,#link16 span{display:none}
+ #link16{padding:0;width:34px;height:35px}
+ #link16.copied16 span{display:block;position:absolute;bottom:38px;right:0;background:#18191b;padding:6px}
+}
+#right16 .hd16>span,#hint16,#read16{text-shadow:0 1px 4px #0a0b0c}
+
 </style>
 <link rel="canonical" href="https://laiyingxin2.github.io/TactileImageNet/">
 <meta property="og:url" content="https://laiyingxin2.github.io/TactileImageNet/">
@@ -2916,7 +3235,7 @@ html[lang=zh-CN] #pairTitle14{letter-spacing:-.025em;line-height:1.27}
 <p data-cn="在两万多个物体样本上，&#10;同步记录触觉、力与运动。">Touch, force and motion, synchronized<br> across 20,000+ object samples.</p>
 <div id="enter12">
 <a href="#heroAtlas"><span data-cn="探索数据集">Explore dataset</span><svg viewBox="0 0 20 20"><path d="M10 3v14M4 11l6 6 6-6"/></svg></a>
-<button id="play12"><span aria-hidden="true"><svg viewBox="0 0 22 22"><path d="M7 4.5v13L18 11z" fill="currentColor" stroke="none"/></svg></span><span data-cn="播放本次采集">Play recording</span></button>
+<button id="play12"><span aria-hidden="true"><svg viewBox="0 0 22 22"><path d="M7 4.5v13L18 11z" fill="currentColor" stroke="none"/></svg></span><span data-cn="三维回放">Replay in 3D</span></button>
 </div>
 </div>
 <div id="source15">
@@ -2930,7 +3249,7 @@ html[lang=zh-CN] #pairTitle14{letter-spacing:-.025em;line-height:1.27}
 <button id="inspect15" type="button">
 <span class="sourcePlate15"><img width="640" height="480" alt=""><span data-cn="相机画面">Camera</span></span>
 <span class="sourcePlate15"><img width="640" height="480" alt=""><span data-cn="接触深度">Contact depth</span></span>
-<span class="inspectLink15"><span data-cn="在力曲线上查看">Inspect on force curve</span><svg aria-hidden="true" viewBox="0 0 20 20"><path d="M4 16 16 4 M5 4h11v11"/></svg></span>
+<span class="inspectLink15"><span data-cn="查看三维峰值与力曲线">Inspect peak in 3D</span><svg aria-hidden="true" viewBox="0 0 20 20"><path d="M4 16 16 4 M5 4h11v11"/></svg></span>
 </button>
 </div></div>
 <div class="base12">
@@ -2979,7 +3298,7 @@ html[lang=zh-CN] #pairTitle14{letter-spacing:-.025em;line-height:1.27}
 <div class="meta12"><i></i><span data-cn="触觉印迹图谱">Contact atlas</span><button id="compare14" aria-controls="pair14"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h7v16H3zM14 4h7v16h-7z"/></svg><span data-cn="双样本对比">Compare</span></button><button class="share14" title="Copy view link" aria-label="Copy view link"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 15 6-6m-3-3 2-2a4.3 4.3 0 0 1 6 6l-3 3m-5 5-2 2a4.3 4.3 0 0 1-6-6l3-3"/></svg></button></div>
 <h2 data-cn="改变力度，观察印迹。">Vary the load.<br>Read the imprint.</h2>
 <p class="deck11" data-cn="选择一种表面，拖动法向力曲线观察印迹变化。切换到实拍，查看同一时刻的接触。">Choose a surface. Drag along its force curve to see how the imprint changes, or switch to the camera at the same instant.</p>
-<div class="routes11"><button id="watch11"><svg aria-hidden="true" viewBox="0 0 20 20"><path d="M5 3.5v13L16 10z" fill="currentColor" stroke="none"/></svg><span data-cn="回看按压">Watch the press</span></button>
+<div class="routes11"><button id="watch11"><svg aria-hidden="true" viewBox="0 0 20 20"><path d="M5 3.5v13L16 10z" fill="currentColor" stroke="none"/></svg><span data-cn="三维回放">Replay in 3D</span></button>
 <a href="#match"><span data-cn="标准化采集">Capture protocol</span><span aria-hidden="true">↘</span></a>
 </div></div>
 
@@ -3128,19 +3447,19 @@ html[lang=zh-CN] #pairTitle14{letter-spacing:-.025em;line-height:1.27}
   </div>
   <div class="labData">
    <div class="channels">
-    <button data-series="normal"><i></i><span data-cn="法向力 |Fz|">Normal load |Fz|</span><b></b></button>
-    <button data-series="depth"><i></i><span data-cn="最大局部深度">Local max depth</span><b></b></button>
-    <button data-series="tangent"><i></i><span data-cn="切向合力">Tangential force</span><b></b></button>
+    <button data-series="normal"><i></i><span data-cn="法向力 |Fz|">Normal load |Fz|</span><small>0–25 N</small><b></b></button>
+    <button data-series="depth"><i></i><span data-cn="最大局部深度">Local max depth</span><small>0–100%</small><b></b></button>
+    <button data-series="tangent"><i></i><span data-cn="切向合力">Tangential force</span><small>0–2 N</small><b></b></button>
     <div id="values"></div>
    </div>
-   <div class="graphArea">
+   <div class="graphArea"><div id="window16" aria-hidden="true"><span></span></div>
     <svg id="trace" viewBox="0 0 850 153" preserveAspectRatio="none" role="img" aria-label="Recorded force and relative depth"></svg>
     <input type="range" id="scrub" min="0" max="1000" step="1" value="0" aria-label="Scrub recorded time">
     <div id="ticks"></div>
    </div>
   </div>
   <div class="timeline">
-   <div class="row"><button class="round accent" id="toggle" aria-label="Play / pause"><svg aria-hidden="true"><use href="#play"/></svg></button><output class="mono" id="clock"></output></div>
+   <div class="row"><button class="step16" id="backSample16"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 4v12M15 4l-6 6 6 6"/></svg></button><button class="round accent" id="toggle" aria-label="Play / pause"><svg aria-hidden="true"><use href="#play"/></svg></button><button class="step16" id="nextSample16"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M15 4v12M5 4l6 6-6 6"/></svg></button><output class="mono" id="clock" aria-live="off"></output></div>
    <div id="phaseMarks">
     <button data-event="start"><span data-cn="加载">Loading</span><b></b></button>
     <button data-event="depthPeak"><span data-cn="深度峰值">Depth peak</span><b></b></button>
@@ -3149,7 +3468,7 @@ html[lang=zh-CN] #pairTitle14{letter-spacing:-.025em;line-height:1.27}
    </div>
   </div>
  </div>
- <div class="notes"><span data-cn="拖动曲线或点击时间标记。法向载荷取 |Fz|，三轴分量保留正负号。">Drag the plot or select a phase. Normal load is |Fz|; the three sensor axes show signed forces.</span>
+ <div class="notes"><span data-cn="点击图例切换曲线。各曲线按标注量程绘制，阴影标出两次峰值的时间差。">Select a signal to show or hide its curve. Each uses its own scale. Shading marks the time between peaks.</span>
   <details><summary data-cn="读图说明">How to read the signals</summary><p data-cn="时钟显示原始采集时间，每条记录以 6 秒回放。法向载荷取 |Fz|（0–25 N），Fx、Fy、Fz 保留传感器坐标系中的正负号。切向合力为 √(Fx² + Fy²)（0–2 N）。深度取每帧 24 × 32 网格中的最大值，以本段最大值为 100%。加载、卸载标记取法向力幅值首次达到及最后降至本段峰值 10% 以下的回放采样点。">Each six-second replay shows the original recording time. Normal load is the magnitude |Fz| (0–25 N); Fx, Fy and Fz retain their signs. Tangential force is √(Fx² + Fy²) (0–2 N). Depth is the maximum of each 24 × 32 grid relative to that record’s maximum. Loading and release mark the first rise to and final drop below 10% of peak normal load.</p></details></div>
 </div></section>
 <section id="sensors"><div class="wrap section">
@@ -4231,6 +4550,7 @@ html[lang=zh-CN] #pairTitle14{letter-spacing:-.025em;line-height:1.27}
     <h3 id="question"></h3>
     <div id="answers"></div>
     <div id="response" role="status" aria-live="polite"></div>
+    <button type="button" id="review16" hidden aria-controls="records7"><span data-cn="对照触觉与三轴力">Compare touch and force</span><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v14m-6-6 6 6 6-6"/></svg></button>
     <div class="line"><button class="textbtn" id="reveal"><span data-cn="查看答案">Reveal answer</span></button>
     <button class="pill ink" id="nextStudy"><span data-cn="下一题">Next imprint</span><svg aria-hidden="true"><use href="#right"/></svg></button></div>
    </div>
@@ -4238,7 +4558,7 @@ html[lang=zh-CN] #pairTitle14{letter-spacing:-.025em;line-height:1.27}
  
 </div></section>
 <section class="ch7 pale" id="records7"><div class="wrap section">
- <div class="eyebrow"><b>09</b><span data-cn="多模态记录">Multimodal records</span></div>
+ <div class="eyebrow"><b>09</b><span data-cn="多模态记录">Multimodal records</span><button type="button" id="return16" hidden aria-controls="challenge"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 17V3M4 9l6-6 6 6"/></svg><span></span></button></div>
  <div class="line sectionhead"><h2 data-cn="一次接触，七种视图。">One contact, seven views.</h2><p data-cn="把触觉图与同一次接触的其他六种视图逐一对照。切换物体时保留当前视图。力曲线记录加载阶段的三轴分量，Fz 为负表示受压。">Pair the tactile field with any of six other views, then switch objects to compare. Force plots show signed components during loading. Negative Fz indicates compression.</p></div>
 <div class="matrix7"><div class="row7 topline7"><span data-cn="物体">Object</span><span data-cn="物体深度">Object depth</span><span data-cn="交互实拍">Camera</span><span data-cn="触觉">Touch</span><span data-cn="三轴力">Force (XYZ)</span><span data-cn="探头轨迹">Probe path</span><span data-cn="三维模型">3D model</span></div><div class="row7"><h3 data-cn="玩具车">Toy car</h3><button class="col7 object7" data-cell7="assets/studies3/car-object.png" data-name="Toy car · Object" data-zh="玩具车 · 物体"><img loading="lazy" src="assets/studies3/car-object.png" alt="Toy car · Object"><span data-cn="物体">Object</span></button>
 <button class="col7 depth7" data-cell7="assets/ed7/0-depth.png" data-name="Toy car · Object depth" data-zh="玩具车 · 物体深度"><img loading="lazy" src="assets/ed7/0-depth.png" alt="Toy car · Object depth"><span data-cn="物体深度">Object depth</span></button>
@@ -4280,8 +4600,8 @@ html[lang=zh-CN] #pairTitle14{letter-spacing:-.025em;line-height:1.27}
 <section class="ch7 black7" id="letters"><div class="wrap section">
  <div class="eyebrow"><b>10</b><span data-cn="字母印迹">Letter imprints</span></div>
  <div class="line sectionhead"><h2 data-cn="用触觉阅读。">Reading by touch.</h2><p data-cn="能从印迹辨认出这四个字母吗？每枚印迹取自法向力峰值帧。点击字母，回看这次按压。">Can you recognize the four letters from their imprints? Each map shows the frame of peak normal force. Select a letter to replay its press.</p></div>
-<div id="letterwall"></div><div class="foot7"><span data-cn="字母块按压 · 相机视角">Block presses · Camera view</span><button class="btn7" id="runLetters7"><svg aria-hidden="true"><use href="#play"/></svg><span data-cn="连续播放四次按压">Play four presses</span></button></div><div class="blocks7"><button data-letter7="assets/letters/block-a.mp4" aria-label="Letter A"><img loading="lazy" src="assets/archive/block-a.jpg" alt=""><span><svg aria-hidden="true"><use href="#play"/></svg>A</span></button><button data-letter7="assets/letters/block-c.mp4" aria-label="Letter C"><img loading="lazy" src="assets/archive/block-c.jpg" alt=""><span><svg aria-hidden="true"><use href="#play"/></svg>C</span></button><button data-letter7="assets/letters/block-i.mp4" aria-label="Letter I"><img loading="lazy" src="assets/archive/block-i.jpg" alt=""><span><svg aria-hidden="true"><use href="#play"/></svg>I</span></button><button data-letter7="assets/letters/block-l.mp4" aria-label="Letter L"><img loading="lazy" src="assets/archive/block-l.jpg" alt=""><span><svg aria-hidden="true"><use href="#play"/></svg>L</span></button></div>
-</div></section>
+<div id="letterwall"></div><div class="foot7"><button type="button" id="dotLetter16" aria-controls="letterwall" aria-pressed="true" data-cn="点阵图">Dot map</button><button type="button" id="mapLetter16" aria-controls="letterwall" aria-pressed="false" data-cn="深度图">Depth map</button><button class="btn7" id="runLetters7"><svg aria-hidden="true"><use href="#play"/></svg><span data-cn="连续播放">Play all</span></button></div><div class="blocks7"><button data-letter7="assets/letters/block-a.mp4" aria-label="Letter A"><img loading="lazy" src="assets/archive/block-a.jpg" alt=""><span><svg aria-hidden="true"><use href="#play"/></svg>A</span></button><button data-letter7="assets/letters/block-c.mp4" aria-label="Letter C"><img loading="lazy" src="assets/archive/block-c.jpg" alt=""><span><svg aria-hidden="true"><use href="#play"/></svg>C</span></button><button data-letter7="assets/letters/block-i.mp4" aria-label="Letter I"><img loading="lazy" src="assets/archive/block-i.jpg" alt=""><span><svg aria-hidden="true"><use href="#play"/></svg>I</span></button><button data-letter7="assets/letters/block-l.mp4" aria-label="Letter L"><img loading="lazy" src="assets/archive/block-l.jpg" alt=""><span><svg aria-hidden="true"><use href="#play"/></svg>L</span></button></div>
+<div class="lens16" hidden><span data-cn="相对深度">Relative depth</span><span data-cn="低">Low</span><i></i><span data-cn="高">High</span><small>96 × 128</small></div></div></section>
 <section id="team" class="wrap section">
 <div class="eyebrow"><b>11</b><span data-cn="论文和作者">Paper &amp; authors</span></div>
 <div class="credit line"><h2>TactileImageNet: A Large-Scale Omnimodal Dataset for Tactile Representation Learning</h2>
@@ -4296,8 +4616,17 @@ html[lang=zh-CN] #pairTitle14{letter-spacing:-.025em;line-height:1.27}
 </svg><span>TactileImageNet</span></a>
 <a class="textbtn" href="#top"><span data-cn="回到顶部">Back to top</span> ↑</a></footer>
 <dialog id="drawer14" aria-labelledby="title14"><div class="contents14"><div class="illustration14" aria-hidden="true"><strong>TactileImageNet</strong><span id="mark14"></span></div><div class="toc14"><h2 id="title14" data-cn="全部章节">Contents</h2><button id="close14" aria-label="Close contents"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg></button><div id="chapters14"><a href="#heroAtlas"><span>A</span><b data-cn="触觉印迹图谱">Contact atlas</b></a><a href="#story11"><span>B</span><b data-cn="采集原理">Design principles</b></a><a href="#impression"><span>00</span><b data-cn="按压回放">Press replay</b></a><a href="#standard"><span>01</span><b data-cn="标准化采集">Standardized capture</b></a><a href="#dynamics"><span>02</span><b data-cn="动态分析">Signal dynamics</b></a><a href="#sensors"><span>03</span><b data-cn="触觉传感器">Tactile sensors</b></a><a href="#collection"><span>04</span><b data-cn="采集素材库">Recording gallery</b></a><a href="#evidence"><span>05</span><b data-cn="实验结果">Results</b></a><a href="#fieldNotes"><span>06</span><b data-cn="接触研究">Contact studies</b></a><a href="#objects"><span>07</span><b data-cn="物体形状图谱">Object geometry</b></a><a href="#challenge"><span>08</span><b data-cn="凭触觉猜物">Guess by touch</b></a><a href="#records7"><span>09</span><b data-cn="多模态记录">Aligned records</b></a><a href="#letters"><span>10</span><b data-cn="字母印迹">Letter imprints</b></a><a href="#team"><span>11</span><b data-cn="论文和作者">Paper &amp; authors</b></a></div></div></div></dialog>
-<dialog aria-labelledby="modalTitle" id="modal"><div class="line"><h3 id="modalTitle"></h3><button id="videoTools15" class="round" aria-pressed="false"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 8h4m4 0h10M3 16h10m4 0h4"/><circle cx="9" cy="8" r="2"/><circle cx="15" cy="16" r="2"/></svg></button><button class="round" aria-label="Close" id="closeBtn"><svg aria-hidden="true"><use href="#close"/></svg></button></div>
+<dialog aria-labelledby="modalTitle" id="modal"><div class="line"><h3 id="modalTitle"></h3><button id="toggle16" aria-pressed="false" hidden><svg aria-hidden="true" viewBox="0 0 20 20"><path d="M10 1 18 5.5v9L10 19l-8-4.5v-9zM2 5.5l8 4.6 8-4.6M10 10v9"/></svg><span data-cn="三维视图">3D view</span></button><button id="videoTools15" class="round" aria-pressed="false"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 8h4m4 0h10M3 16h10m4 0h4"/><circle cx="9" cy="8" r="2"/><circle cx="15" cy="16" r="2"/></svg></button><button class="round" aria-label="Close" id="closeBtn"><svg aria-hidden="true"><use href="#close"/></svg></button></div>
+<div id="stage16">
 <div id="preview"></div>
+<div id="lower16"><canvas width="640" height="480" aria-hidden="true"></canvas><span data-cn="接触深度">Contact depth</span></div>
+<div id="right16">
+ <div class="hd16"><span data-cn="相对深度">Relative depth</span><div class="lensTools16"><button id="less16" aria-label="Zoom out"><svg viewBox="0 0 20 20"><path d="M4 10h12"/></svg></button><button id="more16" aria-label="Zoom in"><svg viewBox="0 0 20 20"><path d="M4 10h12M10 4v12"/></svg></button><button id="reset16"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 3v5h5M3.4 7.6A7 7 0 1 1 3 12"/></svg><span data-cn="复位">Reset</span></button></div></div>
+ <canvas id="relief16" tabindex="0" aria-describedby="hint16" width="820" height="490"></canvas>
+ <div class="ft16"><span id="hint16" data-cn="拖动以旋转">Drag to rotate</span><div class="frame16"><span id="read16"></span><input id="copyURL16" readonly hidden aria-label="Frame URL"><button id="link16"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9.3 14.7 5.4-5.4m-4.2-1.8 2.9-3a4.3 4.3 0 0 1 6.1 6.1l-3 2.9m-3 3-2.9 3a4.3 4.3 0 0 1-6.1-6.1l3-2.9"/></svg><span data-cn="复制帧链接">Copy frame link</span></button></div></div>
+</div>
+</div>
+
 <div id="track15" hidden>
 <div class="reading15">
 <button id="start15" aria-controls="preview"></button>
@@ -4396,6 +4725,208 @@ function offer(link,url,name,short=false){
 }
 // Full media viewer: individual clips, paired variants and continuous lists.
 // Match only movies whose encoded frame table was checked against the trace.
+
+// Each display texel is the rounded mean of one 2 x 2 cell in the 96 x 72 contact record.
+// Depth is scaled once for the entire clip. No force is inferred from these heights.
+const texture16=new Map(),pending16=new Map();
+function registerRelief16(id,encoded){
+ const raw=atob(encoded),series=raw13[id];
+ if(!series||series[0].length*1728!==raw.length)throw Error('Invalid depth texture length');
+ const bytes=new Uint8Array(raw.length);let high=1;
+ for(let i=0;i<raw.length;i++){bytes[i]=raw.charCodeAt(i);high=Math.max(bytes[i],high)}
+ texture16.set(id,{bytes,high})
+}
+function fetchRelief16(id){
+ if(texture16.has(id))return Promise.resolve(texture16.get(id));
+ if(pending16.has(id))return pending16.get(id);
+ const op=new Promise((resolve,reject)=>{
+  const tag=document.createElement('script');
+  const done=()=>{tag.remove();pending16.delete(id);if(!texture16.has(id))reject(Error('Unavailable texture'));else resolve(texture16.get(id))};
+  tag.onload=tag.onerror=done;tag.src=local('assets/ed16/'+id+'.js');document.head.append(tag)
+ });
+ pending16.set(id,op);return op
+}
+const replay16=(()=>{
+ const board=$('#relief16'),ctx=board.getContext('2d',{alpha:false}),thumb=$('#lower16 canvas'),dc=thumb.getContext('2d'),toggle=$('#toggle16'),reset=$('#reset16'),label=$('#hint16'),read=$('#read16');
+ const W=board.width,H=board.height,img=ctx.createImageData(W,H),px=new Uint32Array(img.data.buffer),BG=0xff131211;
+ const cw=193,tmp=new Float32Array(36*cw),field=new Float32Array(146*cw),vivid=new Uint32Array(512);
+ for(let i=0;i<512;i++){
+  const a=i/511,r=Math.min(255,28+a*288),g=Math.min(255,30+a*241),b=Math.min(255,34+205*a);
+  vivid[i]=0xff000000|(b<<16)|(g<<8)|r
+ }
+ function interp(a,b,c,d,t){return b+.5*t*((c-a)+t*(2*a-5*b+4*c-d+t*(3*(b-c)+d-a)))}
+ let frame=0,last=-1,video=null,key='',depth=null,want=false,drag=null,yaw=-.64,tilt=.64,zoom=1,request=0,generation=0;
+ function prepare(j){
+  if(j===last)return;
+  last=j;
+  const raw=depth.bytes,offset=j*1728;
+  for(let y=0;y<36;y++)for(let x=0;x<189;x++){
+   const i=x>>2,at=offset+y*48+i,t=(x%4)/4;
+   tmp[y*cw+x]=interp(raw[at-(i>0?1:0)],raw[at],raw[at+(i<47?1:0)],raw[at+Math.min(2,47-i)],t)/depth.high
+  }
+  for(let y=0;y<141;y++){
+   const k=y>>2,t=y%4/4,i=Math.max(k-1,0)*cw,l=Math.min(k+1,35)*cw,m=Math.min(k+2,35)*cw;
+   for(let x=0;x<189;x++){
+    const z=interp(tmp[i+x],tmp[k*cw+x],tmp[l+x],tmp[m+x],t);
+    field[y*cw+x]=z<0?0:z>1?1:z
+   }
+  }
+ }
+ function draw(){
+  request=0;
+  if(!depth||!want||!video||!dialog.open)return;
+  prepare(frame);
+  const C=Math.cos(yaw),S=Math.sin(yaw),si=Math.sin(tilt),co=Math.cos(tilt);
+  const ht=14.2*co,sc=zoom*Math.min(W*.968/59,H*.935/(si*58+ht));
+  const center=H*.51+sc*ht*.45;
+  px.fill(BG);
+  // Front to back column rasterization with occlusion, diffuse light and equal-height contours.
+  for(let X=0;X<W;X++){
+   const u=(X-W*.5)/sc,xc=C*u+23.5,yc=-S*u+17.5;
+   let limit=H,oldZ=0,oldV=0,oldLum=0,oldY=0,seen=false;
+   for(let v=30;v>=-30;v-=.19){
+    const a=xc+S*v,b=yc+C*v;if(a<.27||a>46.73||b<.27||b>34.73){if(seen)break;continue}
+    const ix=(a*4)|0,iy=(b*4)|0,k=ix+iy*cw,p=a*4-ix,q=b*4-iy;
+    const r=field[k],s=field[k+1],t=field[k+cw],z1=field[k+cw+1];
+    const z=(r*(1-p)+s*p)*(1-q)+(t*(1-p)+z1*p)*q;
+    const Y=center+sc*(si*v-ht*z),ceil=Math.ceil(Y);
+    const dx=((s-r)*(1-q)+(z1-t)*q)*56.8,dy=((t-r)*(1-p)+(z1-s)*p)*56.8;
+    const du=C*dx-S*dy,dv=S*dx+C*dy,N=1/Math.sqrt(1+du*du+dv*dv);
+    const shade=(.54*du+.48*dv+.68)*N;
+    const facing=Math.min(1,Math.abs((si-co*dv)*N)),rim=(1-facing)*(1-facing);
+    const lum=.19+.43*Math.max(0,shade)+.44*rim+.21*z;
+    if(!seen){
+     limit=Math.min(H,Math.ceil(center+sc*si*v));
+     for(let y=Math.max(0,ceil);y<limit;y++)px[y*W+X]=vivid[65];
+     limit=Math.min(limit,ceil);seen=true
+    }else if(ceil<limit){
+     for(let y=Math.max(0,ceil);y<limit;y++){
+      const f=Math.max(0,Math.min(1,(y-Y)/Math.max(.001,oldY-Y)));
+      const h=z+(oldZ-z)*f,V=v+(oldV-v)*f,aa=xc+S*V,bb=yc+C*V;
+      const level=h*28,ring=level-Math.floor(level);
+      const ridge=1-.47*Math.max(0,1-5*Math.min(ring,1-ring))*Math.min(1,h*15);
+      const ab=aa/3,bc=bb/3,tx=Math.abs(ab-Math.round(ab)),ty=Math.abs(bc-Math.round(bc));
+      const lines=Math.max(0,1-29*Math.min(tx,ty));
+      const g=Math.min(1,h*12),brightness=(lum+(oldLum-lum)*f)*ridge*(.28+.72*g)+(.146-.22*g)*lines;
+      px[y*W+X]=vivid[Math.max(0,Math.min(511,brightness*510))|0]
+     }limit=ceil
+    }
+    oldY=Y;oldZ=z;oldLum=lum;oldV=v
+   }
+  }
+  ctx.putImageData(img,0,0);
+  board.dataset.frame=frame;board.dataset.clip=key;
+  read.textContent=String(frame+1).padStart(3,'0')+' / '+String(raw13[key][0].length).padStart(3,'0')
+ }
+ function repaint(){if(!request)request=requestAnimationFrame(draw)}
+ function pair(){
+  if(want&&video?.readyState>=2&&!video.seeking&&dialog.classList.contains('three16')){
+   const w=video.videoWidth/2,h=video.videoHeight;
+   if(w&&h)dc.drawImage(video,w,0,w,h,0,0,640,480)
+  }
+ }
+ function resize(z){
+  zoom=Math.max(.7,Math.min(2.25,z));
+  board.dataset.zoom=zoom.toFixed(2);
+  $('#less16').setAttribute('aria-disabled',zoom===.7);$('#more16').setAttribute('aria-disabled',zoom===2.25);repaint()
+ }
+ function pose(){yaw=-.64;tilt=.64;resize(1)}
+ $('#more16').onclick=()=>resize(zoom*1.2);$('#less16').onclick=()=>resize(zoom/1.2);
+ $('#more16').title=$('#more16').ariaLabel=T('Zoom in','放大');
+ $('#less16').title=$('#less16').ariaLabel=T('Zoom out','缩小');
+ const share=$('#link16'),copy=$('#copyURL16'),shareText=$('#link16 span');
+ const actionName=T('Copy frame link','复制帧链接');
+ let feedback;
+ share.ariaLabel=share.title=actionName;
+ share.onclick=async()=>{
+  if(!video||!depth)return;
+  video.pause();
+  const selected=key,j=frame,clip=video;
+  const u=new URL('https://laiyingxin2.github.io/TactileImageNet/');
+  if(cn)u.searchParams.set('lang','zh');
+  u.searchParams.set('press',selected);u.searchParams.set('frame',j+1);
+  clearTimeout(feedback);copy.hidden=true;
+  try{await navigator.clipboard.writeText(u.href);
+   if(clip!==video)return;
+   shareText.textContent=T('Copied','已复制');share.classList.add('copied16');
+   feedback=setTimeout(()=>{shareText.textContent=actionName;share.classList.remove('copied16')},1850)
+  }catch(e){
+   if(clip!==video)return;
+   copy.value=u.href;copy.hidden=false;copy.select();copy.focus()
+  }
+ };
+ copy.onblur=()=>copy.hidden=true;
+ function cancel(){
+  generation++;cancelAnimationFrame(request);request=0;drag=null;pointers.clear();pinch=0;copy.hidden=true;clearTimeout(feedback);shareText.textContent=actionName;share.classList.remove("copied16");
+  dialog.classList.remove('three16');toggle.hidden=true;video=null;depth=null;last=-1;
+  delete board.dataset.clip;delete board.dataset.frame;
+  read.textContent='';dc.clearRect(0,0,640,480);ctx.clearRect(0,0,W,H)
+ }
+ function update(on){
+  const token=++generation;
+  want=on;toggle.setAttribute('aria-pressed',on);
+  toggle.title=toggle.ariaLabel=T(on?'Return to recording':'Show interactive depth surface',on?'返回原始录像':'查看交互式三维表面');
+  dialog.classList.toggle('three16',on);
+  $('#modalTitle').textContent=on?title.split(' · ')[0]:title;
+  if(!on){depth=null;last=-1;return}
+  if(video.controls)$('#videoTools15').click();
+  label.textContent=T('Loading depth…','正在加载深度…');
+  pair();fetchRelief16(key).then(data=>{
+   if(token!==generation||!dialog.open)return;
+   depth=data;last=-1;label.textContent=T('Drag to rotate','拖动以旋转');draw();pair()
+  }).catch(()=>{
+   if(token===generation){update(false);toggle.title=T('Depth unavailable · retry','深度未加载，点击重试')}
+  })
+ }
+ let title;
+ function attach(v,path,on){
+  cancel();
+  if(v.tagName!=='VIDEO'||!path.startsWith('assets/ed10/')||!path.endsWith('.mp4'))return;
+  key=path.slice(12,-4);if(!Object.hasOwn(raw13,key))return;
+  video=v;frame=0;toggle.hidden=false;title=$('#modalTitle').textContent;
+  board.ariaLabel=T('Interactive relative depth. Arrow keys to rotate. Home to reset.','相对深度视图，按方向键旋转，Home 复位。');
+  pose();
+  v.addEventListener('loadeddata',pair);v.addEventListener('seeked',pair);
+  v.addEventListener('error',()=>{if(v===video)cancel()});
+  update(on)
+ }
+ toggle.onclick=()=>{if(video){enable16=!want;update(enable16)}};
+ reset.onclick=pose;
+ const pointers=new Map();let pinch=0,baseZoom=1;
+ const gap=()=>{const [p,q]=pointers.values();return Math.hypot(p[0]-q[0],p[1]-q[1])};
+ board.onpointerdown=e=>{
+  if(e.button!==0||pointers.size>=2)return;
+  board.setPointerCapture(e.pointerId);pointers.set(e.pointerId,[e.clientX,e.clientY]);
+  if(pointers.size===2){pinch=gap();baseZoom=zoom;drag=null}
+  else drag=[e.clientX,e.clientY,yaw,tilt]
+ };
+ board.onpointermove=e=>{
+  if(!pointers.has(e.pointerId))return;
+  pointers.set(e.pointerId,[e.clientX,e.clientY]);
+  if(pointers.size===2){if(pinch)resize(baseZoom*gap()/pinch);return}
+  if(!drag)return;
+  yaw=drag[2]+(e.clientX-drag[0])*4.8/board.clientWidth;
+  tilt=Math.max(.22,Math.min(1.42,drag[3]+(drag[1]-e.clientY)*2/board.clientHeight));repaint()
+ };
+ board.onpointerup=board.onpointercancel=board.onlostpointercapture=e=>{
+  if(!pointers.delete(e.pointerId))return;
+  pinch=0;drag=pointers.size?[...pointers.values().next().value,yaw,tilt]:null
+ };
+ board.onkeydown=e=>{
+  if(e.key==='Home'||e.key==='0')pose();
+  else if(e.key==='+'||e.key==='=')resize(zoom*1.2);
+  else if(e.key==='-')resize(zoom/1.2);
+  else if(e.key==='ArrowLeft'||e.key==='ArrowRight')yaw+=e.key==='ArrowLeft'?-.19:.19;
+  else if(e.key==='ArrowUp'||e.key==='ArrowDown')tilt=Math.max(.22,Math.min(1.42,tilt+(e.key==='ArrowUp'?.12:-.12)));
+  else return;
+  e.preventDefault();e.stopPropagation();repaint()
+ };
+ dialog.addEventListener('close',()=>{if(!dialog.open)cancel()});
+ return {attach,tick:j=>{if(video){frame=j;if(want){pair();if(depth){cancelAnimationFrame(request);draw()}}}},native:()=>{if(video&&want){enable16=false;update(false)}}}
+})();
+let enable16=false;
+
+
 const linked15=new Map();
 const atSample15=(i,paused=true)=>({time:(i+.25)/30,paused,gain:1,mute:true,speed:1});
 const track15=(()=>{
@@ -4437,12 +4968,12 @@ const track15=(()=>{
   }
   mode();
   startBtn.onclick=()=>v.paused?safePlay(v):v.pause();
-  transport.onclick=()=>native(!v.controls);
+  transport.onclick=()=>{if(!v.controls)replay16.native();native(!v.controls)};
   let frame=-1,req=0;
   const index=s=>Math.max(0,Math.min(end,Math.floor(s*30+.0001)));
   function paint(j){
    if(j===frame)return;
-   frame=j;box.dataset.frame=j;slider.value=Math.round(x(j)*10000);
+   frame=j;box.dataset.frame=j;replay16.tick(j);slider.value=Math.round(x(j)*10000);
    const value=f[j].toFixed(2)+' N',sec=t[j].toFixed(2)+' s';
    $('#force15').textContent=value;$('#elapsed15').textContent=sec;
    slider.setAttribute('aria-valuetext',sec+' · '+value);
@@ -4493,7 +5024,8 @@ const track15=(()=>{
  return {bind}
 })();
 let queue=[],pos=0,auto=false,preferPair=true;
-function show(list,index=0,autoplay=false,start=null){
+function show(list,index=0,autoplay=false,start=null,relief=false){
+ enable16=relief;
  queue=list;pos=index;auto=autoplay;preferPair=true;
  if(!dialog.open)dialog.showModal();refresh();present(start);
 }
@@ -4509,7 +5041,7 @@ function present(resume13=null){
   node.playsInline=true;node.muted=true;node.controls=true;node.setAttribute('aria-label',item.title);
   node.onended=()=>{if(auto&&pos+1<queue.length&&dialog.open)advance(1)};
  }
- $('#preview video')?.pause();node.src=url;$('#preview').replaceChildren(node);track15.bind(node,item.depth||item.url,resume13);
+ $('#preview video')?.pause();node.src=url;$('#preview').replaceChildren(node);replay16.attach(node,path,enable16);track15.bind(node,item.depth||item.url,resume13);
  if(!item.still){
   if(resume13){
    node.muted=resume13.mute;node.volume=resume13.gain;node.playbackRate=resume13.speed;
@@ -4872,6 +5404,8 @@ const maxReadout=(j,i)=>[25,100,2][j];
 function mark(frame){
  const r=records[selected],k=Math.max(0,Math.min(143,frame));
  if(lastFrame===k)return;lastFrame=k;
+ $('#backSample16').setAttribute('aria-disabled',k===0);
+ $('#nextSample16').setAttribute('aria-disabled',k===143);
  const f=r.time[k]/r.time[143];
  $('#clock').textContent=r.time[k].toFixed(2)+' / '+r.time[143].toFixed(2)+' s';
  $('#values').textContent=r.force[k].map((v,j)=>'F'+'xyz'[j]+' '+(Math.abs(v)<.005?0:v).toFixed(2)).join('   ')+' N';
@@ -4886,8 +5420,24 @@ function mark(frame){
  $$('#phaseMarks button').forEach(b=>b.setAttribute('aria-pressed',kinematics[selected][b.dataset.event]===k));
  paintSilk($('#kinetic'),field(selected,k),yawById[selected],.5,selected)
 }
+
+function refreshPair16(){
+ const graph=$('#dynamics .graphArea');
+ graph.dataset.pair16=String($$('#dynamics .channels button[aria-pressed=true]').filter(b=>b.dataset.series!=='tangent').length===2);
+ const active=$$('#dynamics .channels button[aria-pressed=true]');
+ $('#trace').setAttribute('aria-label',T('Visible signals: ','当前显示信号：')+active.map(b=>b.querySelector('span').textContent+' '+b.querySelector('small').textContent).join(', '));
+ active.forEach(b=>b.setAttribute('aria-disabled',active.length===1));
+ $$('#dynamics .channels button[aria-pressed=false]').forEach(b=>b.removeAttribute('aria-disabled'))
+}
+for(const [i,id] of ['backSample16','nextSample16'].entries()){
+ const btn=document.getElementById(id),delta=i?1:-1;
+ btn.ariaLabel=btn.title=i?T('Next replay frame','下一回放帧'):T('Previous replay frame','上一回放帧');
+ btn.onclick=()=>{pair.pause();seek(Math.max(0,Math.min(143,lastFrame+delta)))}
+}
+
 function chart(r){
- let graph='',d=kinematics[selected];
+ const d=kinematics[selected],pos16=i=>850*r.time[i]/r.time[143],xD16=pos16(d.depthPeak),xF16=pos16(d.peak);
+ let graph='<g id="span16"><rect x="'+Math.min(xD16,xF16)+'" y="0" width="'+Math.abs(xD16-xF16)+'" height="140" fill="#ff986c" fill-opacity=".105"/><path d="M'+xD16+' 0V140" stroke="#ff986c" stroke-opacity=".65" stroke-dasharray="2 3"/><path d="M'+xF16+' 0V140" stroke="#faf9f5" stroke-opacity=".65" stroke-dasharray="2 3"/></g>';
  for(let j=0;j<=4;j++)graph+='<path d="M0 '+(14+31.5*j)+'H850" stroke="#ded4c2" opacity=".22" stroke-dasharray="4 5"/>';
  const colors=['#faf9f5','#ff986c','#91c4ec'];
  lines.forEach((label,j)=>{
@@ -4897,7 +5447,7 @@ function chart(r){
   graph+='<g id="line'+j+'" opacity="'+(on?1:0)+'"><path d="'+path+'" fill="none" stroke="'+colors[j]+'" stroke-width="2.6" vector-effect="non-scaling-stroke" stroke-linejoin="round"/><circle id="dot'+j+'" r="5.5" fill="'+colors[j]+'" stroke="#1d1c18" stroke-width="2"/></g>';
   b.onclick=()=>{const show=b.getAttribute('aria-pressed')!=='true';
    if(!show&&$$('.channels button[aria-pressed=true]').length===1)return;
-   b.setAttribute('aria-pressed',show);$('#line'+j).setAttribute('opacity',show?1:0)
+   b.setAttribute('aria-pressed',show);$('#line'+j).setAttribute('opacity',show?1:0);refreshPair16()
   }
  });
  $('#trace').innerHTML=graph+'<line id="cursor" y1="1" y2="148" stroke="#eeeae3" stroke-width="1.4" stroke-dasharray="5 3"/>';
@@ -4906,9 +5456,35 @@ function chart(r){
  $$('#phaseMarks button').sort((a,b)=>d[a.dataset.event]-d[b.dataset.event]).forEach(b=>{
   const idx=d[b.dataset.event];b.querySelector('b').textContent=r.time[idx].toFixed(2)+' s';b.onclick=()=>{pair.pause();seek(idx)};phases.append(b)
  });
- let a=r.time[d.depthPeak],b=d.peakS,gap=Math.abs(a-b).toFixed(2);
- $('#peakStory').innerHTML=T('For this sample, local depth peaks at <em>'+a.toFixed(2)+'&nbsp;s</em> and normal force at <b>'+b.toFixed(2)+'&nbsp;s</b>, '+gap+' s apart.',
- '这次按压'+rNames[selected]+'时，局部深度在 <em>'+a.toFixed(2)+' 秒</em>达到最大，法向力在 <b>'+b.toFixed(2)+' 秒</b>达到峰值。两者相差 '+gap+' 秒。')
+
+ const a=r.time[d.depthPeak],b=r.time[d.peak],gap=Math.abs(a-b).toFixed(2),first=a<=b;
+ const plot16=$('#dynamics .graphArea');
+ const ratio16=t=>100*t/r.time[143]+'%';
+ plot16.style.setProperty('--start16',ratio16(Math.min(a,b)));
+ plot16.style.setProperty('--width16',ratio16(Math.abs(a-b)));
+ $('#window16 span').textContent='Δ '+gap+' s';
+ const story16=$('#peakStory');
+ const words16=first?T('Depth peaks first','局部深度先达峰值'):T('Force peaks first','法向力先达峰值');
+ story16.innerHTML='<span id="delta16">'+gap+'<small>s</small></span><span id="timing16"></span><span id="peakLinks16"></span>';
+ $('#timing16').textContent=subject(selected)+T(' · ',' · ')+words16;
+ const keys16=first?['depthPeak','peak']:['peak','depthPeak'];
+ for(const event of keys16){
+  const depth=event==='depthPeak',name=depth?T('Depth','深度'):T('Force','法向力'),sec=r.time[d[event]].toFixed(2)+' s';
+  const link=document.createElement('button');link.type='button';link.dataset.peak16=event;
+  link.setAttribute('aria-label',T('Go to '+name.toLowerCase()+' peak, ','定位'+name+'峰值，')+sec);
+  link.innerHTML=name+'<span>'+sec+'</span>';
+  link.onclick=()=>{
+   const field=$('[data-series='+(depth?'depth':'normal')+']');
+   if(field.getAttribute('aria-pressed')!=='true')field.click();
+   document.querySelector('#phaseMarks [data-event='+event+']').click();
+   const el=$('.syncPanel');
+   el.scrollIntoView({block:el.clientHeight<innerHeight-84?'center':'end',behavior:reduce?'instant':'smooth'})
+  };
+  if(event===keys16[1])$('#peakLinks16').append('→');
+  $('#peakLinks16').append(link)
+ }
+ refreshPair16()
+
 }
 function choose(i,start){
  selected=i;const r=records[i],dir='assets/records/'+r.id+'/',n=start??r.refFrame;
@@ -5124,30 +5700,79 @@ if(tabs.length){
 }
 })();
 
+;let challengeState16;
 ;(()=>{
 const cases=window.studyCases, test=[3,2,1,0,4], options=[[0,3,1],[2,4,3],[3,0,1],[4,0,2],[4,1,2]];
 const names=i=>T(cases[i].name,cases[i].cn),steps=$('#markers'),res=$('#response'),answers=$('#answers');
 let turn=0, replies=[];
-test.forEach((n,i)=>{let btn=document.createElement('button');btn.onclick=()=>visit(i);btn.textContent=zero(i+1);steps.append(btn)});
+
+const jump16=$('#review16'),return16=$('#return16'),reviewLabel16=$('#return16 span');
+function showQuestion16(n,focus=false){
+ return16.hidden=true;visit(n);
+ if(focus)steps.children[n].focus({preventScroll:true})
+}
+function toZone16(zone,focus){
+ zone.scrollIntoView({block:'start',behavior:reduce?'instant':'smooth'});
+ focus?.focus({preventScroll:true})
+}
+jump16.onclick=()=>{
+ if(replies[turn]===undefined)return;
+ const subject=$('[data-subject15="'+test[turn]+'"]');
+ subject.click();$('[data-channel15="4"]').click();
+ return16.hidden=false;
+ toZone16($('#records7'),return16)
+};
+return16.onclick=()=>{
+ return16.hidden=true;
+ toZone16($('#challenge'),jump16)
+};
+steps.setAttribute('role','group');
+steps.setAttribute('aria-label',T('Select an imprint','切换触觉题'));
+steps.onkeydown=e=>{
+ if(e.ctrlKey||e.metaKey||e.altKey)return;
+ const i=[...steps.children].indexOf(e.target);if(i<0)return;
+ const j={ArrowLeft:i-1,ArrowRight:i+1,Home:0,End:test.length-1}[e.key];
+ if(j===undefined)return;
+ e.preventDefault();showQuestion16(mod(j,test.length),true)
+};
+answers.onkeydown=e=>{
+ if(e.ctrlKey||e.metaKey||e.altKey||!['ArrowLeft','ArrowRight'].includes(e.key))return;
+ const i=[...answers.children].indexOf(e.target);if(i<0)return;
+ e.preventDefault();answers.children[mod(i+(e.key==='ArrowRight'?1:-1),3)].focus()
+};
+dialog.addEventListener('close',()=>dialog.classList.remove('unknown16'));
+const snapshot16=()=>({turn,replies:[...replies],back:!return16.hidden});
+challengeState16={save:snapshot16,load:s=>{
+ if(!s||!Number.isInteger(s.turn)||s.turn<0||s.turn>=test.length||!Array.isArray(s.replies))return;
+ if(!s.turn&&!s.replies.length)return;
+ replies=s.replies.slice(0,test.length).map((v,i)=>v===-1||options[i].includes(v)?v:undefined);
+ visit(s.turn);return16.hidden=!(s.back&&replies[turn]!==undefined)
+}};
+
+test.forEach((n,i)=>{let btn=document.createElement('button');btn.onclick=()=>showQuestion16(i);btn.textContent=zero(i+1);steps.append(btn)});
 function visit(i){
  turn=i;
  const k=test[i],m=cases[k],done=replies[i]!==undefined,good=replies[i]===k;
- $$('#markers button').forEach((b,n)=>{b.setAttribute('aria-pressed',n===i);b.classList.toggle('solved',replies[n]===test[n])});
+ $$('#markers button').forEach((b,n)=>{b.setAttribute('aria-pressed',n===i);const checked=replies[n]!==undefined,solved=replies[n]===test[n];
+  b.classList.toggle('solved',solved);b.classList.toggle('checked16',checked);
+  b.ariaLabel=T('Imprint ','第 ')+zero(n+1)+T('',' 题')+(checked?(solved?T(', correct','，答对'):T(', reviewed','，已查看')):'')});
  $('#qNo').textContent=zero(i+1)+' / 05';$('#points').textContent=T('Correct: ','答对 ')+test.filter((a,b)=>replies[b]===a).length+' / 5';
  $('#question').textContent=done?(good?T('Exactly. ','答对了，是'):T('It was ','答案是'))+names(k):T('Choose the object.','选出与印迹匹配的物体。');
+ jump16.hidden=!done;return16.hidden=true;
+ reviewLabel16.textContent=T('Back to imprint ','返回第 ')+zero(i+1)+T('',' 题');
  const pic=$('#mysteryImage');pic.src=local(m.contact);pic.alt=T('Tactile observation','触觉观测');
- $('#printView').onclick=()=>show([{url:m.contact,title:pic.alt,still:true}]);
+ $('#printView').onclick=()=>{dialog.classList.toggle('unknown16',!done);show([{url:m.contact,title:pic.alt,still:true}])};
  answers.replaceChildren();res.textContent='';
  if(!done){
   options[i].forEach(n=>{
    const b=document.createElement('button');
    b.innerHTML='<img src="'+local(cases[n].shape)+'" alt=""><span>'+names(n)+'</span>';
-   b.onclick=()=>{replies[i]=n;visit(i)};
+   b.onclick=e=>{replies[i]=n;visit(i);if(!e.detail)jump16.focus({preventScroll:true})};
    answers.append(b)
   })
  }else{
   const photos=['object','camera','shape'].map((type,j)=>({url:m[type],title:T(['Object','Contact','3D scan'][j],['物体照','接触实拍','三维渲染'][j]),still:true}));
-  photos.forEach((item,j)=>{let b=document.createElement('button');b.className='solvedView';b.innerHTML='<img src="'+local(item.url)+'" alt=""><span>'+item.title+'</span>';b.onclick=()=>show(photos,j);answers.append(b)});
+  photos.forEach((item,j)=>{let b=document.createElement('button');b.className='solvedView';b.innerHTML='<img src="'+local(item.url)+'" alt=""><span>'+item.title+icon('expand')+'</span>';b.onclick=()=>show(photos,j);answers.append(b)});
   res.textContent=T([
    'A small isolated spot sits above a longer contact along the lower edge.',
    'A blue center breaks up the ring of orange contact.',
@@ -5161,7 +5786,10 @@ function visit(i){
  $('#reveal span').textContent=done?T('Start over','重新挑战'):T('Reveal answer','查看答案');
  $('#nextStudy span').textContent=i===4?T('Back to first','回到首题'):T('Next imprint','下一题');
  $('#reveal').onclick=()=>{if(done){replies=[];visit(0)}else{replies[i]=-1;visit(i)}};
- $('#nextStudy').onclick=()=>visit((i+1)%5)
+ $('#nextStudy').onclick=()=>{
+  visit((i+1)%5);
+  if($('#printView').getBoundingClientRect().top<45)$('#challenge .guessGrid').scrollIntoView({block:'start',behavior:reduce?'instant':'smooth'})
+ }
 }
 near13($('#challenge'),()=>{if(!$('#mysteryImage').getAttribute('src'))visit(0)})
 })();
@@ -5345,6 +5973,76 @@ $('#printBack').onclick=()=>scrollPrints(-1);$('#printNext').onclick=()=>scrollP
  const blocks=$$('[data-letter7]').map(b=>({url:b.dataset.letter7,title:T('Letter ','字母 ')+b.textContent.trim()}));
  $$('[data-letter7]').forEach((b,i)=>b.onclick=()=>show(blocks,i,true));
  $('#runLetters7').onclick=()=>show(blocks,0,true);
+;(()=>{
+ const wall=$('#letterwall'),row=$('#letters .blocks7'),foot=$('#letters .foot7');
+ const deck=document.createElement('div');deck.id='imprint16';
+ row.before(deck);deck.append(wall,row);
+ const dots=$$('#letterwall button'),cams=$$('#letters [data-letter7]');
+ const depth=$('#mapLetter16'),marks=$('#dotLetter16'),legend=$('#letters .lens16');
+ const palette=[[27,28,30],[82,97,106],[218,188,163],[255,132,75],[252,83,36]];
+ function field(c,letter){
+  c.width=96;c.height=128;
+  const g=c.getContext('2d'),buf=g.createImageData(96,128),s=atob(window.pressMarks[letter]);
+  for(let y=0;y<128;y++)for(let x=0;x<96;x++){
+   const v=s.charCodeAt(x*128+127-y)*4/255,a=Math.min(3,Math.floor(v)),t=v-a,i=4*(x+y*96);
+   for(let k=0;k<3;k++)buf.data[i+k]=palette[a][k]*(1-t)+palette[a+1][k]*t;
+   buf.data[i+3]=255
+  }
+  g.putImageData(buf,0,0)
+ }
+ dots.forEach((button,i)=>{
+  const letter='ACIL'[i],camera=cams[i];
+  button.dataset.id16=zero(i+1);
+  const both=[button,camera];
+  function highlight(on){both.forEach(b=>b.classList.toggle('lit16',on))}
+  both.forEach(b=>{
+   b.style.setProperty('--row16',i<2?1:3);b.style.setProperty('--col16',i%2+1);
+   b.setAttribute('aria-label',T('Replay letter '+letter+' press','回看字母 '+letter+' 的按压'));
+   b.onpointerenter=b.onfocus=()=>highlight(true);b.onpointerleave=b.onblur=()=>highlight(false)
+  })
+ });
+ function switch16(showDepth){
+  depth.setAttribute('aria-pressed',showDepth);marks.setAttribute('aria-pressed',!showDepth);
+  legend.hidden=!showDepth;
+  dots.forEach((b,i)=>{
+   const first=b.firstElementChild;
+   if(showDepth&&!first.nextElementSibling){
+    const c=document.createElement('canvas');field(c,'ACIL'[i]);b.append(c)
+   }
+   first.hidden=showDepth;if(first.nextElementSibling)first.nextElementSibling.hidden=!showDepth
+  })
+ }
+ marks.onclick=()=>switch16(false);depth.onclick=()=>switch16(true);
+ const team=$('#team'),names=$('#team .authors'),orgs=$('#team .aff'),list=document.createElement('div');
+ list.id='links16';names.before(list);
+ for(const title of [T('Authors','作者'),T('Affiliations','作者单位')]){
+  const label=document.createElement('div');label.className='head16';label.textContent=title;list.append(label)
+ }
+ list.append(names,orgs);
+ const items=[...names.children,...orgs.children],numbers=b=>b.querySelector('sup').textContent.match(/\d+/g);
+ let saved=null;
+ function active(b){
+  for(const el of items){
+   const on=b&&(b===el||el.parentElement!==b.parentElement&&numbers(el).some(k=>numbers(b).includes(k)));
+   el.classList.toggle('lit16',!!on);el.setAttribute('aria-pressed',el===saved)
+  }
+ }
+ for(const b of items){
+  const related=items.filter(e=>e.parentElement!==b.parentElement&&numbers(e).some(k=>numbers(b).includes(k)));
+  const name=e=>e.textContent.replace(e.querySelector('sup').textContent,'').trim();
+  b.title=related.map(name).join(' · ');b.setAttribute('aria-label',name(b)+' · '+b.title);
+  b.tabIndex=0;b.setAttribute('role','button');b.setAttribute('aria-pressed','false');
+  b.onfocus=()=>active(b);b.onblur=()=>active(saved);
+  b.onpointerenter=e=>{if(e.pointerType==='mouse')active(b)};
+  b.onpointerleave=e=>{if(e.pointerType==='mouse')active(saved)};
+  b.onclick=()=>{saved=b===saved?null:b;active(saved)};
+  b.onkeydown=e=>{
+   if([' ','Enter'].includes(e.key)){e.preventDefault();b.click()}
+   if(e.key==='Escape'){saved=null;active(null)}
+  }
+ }
+})();
+
  const traces=[[89,[0.0,0.1613747,0.1392321,0.0318198,0.0257727,0.0775269,0.0602558,0.2072818,0.02093,0.087667,0.2279136,0.0358417,0.1019239,0.1487135,0.038407,0.1300312,0.1279664,0.092389,0.0672487,0.0256453,0.6509601,0.835518,2.6695368,3.782444,4.1585256,6.0960268,6.6539466,7.1474107,7.7754895,7.99289,8.1528292,8.4090981,8.6271086,8.8471407,9.0936435,9.2740062,9.7798317,9.9270462,10.0958937,10.3449858,10.9860045,10.9858893,11.4818172,11.5621117,11.5454598,11.6701817,11.9811228,12.4323379,12.4360215,12.8905895,13.1772791,13.3126932,13.6390955,13.7472237,13.9094282,14.3784241,14.5555874,14.5735429,14.8505209,15.4837687,15.6595238,16.0112489,15.9792458,16.1483172,16.2594423,16.2781404,16.270564,16.4743512,16.9740939,17.3097024,17.4822394,17.3134277,17.5463828,17.8187747,18.2646585,18.2843241,18.6506304,18.531247,18.9721474,19.5635047,19.9957907,19.860319,20.0126514,20.1553726,20.273107,20.3530947,20.0933264,19.9581538,20.3833941,20.6335454,20.6159707,20.3271086,19.6409887,18.4507975,13.5669862,10.4943812,6.155171,4.5580035,2.6731063,1.4844586,0.0774508,0.0074622,0.1325013,0.0855783,0.0105092,0.088659],[0.0,0.0615052,0.1056855,0.1949494,0.2603784,0.3015128,0.3592066,0.3948365,0.4592586,0.4956722,0.5588505,0.5949431,0.6589041,0.6958281,0.7590162,0.8023026,0.8593611,0.895326,0.9594116,0.9958934,1.0609799,1.0960108,1.2000985,1.2597718,1.3029539,1.3951869,1.4589438,1.503237,1.5959031,1.6597122,1.6958802,1.7597218,1.7956568,1.8601014,1.8985392,1.9591414,2.0602288,2.0950274,2.1617808,2.1972845,2.2597556,2.3005158,2.3604332,2.396351,2.461323,2.5035174,2.5955855,2.6608018,2.707197,2.795911,2.8602693,2.89574,3.001892,3.059687,3.0962604,3.1586413,3.1968263,3.259438,3.2994762,3.3592217,3.396401,3.4603135,3.4964899,3.5952391,3.6598893,3.6970558,3.7605859,3.796101,3.8618101,3.9599188,3.9963813,4.0591682,4.1079486,4.1950621,4.2590576,4.2951363,4.3592519,4.3952258,4.4621122,4.4988213,4.5593476,4.602598,4.6605166,4.6959402,4.7951198,4.8654022,4.9284895,4.9957988,5.0595015,5.0978059,5.1602576,5.2016562,5.2594029,5.2954079,5.3588685,5.4019957,5.4597513,5.4964003,5.559502,5.5968623,5.6957352,5.7597639,5.7970262,5.8960914,5.9598122,5.9961698]],[83,[0.0,0.0251545,0.020986,0.229654,0.026261,0.0608128,0.0585979,0.0611523,0.1927987,0.1422802,0.044821,0.0991232,0.1203188,0.0959427,0.1220046,0.0251008,0.0508411,0.1357367,0.0010496,0.2206864,0.0198453,0.0866283,0.1556633,0.0407974,0.3865292,0.088526,0.2847824,0.1823139,0.9103329,1.1033219,1.658795,2.4361694,2.7961142,3.5169219,4.2011999,4.901934,5.347638,5.5554054,6.2820813,6.1955003,6.7396724,7.0755023,7.6044302,7.9705038,8.2401796,8.9587034,9.4302357,10.417193,10.8419186,11.3522398,11.5787108,11.9559881,12.3135255,12.6690881,13.0982273,13.7126759,13.7647318,14.4294461,15.0019481,15.2472943,15.6285029,16.0881335,16.7770231,16.9010076,17.416765,17.6216971,18.4358534,19.1599504,19.136287,19.9358958,19.9896092,20.2636955,20.5652753,20.6661643,20.7291547,20.8168461,20.7214934,20.830964,20.9510318,20.8015409,20.8163688,20.9524199,20.7892434,20.9550877,20.6280591,20.2156368,19.0255042,13.0149026,9.9462257,4.6564122,3.449191,0.70986,0.2465261,0.0227904,0.0354558,0.1646788,0.0663838,0.1125051,0.0016109,0.1343457,0.3049986,0.1036627,0.1868029],[0.0,0.0623091,0.100335,0.1664291,0.1988382,0.2309539,0.2619607,0.3011118,0.3303437,0.362815,0.3985593,0.4324786,0.4638743,0.499747,0.5316943,0.6305788,0.663183,0.6992005,0.7323473,0.7648478,0.8317738,0.8623075,0.8989303,0.9690595,1.0302645,1.0641073,1.1300612,1.164287,1.2306824,1.2988961,1.3311383,1.3997234,1.4345919,1.4988965,1.5623058,1.6011217,1.6622461,1.7014128,1.7640249,1.8011193,1.8325755,1.8995004,1.9628719,2.0310702,2.0630054,2.1304887,2.1639329,2.2305288,2.2679698,2.3321354,2.3673329,2.4324471,2.4672959,2.5335486,2.5677248,2.6299205,2.6664573,2.7679383,2.8331417,2.8679277,2.9307267,2.9678859,3.0308993,3.0678696,3.1318393,3.1691902,3.2705148,3.3335604,3.3665216,3.4665696,3.5303234,3.5682824,3.6301607,3.6686746,3.7322295,3.7668184,3.8322609,3.8665466,3.9303463,3.9677635,4.0308441,4.0669802,4.1308146,4.1667227,4.2676369,4.3311464,4.3690682,4.4365208,4.4669396,4.5338778,4.5710011,4.6322466,4.6670605,4.731738,4.7733552,4.8311104,4.8669798,4.9378111,4.9713767,5.033675,5.0670173,5.1308382,5.166383]],[108,[0.0,0.0819962,0.0158457,0.1245986,0.012262,0.0089473,0.0060313,0.116858,0.0686883,0.0712301,0.1048759,0.0726628,0.1391593,0.2127099,0.0327831,0.0473895,0.0736497,0.1839819,0.000367,0.1094823,0.1395732,0.128225,0.0245558,0.0527272,0.0265779,0.0052725,0.0289502,0.0294451,0.0859315,0.6462954,0.5229853,0.7090477,1.8043755,3.0778681,4.1914542,4.9394532,5.2698595,6.0882472,6.2670699,6.6338403,7.1040926,7.3073903,7.5574447,8.1765879,8.1851378,8.6534704,8.8554561,8.6576216,9.0877403,9.1117927,9.6328101,9.775675,10.1897806,10.341324,10.3675784,10.6125993,11.1683231,11.2280132,11.444721,11.5856037,11.3354415,11.8047123,12.1278556,12.2397444,12.6204739,12.9907836,13.1680701,13.2486403,13.9974555,14.4602094,14.3390546,14.9840664,15.1093909,15.3527833,16.1062109,16.0613957,16.409338,16.525971,16.4603473,16.759116,17.1415613,16.8924251,17.2610288,17.1513055,17.6297948,17.8313373,17.8864083,18.2156648,18.0648285,18.4221392,18.7071836,19.0495744,19.0260592,19.3071552,19.6917822,19.5966888,20.0416985,19.9988004,20.0833256,20.1486534,20.4270033,20.3663795,20.5328763,20.73689,20.7616405,21.2254547,21.3621173,21.3209082,21.431406,19.4301125,16.5254348,10.831359,7.46687,3.1204036,0.0206247,0.0554842,0.023435,0.0841105,0.0069843,0.0367966,0.0079627,0.121346,0.1683587,0.0138133,0.0294036],[0.0,0.0990979,0.1328553,0.2064173,0.2656122,0.3000938,0.3342686,0.3694895,0.4345558,0.4672568,0.4994566,0.533609,0.5658128,0.5968224,0.6664003,0.7696383,0.798485,0.8659918,0.9043149,0.9971111,1.0341637,1.0654913,1.13318,1.198219,1.2332121,1.3006264,1.3673178,1.3998619,1.4677277,1.5670182,1.6026659,1.7002341,1.7654314,1.8332984,1.9001722,1.9975859,2.0333517,2.0986247,2.134735,2.1977219,2.2680369,2.3340981,2.3667652,2.4360209,2.4987662,2.5670463,2.6366895,2.6972207,2.7658103,2.8345757,2.8723168,2.8997903,2.9983042,3.0342848,3.0992125,3.135323,3.1986475,3.2688741,3.3330817,3.3995453,3.4333061,3.4972485,3.5349777,3.6023167,3.7031499,3.7662996,3.8033477,3.9030586,4.0039619,4.0663243,4.1012504,4.2024288,4.2653232,4.3030929,4.3670459,4.4041659,4.4676463,4.5068137,4.5654519,4.6023558,4.6670539,4.7026967,4.7661739,4.801509,4.9019734,4.9655177,5.0016436,5.0674506,5.1034822,5.1671579,5.2019212,5.2660014,5.3013722,5.402987,5.4654269,5.5088466,5.6015102,5.6649933,5.7097466,5.7670874,5.8054244,5.8662786,5.9038476,5.966238,6.0019707,6.103469,6.1672904,6.2055076,6.3013945,6.366579,6.4017333,6.4658036,6.5049737,6.5709988,6.665354,6.7064878,6.7668946,6.8033342,6.8663353,6.9042734,7.0016424,7.064738,7.1034194,7.2007724,7.2668137]],[100,[0.0,0.0797444,0.0793032,0.1159217,0.00452,0.0188276,0.0532663,0.0173721,0.1291882,0.4562259,0.357249,1.0046926,1.144736,1.7739359,2.3630055,3.1223381,3.9273008,4.8978978,5.3094768,5.5915035,5.7914147,6.530218,7.0101321,7.2688765,7.8609048,8.0720293,8.5927275,9.0565048,9.8796898,9.9063106,10.1507794,10.5113897,11.1246791,11.3597846,11.6740489,11.7856606,11.8931833,12.0109074,12.48296,12.5176736,12.8204942,13.0966858,13.0027849,13.2485087,13.4480865,13.8188642,13.9192281,13.710396,14.1167141,14.0727281,13.9603566,14.0966831,14.3555593,14.3847763,14.5592989,14.6641425,14.9149431,15.1511666,15.4113956,15.5239471,15.683002,15.8471649,15.8990959,16.0830259,16.0646108,16.2301652,16.1342928,16.2697851,16.3931452,16.3265997,16.4312646,16.3284367,16.463719,16.6499364,16.4618015,16.6018288,16.4750186,16.6237455,16.9825662,17.2569338,17.4521623,17.4509636,17.7939432,18.0791595,18.5029182,18.5572127,18.7244135,18.829074,18.9927594,18.9147165,19.2669098,19.239227,19.3330889,19.6213344,19.7350804,19.9082769,20.049098,20.2012164,20.3617977,20.4087252,20.4738013,20.3187109,20.2156692,20.3221561,20.3992736,20.3733513,20.3006987,19.7088624,18.8507383,13.6247481,10.0008659,4.9954055,2.8462586,0.3356659,0.0028438,0.0031043,0.2587842,0.0200959,0.1220445,0.0364533,0.1402851],[0.0,0.0630125,0.1003207,0.1627276,0.198653,0.2626965,0.2984269,0.3629528,0.3989847,0.4633201,0.5009454,0.5627896,0.5983012,0.6626574,0.698519,0.7626095,0.7987806,0.8627818,0.9093997,0.9631325,0.9995167,1.0622032,1.1652929,1.1993485,1.2632793,1.3058143,1.3636218,1.4058116,1.463624,1.5013126,1.5632496,1.5994411,1.664773,1.6999788,1.7636379,1.7988975,1.8633849,1.9032652,1.9988079,2.062524,2.1017211,2.1630959,2.2072985,2.3000696,2.3627722,2.3994086,2.4630144,2.5023953,2.5630965,2.5986315,2.6629368,2.6992963,2.7624601,2.7983958,2.8656067,2.9038199,2.9642789,2.9990011,3.0983429,3.1622085,3.2038326,3.2634854,3.3038059,3.3636072,3.4624781,3.4996947,3.5650443,3.6002145,3.6632749,3.6986202,3.7628493,3.7984338,3.8650821,3.910484,3.9642823,4.0021933,4.0622633,4.1016456,4.163781,4.1987872,4.2638194,4.3006037,4.3649091,4.4032373,4.463365,4.5003959,4.5628815,4.59949,4.6631679,4.701858,4.7631827,4.7983338,4.862898,4.8994912,4.9637156,5.0002584,5.0642412,5.0989363,5.163797,5.1994297,5.2659441,5.298887,5.3634759,5.4029749,5.4994652,5.5635498,5.5994509,5.6636393,5.7029829,5.7623195,5.7993099,5.8636324,5.8998597,5.9626274,5.9987307,6.0626568,6.0982657,6.1626225,6.1987432,6.2627828,6.2983646]],[114,[0.0,0.1019525,0.0783183,0.0069077,0.0452333,0.11518,0.1623838,0.0478851,0.0802721,0.0005074,0.0811218,0.0773863,0.0529745,0.1441634,0.0155682,0.0379885,0.1728404,0.0071262,0.0604878,0.2045719,0.0929828,0.3548976,0.579017,1.0832622,0.9575392,1.3282428,1.600339,2.162562,2.7485715,2.9932335,3.3125955,3.2397202,3.3802471,3.2695889,3.4683849,3.3032245,3.7147225,3.4574161,3.6244873,3.6262775,3.7378709,3.7325411,3.5865714,3.8489075,4.0875796,4.1204636,4.2122467,4.1495323,4.1384702,4.2397316,4.1721463,4.2777804,4.182856,4.1581891,4.1276877,4.1686638,4.1617315,4.2775918,4.2662438,4.2492713,4.2097448,4.3886168,4.1750208,4.0907456,4.4005313,4.7245533,4.8082547,4.6808061,4.805906,4.9439487,4.7828352,4.6519271,4.5732849,4.4748824,4.6088032,4.4410904,3.0341641,2.8628249,1.6930431,1.9965892,1.3386378,1.489433,1.2555163,1.3729229,1.619827,2.0390314,2.3842224,3.16827,3.6313688,5.3710199,6.2756188,8.7375687,9.7539657,10.2979457,11.0849505,11.5511505,11.8690978,12.4409182,12.6796795,13.3152768,13.4765314,13.9835622,14.0006384,14.2209497,14.3836942,14.6440699,14.6623217,14.6321,14.6712884,14.6448696,14.6601002,14.9727265,14.9874753,14.9902728,15.1743786,15.078131,15.0043661,14.9164507,14.8952172,14.4071594,14.422939,14.2994281,13.8853218,14.0850363,14.3664606,14.152902,14.2353355,14.3171351,14.3843376,14.2857112,14.2426486,13.9642397,13.5838199,13.6635172,13.5801196,13.6794235,13.8338927,13.7611777,13.4758819,13.4383778,13.391108,13.592967,13.2758499,13.7136773,14.1643643,14.3547587,14.0446873,13.868033,13.7078571,13.5043558,13.6051045,13.6777789,13.2669823,12.6791891,10.4617838,7.9624825,5.7264464,4.5366457,3.4517186,3.0710296,2.5927043,0.650501,0.0568647,0.1539596,0.2447063,0.1104231,0.0272533,0.0937462],[0.0,0.0985156,0.1313129,0.1632139,0.2306974,0.2627927,0.3005666,0.3304334,0.3647472,0.4003487,0.4317825,0.4630804,0.5329964,0.6005038,0.6637602,0.6992962,0.7620435,0.7985498,0.8303504,0.8987563,0.9300738,0.9623327,1.0632648,1.0990965,1.1338824,1.1999423,1.2319841,1.3634558,1.4307954,1.4620972,1.5312944,1.5636371,1.630669,1.6666594,1.7302235,1.7985146,1.8980677,1.9625381,1.9994341,2.0991796,2.1626004,2.2011779,2.2620732,2.3304698,2.397795,2.4308132,2.4984258,2.5320997,2.5990446,2.6308557,2.6987129,2.7632319,2.7989183,2.8625739,2.8979915,2.9312936,2.9989841,3.06307,3.1309154,3.1671538,3.2316749,3.2625583,3.329986,3.3988525,3.4731881,3.5673211,3.6312137,3.6678257,3.7340393,3.767486,3.8352148,3.8694352,3.931705,3.9672867,4.0317602,4.0680303,4.1317665,4.1679032,4.2322403,4.2723071,4.3322523,4.3693616,4.4300496,4.4684156,4.5320141,4.6300945,4.6693308,4.7304051,4.7689187,4.8352761,4.8679107,4.9690729,5.030639,5.0690261,5.1670609,5.2304684,5.2679492,5.3298815,5.3667063,5.4304779,5.4668521,5.5302432,5.5673895,5.6319775,5.6672051,5.7300968,5.7657891,5.8313908,5.8676527,5.9304725,5.9661895,6.0315944,6.0672387,6.1318815,6.1678902,6.2299926,6.268188,6.3320926,6.3700788,6.4302465,6.4690379,6.5309634,6.5690915,6.6327388,6.6697387,6.7315707,6.7664018,6.832256,6.8678689,6.9299406,6.9677996,7.0308413,7.0664443,7.1325293,7.1764182,7.231058,7.33377,7.3672943,7.4305582,7.4669442,7.5329763,7.5671365,7.6321525,7.6781745,7.7681096,7.8327688,7.8666201,7.9301356,7.9678331,8.0340351,8.1006826,8.1669641,8.2317954,8.2691261,8.3298274,8.3663588,8.4312472,8.4671353,8.5303803,8.5681381,8.6352733,8.7309656,8.7701065,8.831683,8.8686705,8.9329682,8.9667639,9.0318265]],[169,[0.0,0.271542,0.0558371,0.1712809,0.3609342,0.420937,0.2747133,0.2800846,0.1704936,0.0643998,0.2815756,0.0377173,0.3648799,0.2759023,0.0409311,0.2080985,0.0457948,0.3441481,0.1475461,0.2008303,0.2339691,0.1001933,0.3690134,0.2029042,0.1985624,0.2517216,0.1176888,0.3062277,0.911041,1.1088392,1.5174685,1.6371802,2.3322195,2.5810392,2.9505386,2.8932757,3.0544826,2.744188,2.9237601,2.8081172,2.8932677,3.1441334,3.1814448,3.483838,3.6052632,3.7327308,3.7453771,3.8350177,4.0392145,4.2345003,4.3517281,4.5238344,4.4780377,4.4582961,4.640879,4.4667345,4.438502,4.4125005,4.5262856,4.4724631,4.722009,4.6132302,4.5134806,4.5958017,4.4787901,4.6807863,4.5848582,4.6676411,4.4088265,4.6007072,4.839778,4.7153495,4.8099572,4.7783515,4.8083632,4.9398495,5.0131475,4.7786927,4.9675102,4.8750079,4.8032097,4.771502,5.0173239,5.0236291,4.9112364,4.837034,4.7022676,4.8522305,4.6409909,4.7270476,4.8109316,4.6889919,4.9073629,4.9072704,4.7908177,4.8729855,4.7702663,4.8637227,4.7986532,4.8250065,4.7781306,4.6072394,4.7374579,4.8069348,4.6924525,4.4112271,3.9648008,3.6094076,3.19552,2.5654691,2.6371992,2.7933892,2.8132478,2.8322886,2.7248456,2.988259,2.9232488,3.1512519,3.0502703,3.5808208,3.9347031,4.3275767,5.3709652,5.858678,6.92967,8.150864,8.5458389,9.2429259,9.7456803,10.3466073,10.2667619,10.7467017,10.6937627,10.9995432,10.9377779,11.0649454,10.9979278,11.2315677,11.0125899,11.0406709,10.9794641,10.792517,10.9288002,11.0131201,11.1538323,11.8031216,12.0510807,12.212174,12.2690787,12.3547217,12.8931988,12.6792734,12.7588834,12.7619835,12.8833376,12.7614215,12.5971732,12.6750452,12.6665969,12.7541866,13.0365505,13.349425,13.5299588,13.8512054,13.9617173,14.3113456,14.4736444,15.0360723,15.3159031,15.7491565,15.6011784,15.4624175,15.3987375,15.3430714,15.632054,15.4356518,15.5600747,15.5076022,15.6118317,15.4791859,15.3370585,15.1699779,15.2233566,14.7378829,15.0056768,14.6504924,14.7886239,14.4425954,14.9286872,14.5988718,14.7530927,14.4715596,14.6067266,14.7210099,14.6698558,14.4130269,14.5401695,14.7324638,14.9499945,15.2249655,15.0455152,15.0180342,15.2812339,15.3213147,15.4428878,15.4021126,15.4238619,15.3930095,15.1088403,15.2171691,15.128133,14.9643781,15.002556,14.8852146,14.923885,15.0902782,14.9488782,14.8759545,14.7914222,14.5702065,14.6285978,14.5346827,15.116197,15.2597369,15.317673,15.2219558,15.3407721,15.1957982,15.5009746,15.3144479,15.0643779,15.0933077,15.1074571,14.9782147,13.6721994,11.1427874,8.134002,6.4656184,5.1801267,4.9788559,4.93445,4.6681471,4.311669,4.2911679,4.2890825,3.6996312,3.549916,2.9307647,2.3991757,0.8792357,0.4036736,0.0014306,0.1318517,0.1776547,0.1818504],[0.0,0.1674462,0.1995744,0.2347352,0.2671812,0.2979897,0.3364194,0.3679575,0.400147,0.4356626,0.4982049,0.5348791,0.565889,0.5997641,0.6660329,0.6980804,0.7338644,0.7701463,0.8357535,0.8663071,0.9344492,0.9683132,1.0350882,1.0696264,1.1347695,1.1672682,1.266775,1.3015897,1.3997085,1.4681328,1.4990367,1.5355289,1.5982429,1.636524,1.6981555,1.7661563,1.7996298,1.8664776,1.8999673,1.9664527,1.9988615,2.0665614,2.1003149,2.1680075,2.1986767,2.2673557,2.3341604,2.3995529,2.4666382,2.5341462,2.5995431,2.6671604,2.767689,2.8339926,2.8682061,2.9360888,3.0011232,3.0671328,3.1355115,3.1995225,3.2341895,3.2986914,3.3383532,3.4004683,3.4718275,3.5343703,3.5711366,3.6350962,3.6703477,3.7357731,3.7669776,3.8358569,3.8715641,3.9342365,4.002319,4.0666348,4.115389,4.1691779,4.2102415,4.2666479,4.3046627,4.3675954,4.4043137,4.468004,4.5035409,4.5699637,4.6051339,4.666969,4.7044562,4.7686987,4.8059344,4.8673963,4.90506,4.9674684,5.0033452,5.0697621,5.1091211,5.2038482,5.2666952,5.3070972,5.3663292,5.4036373,5.4662337,5.5039874,5.5665157,5.6660788,5.7019651,5.767733,5.8024712,5.8659184,5.9022268,5.9672017,6.0029771,6.0671326,6.101934,6.1706234,6.2027671,6.2743641,6.3031217,6.4030026,6.4669881,6.5021887,6.5672534,6.6073323,6.7024177,6.7664863,6.802115,6.8677666,6.9044347,6.9679191,7.0033409,7.0665766,7.1038328,7.1686926,7.2045839,7.2668714,7.3033668,7.3670081,7.407586,7.4683206,7.5029428,7.5669626,7.6031256,7.6682607,7.7032674,7.8025265,7.8669675,7.9042429,7.9669224,8.0021731,8.1058078,8.1666604,8.203401,8.2657593,8.3032751,8.3661537,8.4026875,8.4661974,8.5030456,8.56772,8.6036334,8.6662379,8.7031648,8.766947,8.8036845,8.8665064,8.9058123,8.9680559,9.0085961,9.1039146,9.1685389,9.2692277,9.3039654,9.3663486,9.4040796,9.4671076,9.5023046,9.5704826,9.6057171,9.667783,9.7036725,9.767614,9.8048701,9.8668929,9.9049738,9.9677398,10.00288,10.0658765,10.1033207,10.1682705,10.2029112,10.2664505,10.3047248,10.4037077,10.4665252,10.5033478,10.5721577,10.6671373,10.703686,10.8024492,10.867227,10.9029614,10.9673809,11.0043318,11.0658123,11.101877,11.1683923,11.203635,11.2658398,11.3048996,11.3673884,11.4034754,11.4685302,11.5031468,11.5670132,11.6029524,11.6663765,11.7026468,11.7658047,11.8036794,11.8674165,11.9019681,12.0023887,12.0667875,12.1052078,12.1667606,12.2032762,12.2667753,12.3079539,12.3675954,12.4023347,12.4667748,12.5065326,12.6026492,12.667879,12.7044385,12.7666341,12.8022182,12.8689838,12.906147,12.967462,13.0029504,13.1039265,13.1663526,13.2078402,13.2658964,13.3045477,13.3683919,13.4090639,13.4667563,13.5031502,13.6045233,13.6668439,13.7048132,13.767995]],[135,[0.0,0.2390247,0.1892895,0.2607872,0.1119643,0.2716246,0.1149028,0.167288,0.0474853,0.0205662,0.0359185,0.1291994,0.0473515,0.3457658,0.2519322,0.181124,0.4098388,0.6132607,0.5898349,1.0057333,0.86718,1.6188984,1.9911256,2.0560835,2.6616196,2.5891232,2.6713224,3.4911027,3.8360664,3.7469847,3.9717727,4.0108753,3.9966939,4.2976987,4.3385771,4.4318575,4.765496,4.7222647,5.0512372,5.0245958,5.2701848,5.4323386,5.2707964,5.2838082,5.637981,6.0642879,6.185439,6.528612,6.533116,6.2143106,6.1640934,5.8602575,5.6861864,5.3587183,5.3430704,5.6585593,5.2060715,5.0824655,5.2474391,5.1678011,5.0605751,4.8124997,4.4431666,4.5959889,4.6649256,4.5858672,4.6122334,4.7861562,4.5254804,4.6095094,4.3596242,4.7493915,4.8147058,4.7658592,4.6994918,4.8064206,4.7978737,4.8191177,4.9590831,4.9273266,4.9992361,4.8885949,4.9446809,4.8601293,4.0803027,3.2396383,2.2236316,1.5760828,1.2240885,1.3555869,1.3607437,1.1849591,0.91864,1.0196992,1.0080215,1.195591,1.2812421,1.8397589,2.2278339,3.9266408,4.7994112,5.4802712,7.9452869,9.1999445,9.6485005,10.3587735,10.9773617,11.4447947,11.7158018,11.5393146,11.759815,11.8944419,12.0184792,12.0282885,12.1782792,11.9350636,12.0610278,12.4220367,12.5554632,13.0764179,13.2669094,13.6380342,13.8076658,14.3193398,14.1520112,14.5512681,14.7536918,15.2671713,15.2755294,15.385663,15.5232685,15.6630033,15.8698753,15.8663997,15.9018593,15.9427597,15.8115544,15.5645211,15.6216915,15.6562104,15.6581746,15.7789949,15.6797184,15.6892971,15.7857557,15.662779,15.5454943,15.7208623,15.6250866,15.6645239,15.6941767,15.7510965,15.61098,15.5201622,15.4132095,15.3077858,15.300861,15.0285062,15.294986,15.1838009,15.2214116,15.0894945,13.4152353,11.9852549,8.493609,6.8214123,5.7302546,4.995607,3.8656272,3.8392953,3.7321459,3.5913558,3.623793,3.4611713,3.1413229,2.8848604,2.7608463,3.060087,2.0633297,1.5856835,0.722581,0.2596773,0.0619228,0.2801839],[0.0,0.0361537,0.1024774,0.1364392,0.2022614,0.2402217,0.3000146,0.3360171,0.3998589,0.4358568,0.5025169,0.5415262,0.5999962,0.6358165,0.7007208,0.7358168,0.7997815,0.8357512,0.8989454,0.9352174,0.999602,1.0364895,1.1026548,1.1445232,1.2348687,1.3013244,1.337136,1.4352578,1.5004831,1.5381941,1.6352367,1.6991915,1.7370473,1.8013032,1.8358694,1.8991991,1.9356029,1.9991637,2.0349562,2.0996372,2.2050515,2.2671955,2.336131,2.3997061,2.4373237,2.499097,2.5351287,2.5990662,2.6355897,2.6993998,2.7393962,2.8002302,2.8384247,2.9372975,2.999099,3.0361438,3.1028411,3.1668715,3.2011195,3.2368347,3.2988521,3.3355436,3.3993927,3.4363331,3.49957,3.5351556,3.598922,3.6364433,3.6993897,3.7360637,3.7996852,3.8413038,3.9366867,3.9999304,4.0364565,4.1019942,4.1371871,4.1994593,4.2405859,4.2991812,4.3422011,4.4347619,4.4990364,4.5383729,4.6110181,4.6461692,4.7006901,4.7372536,4.8006777,4.8379765,4.8991584,4.9366348,5.0002107,5.041369,5.1355489,5.1988345,5.2356354,5.2991043,5.3364662,5.4368344,5.4988224,5.5371897,5.636654,5.7011543,5.7400698,5.7997923,5.8356029,5.899027,5.95161,6.0034813,6.0364341,6.1038342,6.1415399,6.2361003,6.3353856,6.3988814,6.4349644,6.4991959,6.5374514,6.6002079,6.6352718,6.698916,6.7362885,6.7994152,6.8367414,6.9350405,6.9994326,7.0350224,7.0990944,7.1359126,7.1993076,7.2364397,7.2989292,7.336778,7.4011602,7.4397433,7.5359805,7.5991651,7.6373943,7.7352628,7.8002364,7.8355714,7.8999527,7.9369247,7.9990253,8.0379803,8.0992778,8.1361342,8.2001902,8.2357378,8.2991066,8.3349164,8.3996902,8.4351641,8.4998113,8.5370044,8.6357405,8.7018969,8.7362376,8.8361539,8.9013389,8.9382933,9.0008784,9.0353592,9.0991548,9.136802,9.2021409,9.2366727,9.3357946,9.3989985,9.4375894,9.499303,9.5373156,9.6000409,9.641613,9.7003781,9.7399143,9.8013679,9.8997663,9.9379371,9.9988673,10.036316,10.0987247,10.1368092]],[114,[0.0,0.106172,0.0609823,0.0555172,0.0240617,0.1727732,0.0403181,0.0181306,0.0047184,0.1396079,0.0349544,0.0981674,0.0847725,0.1416696,0.0509956,0.1428627,0.0550805,0.2106742,0.0873558,0.7287418,0.527902,1.3181936,1.9521466,2.2263749,2.5704877,2.8921445,3.0429434,3.2110797,3.2632417,3.285303,3.4723495,3.5643998,3.6339799,3.745375,3.6441657,3.5504025,3.6479966,3.7079072,3.7608405,3.8237773,3.8417657,3.9487259,4.2661478,4.7296045,4.6311694,4.9738009,5.1084274,5.3977415,5.3842378,5.494155,5.3713078,5.5745683,5.465476,5.5741905,5.7169998,5.6595541,5.6779489,5.8402914,6.1781172,6.1926374,6.1750721,6.0986906,6.0361529,6.0602728,6.1517277,6.3624333,6.4815958,6.2259565,6.2986793,6.0818028,6.1802181,5.9800952,5.2971008,3.7697388,3.3542133,2.5175864,2.2201014,1.9984502,1.8367492,2.1389725,2.1568478,2.2998262,2.6139451,2.849664,3.2453378,3.3255755,3.5050268,3.8209098,4.3607509,4.9405196,5.7196451,6.2537056,6.7610032,7.5545153,8.0076299,9.213221,9.4859232,10.5080059,12.2150898,12.9008384,13.860236,14.4271352,14.6991601,14.914621,14.9569024,15.2468785,15.0440639,15.0801336,15.478536,15.6370749,15.7961112,16.0819254,16.2646028,16.3235274,16.3301804,16.1098532,16.1450862,16.1487642,16.2302743,16.1017496,16.2289172,15.970754,15.9608239,15.9153565,15.6615104,15.8626853,15.696819,15.7007797,15.7372358,15.7134511,15.6540473,15.6040536,15.7612049,15.671317,15.6575919,15.66281,15.2970399,15.2958402,12.6119322,10.0474441,8.5879969,6.1565481,4.6997349,4.5246103,4.2937182,4.6375983,4.6581195,4.6268151,4.2463416,4.0811515,3.692492,3.2589962,1.9323642,0.4363445,0.0811385,0.1061088,0.0048671,0.0180158,0.189442],[0.0,0.0375718,0.0997909,0.1360433,0.199968,0.2361196,0.3000186,0.335164,0.3995634,0.435385,0.5003723,0.5351731,0.6012863,0.635533,0.7017996,0.7362587,0.8006689,0.9023323,0.9399798,0.9994203,1.0353081,1.1356662,1.242277,1.300431,1.400739,1.4388449,1.4998597,1.5396846,1.6028917,1.6359808,1.7002486,1.7386782,1.7995326,1.8384968,1.9012356,1.941142,2.0027089,2.0387291,2.1002518,2.1998427,2.2370982,2.3000115,2.336339,2.399785,2.4361041,2.499921,2.5360955,2.6019648,2.636162,2.7361833,2.7995417,2.8373685,2.9006147,2.9382053,3.0007578,3.0364179,3.1001783,3.1380693,3.2418778,3.299773,3.3354121,3.4356128,3.4995499,3.5361171,3.5998549,3.6363409,3.6994101,3.7356304,3.8004411,3.8364622,3.9003326,3.9384333,4.0351912,4.1011284,4.1373256,4.2007637,4.2370354,4.3019498,4.399523,4.4366386,4.5023571,4.5356071,4.5992322,4.6350573,4.6993944,4.7372359,4.7996674,4.8366913,4.935975,4.9995804,5.0363131,5.0999503,5.1379886,5.2082326,5.2352726,5.3026464,5.3352601,5.4018619,5.5023629,5.5360617,5.6356295,5.6991938,5.735959,5.8006107,5.8365626,5.9009447,5.9376847,6.0000969,6.0375073,6.0996143,6.1406898,6.2009333,6.2391996,6.3015206,6.3370866,6.4015109,6.4376582,6.5054716,6.5426861,6.6412597,6.7012293,6.7356555,6.7994406,6.838998,6.9001378,6.9405726,7.0002844,7.0363901,7.1015726,7.1376608,7.1992517,7.2353931,7.2684299,7.3009066,7.3682627,7.4016868,7.4674023,7.5002328,7.5688458,7.6373557,7.6685823,7.7353939,7.799666,7.8674915,7.9674277,8.0006752,8.0671055,8.0993062,8.1687042,8.2357068,8.2676072,8.3011391,8.3680549,8.4392647,8.5361912,8.567574,8.6373127,8.6685175,8.7378277]],[72,[0.0,0.0912932,0.2798296,0.1319661,0.0949783,0.0472444,0.2195952,0.1379173,0.2519689,0.1653585,0.0928331,0.2016034,0.1151773,0.0873171,0.135647,0.0282315,0.1678226,0.0376588,0.0592694,0.263302,0.1137067,0.1161675,0.5337298,1.5048337,2.7550185,4.0470934,4.5750443,5.3160989,5.7389445,6.4101021,7.0201377,7.8435401,8.2561849,9.1277426,10.5266249,10.593647,11.3317727,12.1109663,12.7507694,13.2621437,13.4062085,13.8046987,14.3435093,14.3591612,14.8340932,15.1082259,15.2006705,15.5624491,15.651136,16.0098169,16.3223202,16.9545997,17.2118944,17.2936403,17.4952796,17.6957164,18.1320443,18.2927364,18.3325119,18.5430534,18.9925125,18.9184589,19.1949722,19.1227547,19.3059451,19.4249087,19.6442765,19.8978488,20.070048,19.9320296,20.1945331,20.0508622,20.3976982,20.3113698,20.3779802,20.272397,20.0795879,19.8378178,20.0512874,19.7419762,19.3189172,15.9961257,14.2481349,7.4676175,5.2901256,1.9569505,0.712239,0.153166,0.2236737,0.1301722,0.184561,0.0233991,0.2689413],[0.0,0.132448,0.1645101,0.1994676,0.2309382,0.2636061,0.3050503,0.3630101,0.4052785,0.4635027,0.50017,0.5321523,0.5630784,0.5991922,0.6309786,0.6682441,0.7318418,0.7670425,0.8308263,0.8682016,0.9312814,0.9670879,1.0354641,1.0680679,1.1675576,1.2309989,1.2680631,1.3319622,1.3683428,1.4336978,1.4696735,1.5327977,1.5677079,1.6319096,1.7350795,1.7686305,1.832441,1.8681187,1.9328037,1.9703554,2.0309383,2.0687088,2.1308763,2.1707118,2.2671628,2.3317908,2.3668993,2.435044,2.4724272,2.531693,2.6321386,2.6676181,2.731005,2.7684292,2.8337267,2.8697031,2.967222,3.0313391,3.0684892,3.1311596,3.1674589,3.2315138,3.2689867,3.3340967,3.3704965,3.4334192,3.4723764,3.5668463,3.6310778,3.6679537,3.7318828,3.7678442,3.8323667,3.8684819,3.9317054,3.9669573,4.0310296,4.1324826,4.1682518,4.232799,4.267155,4.3344402,4.3721828,4.4309444,4.4673707,4.5311308,4.5726322,4.6328362,4.6782193,4.7319972,4.7682811,4.8721339,4.9321495]],[85,[0.0,0.2003924,0.1175664,0.1748438,0.2587934,0.1474787,0.1172025,0.3288393,0.1090685,0.2182765,0.1133984,0.0195633,0.1047621,0.2513871,0.2211897,0.0807167,0.2093976,0.0977912,0.1405683,0.2929276,0.0926306,0.2553015,0.0897227,0.1278268,0.1454935,0.2028371,0.7206508,0.9663886,2.2051093,3.0162154,3.6474605,4.3196001,4.8440565,5.72063,6.2123343,6.6415041,7.270915,8.0010202,8.8088291,9.0854832,9.8260058,10.3074957,10.6640507,11.4722002,11.6923098,12.381359,12.9954863,13.8198786,14.1894766,14.3807457,14.7684581,15.0146714,15.0299265,15.3153334,15.6034977,15.8929688,16.3027089,16.512328,16.7749408,17.2103656,17.3471238,17.5415753,18.0623411,18.1320743,18.3527493,18.3804691,18.6956206,18.4626207,18.6814554,18.7654539,18.7228467,18.9982993,19.0249878,19.2442046,19.3425848,19.4532106,19.8216298,20.1225437,20.0964084,20.2863078,20.4519825,20.4260997,20.3443584,19.9889228,20.1790989,20.5090885,20.3699574,18.6407032,16.1148931,13.1289725,6.6015962,3.8670362,2.1667167,0.1888467,0.1309308,0.0203835,0.1343787,0.0168207,0.2051266,0.060827],[0.0,0.0998967,0.1349751,0.1670053,0.1993367,0.2348955,0.2672473,0.2987805,0.3349245,0.3670446,0.3991515,0.435681,0.470725,0.5010312,0.5362493,0.5688481,0.63576,0.6679453,0.6997023,0.7363131,0.7692644,0.8035645,0.8994715,0.9706082,1.0351291,1.0673957,1.1359883,1.1667539,1.2354827,1.3037718,1.3364455,1.3990121,1.4414438,1.4994081,1.5357377,1.5681506,1.636578,1.6680924,1.735002,1.7998434,1.8677336,1.9024218,1.9359111,1.9996595,2.0405764,2.0995063,2.1674303,2.2359308,2.267336,2.3350309,2.3706407,2.4367003,2.468671,2.5359953,2.6002557,2.6673466,2.7016478,2.7675251,2.8001947,2.8685683,2.8989663,2.9356337,2.9990963,3.0352958,3.1002977,3.1366004,3.1676555,3.2020158,3.2674383,3.2994849,3.3369661,3.3998994,3.4356651,3.4989299,3.5365005,3.6002041,3.6379247,3.6996416,3.7350056,3.767261,3.8350281,3.8667395,3.9380175,3.9992523,4.0355504,4.0704287,4.1411522,4.1998799,4.2357044,4.2678689,4.334981,4.367538,4.3989873,4.4698042,4.5369897,4.5700396,4.6041036,4.6686761,4.7007798,4.7668705]],[114,[0.0,0.2064525,0.072764,0.0194516,0.0749512,0.046728,0.2368951,0.0109543,0.1249923,0.0111344,0.1852662,0.2436773,0.0293174,0.2526596,0.1564464,0.0102346,0.117359,0.0161082,0.1939247,0.0533333,0.0233738,0.2322077,0.6811877,1.7224135,1.8074117,2.3315746,2.6724411,3.2276313,3.5040364,3.5196131,3.9159748,4.1346723,4.0967995,4.3310406,4.5775297,4.6231018,4.6319,4.6794505,4.8678264,4.8942997,5.2104411,5.3603102,5.2220658,5.2961178,5.374456,5.6372346,5.4721935,5.475434,5.7084792,5.4346788,5.8188024,5.7919487,5.8052735,5.9870559,5.8347514,5.7931216,5.9456508,5.9331143,6.0306878,6.1671805,6.183929,6.2096766,6.3203376,6.3055833,6.458642,6.6628109,6.4991195,6.5820327,6.3350928,5.9075358,5.3360264,3.6739664,3.0924431,2.1797308,1.9551685,1.624625,1.7900405,1.6949771,1.6627953,1.6138286,1.80085,1.8587842,2.0498396,2.4079364,2.6274937,2.8196739,3.5205269,4.0295837,5.730308,6.4185845,7.0631801,8.0795415,8.8467755,9.6034515,10.0818183,10.8667985,11.4676894,12.2659261,12.6499215,13.2824487,13.5421716,13.7608693,13.8874427,14.3234909,14.584065,14.8172577,14.9260229,15.1083688,15.2884512,15.338941,15.2456399,15.3170209,15.3799692,15.275012,15.4544268,15.2763865,15.0700369,15.3748822,15.0869484,15.101733,15.3765897,15.159246,15.2825399,15.1605536,14.9707455,15.0392973,14.905052,14.6994109,14.5480163,14.6986832,14.8794181,14.5643645,14.6904327,14.6905089,14.7043382,14.6357215,14.8133289,14.7601792,14.2420707,12.7329298,9.6394974,7.5335666,5.2375219,4.5523124,3.6036674,3.0148894,1.8081734,0.5580383,0.0142685,0.0091398,0.1037647,0.1254737],[0.0,0.1007093,0.1644347,0.2003658,0.264404,0.3006371,0.3646166,0.4005628,0.4636105,0.500421,0.5636068,0.5994737,0.6643352,0.7000449,0.7635691,0.7999317,0.8636641,0.8995831,0.9641461,0.9994912,1.0634539,1.1000822,1.2013361,1.2644618,1.3016091,1.363761,1.4035044,1.4999087,1.5675289,1.6004003,1.6636774,1.7037659,1.7674859,1.8045517,1.8649966,1.9040763,1.9653326,2.0066233,2.0653341,2.1073529,2.1646371,2.2020319,2.2646942,2.3015144,2.3659851,2.399686,2.4652707,2.4992944,2.6029209,2.6639509,2.6997417,2.7632486,2.7993265,2.8639369,2.8996848,2.9638968,2.9996328,3.0641696,3.1037743,3.1641878,3.201982,3.2644488,3.3003661,3.3641753,3.4009503,3.46424,3.5003118,3.5654259,3.6005847,3.6677777,3.7005326,3.7640602,3.8010687,3.8650303,3.9015571,4.0000076,4.0632793,4.1017339,4.1648662,4.2014556,4.2656027,4.3009636,4.3668514,4.4020118,4.4646894,4.5006343,4.5646345,4.6028233,4.6996938,4.7639772,4.8013457,4.8634941,4.9005381,4.9649284,5.0016775,5.0641501,5.1006822,5.1635626,5.1995147,5.2638937,5.2998691,5.3637578,5.4001557,5.4664699,5.5005955,5.5664483,5.6007421,5.6651552,5.7004494,5.7645261,5.8003793,5.8637426,5.9007489,5.9658875,6.0652345,6.0998403,6.1640568,6.2004715,6.2649576,6.3016969,6.3645526,6.3993585,6.4638372,6.4999584,6.5653343,6.6009213,6.665211,6.7022713,6.763233,6.8002541,6.8637609,6.9000822,6.9637518,6.9999235,7.0632854,7.0992777,7.163697,7.1994848,7.2648088,7.3027428,7.3646493,7.4059192,7.4646093,7.5033544,7.5667973,7.606685,7.6644617,7.7050214,7.7996051,7.8643043,7.8996164,7.9636519]],[157,[0.0,0.1244243,0.1705663,0.0697694,0.220642,0.1323783,0.0173606,0.0260669,0.0787464,0.1971623,0.1279933,0.1786324,0.0097765,0.0983483,0.0104524,0.1001899,0.0249873,0.1299875,0.0471309,0.100624,0.0473174,0.1101479,0.0212109,0.0050542,0.0220582,0.0625713,0.1937683,0.0292781,0.0981259,0.1466105,0.0151646,0.0804578,0.0758093,0.0310634,0.1852935,0.0607389,0.0711813,0.0033114,0.1168237,0.1717708,0.0058843,0.0545186,0.0865472,0.0240669,0.0299432,0.0979834,0.1126666,0.1103463,0.0730976,0.0413356,0.1261391,0.0955211,0.1176702,0.0984888,0.0416958,0.0400086,0.1559049,0.0680391,0.0091965,0.014507,0.0122526,0.0098124,0.0582628,0.0328591,0.7040617,0.5351243,1.1683674,1.4843032,2.0971877,2.2841028,2.7186124,2.9764055,3.4554693,3.4787484,3.7849254,4.0929579,4.2405752,4.4174269,4.4350693,4.7448508,5.0966621,5.0697024,5.0748059,5.1807594,5.248413,5.2656794,5.1780088,5.2083065,5.2229336,5.2223163,5.4996262,5.3733996,5.5121661,5.3978883,5.3295393,5.2207256,5.235527,5.0988847,5.3534031,5.0504797,5.0102877,5.0806432,5.0312294,4.9920347,5.0259879,4.9159044,4.9802561,4.7502672,4.8532906,4.6559301,4.7774625,4.5051259,4.3591909,4.3156955,3.4912662,3.3532323,2.808835,2.6193785,2.6304208,2.4157205,2.2812047,2.2245465,2.3716344,2.4277156,2.8058387,2.7013833,3.3392678,4.0655199,5.6106604,6.2322234,7.5984194,8.1173798,8.6505924,9.0457432,9.7134333,10.1768231,10.9705535,11.5123762,12.3989916,12.6153866,13.2223109,13.6926431,13.7708364,13.821397,14.3296629,14.4265802,14.6884227,14.726954,14.6775511,14.7146218,15.1778288,15.2767857,15.5430572,15.6004285,15.9582472,15.9672854,15.9389353,15.9923071,15.8589462,15.9116592,15.7231589,15.4063546,15.1451476,15.3370035,15.1180582,15.022337,14.9628367,15.0604611,14.8145432,14.8001991,14.9211943,14.9984431,14.755398,14.5790171,12.5978412,10.2237381,6.4781166,3.3056025,0.1237263,0.0830792,0.1200225,0.0231015,0.0799779,0.1401728,0.1571353,0.0134759,0.1476363,0.1485359,0.0433525],[0.0,0.0356624,0.1006534,0.1371472,0.1998923,0.2359028,0.2995374,0.3359256,0.3999222,0.4359563,0.4995426,0.5361955,0.5996458,0.6356825,0.6999021,0.7357096,0.8003325,0.8367979,0.8996837,0.9363957,0.9999344,1.035821,1.1010971,1.1361349,1.1994997,1.2356618,1.300022,1.3369077,1.3999004,1.4379303,1.5000263,1.5355854,1.5997099,1.6358638,1.699812,1.7359067,1.7999426,1.8356768,1.9003482,1.9358019,1.9997926,2.0364242,2.0994578,2.1355587,2.1997102,2.2359258,2.2998833,2.3358393,2.4002228,2.435547,2.4995815,2.5354801,2.5995338,2.6358582,2.6997629,2.7357735,2.7994084,2.8367268,2.8994486,2.9355348,3.0008205,3.0355601,3.1000179,3.1356429,3.2008193,3.2354115,3.3000672,3.3363272,3.3999391,3.4355548,3.4998877,3.5371178,3.60043,3.6365592,3.7005446,3.7365788,3.8005421,3.8364321,3.9005543,3.9366042,4.0004089,4.036265,4.0998745,4.1354807,4.1997319,4.2360398,4.2998222,4.3381243,4.400317,4.4370179,4.5006466,4.5368849,4.6011808,4.639847,4.6996578,4.7357182,4.800686,4.836743,4.9002638,4.9367395,5.0001448,5.0361192,5.0993459,5.1358482,5.1998799,5.236052,5.2998674,5.3357718,5.4010889,5.4371156,5.5016258,5.5354322,5.5996698,5.6355086,5.6995396,5.7363203,5.7994668,5.8356412,5.9003421,5.9366424,6.0005144,6.0363866,6.0997942,6.1355928,6.2005409,6.2363713,6.3006968,6.3361403,6.3995471,6.4359747,6.4997767,6.5363037,6.6004879,6.636842,6.6996749,6.7366044,6.8005139,6.836539,6.9002934,6.9363768,7.0006731,7.0370126,7.1002618,7.1364465,7.2016282,7.2367196,7.3005157,7.3362837,7.3999186,7.4358767,7.4996029,7.535504,7.600333,7.6364449,7.7002836,7.7362959,7.8003732,7.8366508,7.9000279,7.9372339,7.9994394,8.0365197,8.0995575,8.1357451,8.1997801,8.2354541,8.299762,8.3357323,8.3995125,8.4357442,8.4996813,8.5355062,8.6004434,8.6356106,8.6998865,8.7358711,8.7998073,8.8395282,8.9002244,8.9356637,8.9675118,8.9994153,9.0404879,9.0687888,9.1354059,9.1686525,9.2007253,9.2377131,9.2717898]],[130,[0.0,0.1025969,0.2798321,0.1483793,0.391792,0.1708876,0.1634234,0.2562643,0.125868,0.2505118,0.2289256,0.3211594,0.1929804,0.1105816,0.05915,0.1647807,0.1373536,0.2969353,0.1896681,0.0910947,0.455512,0.2348104,0.7134637,0.8514659,1.1238529,1.1253624,1.354162,1.3143371,1.5460888,1.6554009,1.8237883,2.0345849,2.0416903,2.1060602,2.4835161,2.5471561,2.7481269,2.6949631,2.7772725,2.8749131,2.9426575,3.1888921,3.0842735,3.2758735,3.1652564,3.3316544,3.5800949,3.9645211,4.5365664,4.6510108,4.9917938,5.3190814,5.1401544,4.9748031,4.8849225,4.8903702,4.996638,4.8103226,5.068551,4.7549901,4.8353717,4.8903586,4.7235035,4.6380632,4.6833894,4.7172145,4.6963501,4.780158,4.9886276,5.0737192,5.1332258,4.974451,4.9591743,5.0987196,5.25867,5.2268581,5.2636387,5.2725884,5.1470146,4.8363228,3.797332,2.6279533,1.7875745,2.2487791,1.5821715,1.3282394,1.7308738,1.5119569,1.8245341,1.9691003,2.549943,2.8220773,3.481911,3.93414,4.7921385,5.3268893,6.5061816,7.5239367,9.2673717,10.3081914,11.0232688,11.7354767,12.2969153,13.2155497,13.7655353,13.7755772,14.0163431,14.245917,14.4051194,14.538586,14.70528,14.6683648,14.6312957,14.9266766,14.9802604,14.9039445,14.9558759,14.6392515,14.8228242,14.8954653,14.8906773,14.8798367,14.9574753,14.9474144,14.8222796,14.8861421,14.724072,14.6923664,14.7885262,15.0710433,15.090378,14.9365343,15.0459869,14.5961477,14.4882796,14.3862893,14.4266355,14.2680911,14.2981245,14.1962767,14.1248848,14.1258693,13.9706958,13.6064764,12.9933487,8.7050724,6.3564276,3.6241066,3.7867043,2.2861392,2.2260027,2.4767033,2.1223894,1.9956361,1.9179574,1.2516795,0.3717015,0.1599572,0.1953302,0.0176284,0.1465595,0.1477767,0.1305846],[0.0,0.0993586,0.1355223,0.1997401,0.2375676,0.2998313,0.3366167,0.4003681,0.4360856,0.4994573,0.536953,0.5995329,0.6355953,0.7002015,0.7360934,0.7996552,0.8359605,0.9002494,0.9356084,1.0005428,1.037917,1.1002658,1.2000932,1.2364269,1.2991178,1.3392949,1.4013815,1.4364191,1.5005875,1.5437,1.6009382,1.6398371,1.6995239,1.7414395,1.8358168,1.9000157,1.9359305,1.9991751,2.0365381,2.0998688,2.1360659,2.2366967,2.3013567,2.337609,2.3996907,2.4404232,2.535367,2.6356208,2.7013842,2.7384303,2.8000692,2.8365881,2.9024134,2.939041,3.0369203,3.1000745,3.1371654,3.2001098,3.2400794,3.3046206,3.3407437,3.4017973,3.439396,3.5008612,3.5396315,3.6375036,3.700177,3.7367817,3.7999506,3.8378529,3.9000027,3.9356155,4.0007326,4.0369635,4.0991606,4.1361314,4.2002315,4.2358062,4.3007342,4.3359629,4.3995036,4.4358658,4.5005908,4.536401,4.6005985,4.6363659,4.6998384,4.7362446,4.8017547,4.8367638,4.9004023,4.9353707,4.9996151,5.0390209,5.1006216,5.1386292,5.2005737,5.2381334,5.337589,5.4002152,5.4360977,5.5004255,5.5360422,5.638823,5.7009034,5.7372876,5.8002799,5.8365132,5.9016294,5.9366566,6.0011348,6.03727,6.0999139,6.1383746,6.2006626,6.2367868,6.2996577,6.3397298,6.4355715,6.4996957,6.5370986,6.6010767,6.6400793,6.6992744,6.7384849,6.8003951,6.8702607,6.9045377,6.9698302,7.0700964,7.1386961,7.1691186,7.2680579,7.3363279,7.3679917,7.4009259,7.4377905,7.4996637,7.5408818,7.6000856,7.6683965,7.7370312,7.7685781,7.8378294,7.867868,7.9369782,7.9695877,8.03715,8.072158,8.136121,8.1993382,8.2352731,8.3003638,8.3680937,8.4034053,8.4696525,8.5367748,8.6001036,8.6679205,8.7018721,8.7681426,8.815224,8.8698477]],[198,[0.0,0.0924662,0.1220196,0.0925819,0.0685523,0.1320409,0.0423526,0.0771861,0.0879885,0.0738981,0.170966,0.183916,0.0468319,0.0707688,0.0304231,0.1864141,0.1379773,0.0181384,0.0073789,0.1664081,1.1486203,1.0192825,1.7869291,1.7130501,2.355717,3.1765169,3.3554149,3.6702678,4.0038703,4.2277451,4.233058,4.151448,4.1221764,4.2318389,4.1888415,4.3262017,4.47924,4.32544,4.7520921,4.744152,4.5783793,4.6706032,4.6004757,4.6152045,4.739579,4.8963312,4.9722147,4.8339047,4.8612361,5.0857487,5.2717909,5.1471322,5.5159975,5.7115313,5.8031769,5.9217981,6.0237298,6.0807177,6.1235011,6.2157645,6.2456629,6.0933937,6.2091045,6.3878693,6.3313968,6.331424,6.3310696,6.397869,6.4947136,6.289356,6.5853586,6.2749079,6.4123023,6.5608468,6.6297314,6.3988228,6.4917274,6.6681266,6.4667215,6.6321699,6.5199451,6.6017977,6.7665283,6.5690101,6.6058313,6.3556646,6.7315119,6.7116501,6.5996694,6.5378246,6.4862979,5.210939,2.9883355,3.2158139,2.6420933,2.2057992,2.1683355,2.1291682,2.1922759,2.2371043,2.2078978,2.0370229,2.3299801,2.8227466,3.1054846,3.554138,3.8988661,4.281656,4.0638612,4.434913,4.6908077,5.1455184,5.5326079,5.8438932,6.0162577,6.4687564,7.3963751,7.559966,8.2339857,8.8503834,9.1043597,9.5190781,10.0460426,10.0779724,10.8810825,11.532309,11.5134809,11.8414238,11.9502187,12.4006615,12.8058508,12.8220279,12.8640743,12.9353748,13.1527165,13.4099972,13.5785033,13.659373,13.8388635,14.0147149,14.1858903,14.1262522,14.4831311,14.5225482,14.7022858,14.6869044,14.6729525,14.882807,14.6737867,14.6470936,15.017715,14.8163444,14.5082016,14.8643103,15.0128094,15.1417266,15.0557349,15.3432848,15.3863775,15.3068452,15.6168334,15.4410097,15.6347221,15.8128017,15.7306004,15.6603738,15.5801891,15.385168,15.5849512,15.4785151,15.598099,15.5463603,15.2562182,15.504869,15.4813641,15.676149,15.546283,15.8232829,15.6168497,15.8494208,15.759137,15.8371357,15.9494621,15.786872,16.0041382,16.17114,16.1355969,16.2673284,15.9116748,15.918578,16.1330388,16.0483637,16.3217861,16.296955,16.3640817,16.2613994,16.1199237,16.2229399,16.4747307,16.1899681,16.2614475,16.228773,16.2077338,15.5899352,15.0780503,9.7767996,7.2907522,6.6900155,5.4987441,5.3090031,5.2634748,5.0698444,4.700676,4.6003789,4.6240405,4.2679185,3.9536384,3.6552264,2.4353943,2.0116041,1.1677893,0.5298702,0.1287229,0.1230091,0.1142758,0.2317101,0.0192127],[0.0,0.0344624,0.0970855,0.1340794,0.1979973,0.233866,0.2970776,0.3347979,0.3977194,0.434345,0.497271,0.5339765,0.5970623,0.6341674,0.6988414,0.7334868,0.7973195,0.8367057,0.8983449,0.9338941,0.9981335,1.0335461,1.1016657,1.1415573,1.233845,1.3001575,1.3347504,1.3985505,1.4673537,1.4983938,1.5662925,1.665945,1.7336531,1.7974252,1.8344699,1.8672773,1.9340517,1.9976827,2.0650868,2.0976375,2.2034727,2.2662024,2.3032287,2.3706374,2.3972731,2.4664957,2.4995161,2.5667939,2.6025601,2.6651814,2.6986483,2.7660375,2.7993966,2.8977255,2.9330842,2.9655313,3.0341225,3.0698584,3.1333637,3.2001268,3.2661585,3.2982494,3.3650355,3.4352764,3.4973164,3.5340948,3.5972965,3.6652414,3.7002433,3.7344854,3.7971505,3.8396957,3.8970299,3.9654994,3.9980242,4.0676974,4.1341316,4.1658562,4.201341,4.266858,4.3331172,4.3979734,4.4663791,4.4995014,4.5670394,4.5988069,4.6660125,4.6996736,4.7663438,4.7991997,4.8651492,4.9336509,4.9972155,5.0361206,5.0690901,5.133942,5.1654253,5.203013,5.2660486,5.3337737,5.3663273,5.3978665,5.4679598,5.5337141,5.5674166,5.6331498,5.6668361,5.7332057,5.7655616,5.7988364,5.8347892,5.933751,5.9672702,6.0366144,6.0687191,6.1059191,6.1662991,6.2043743,6.2696264,6.3337356,6.3663833,6.4029175,6.4688553,6.5038351,6.6019713,6.6670567,6.7031018,6.7653496,6.801279,6.9023855,6.9671354,7.001834,7.066597,7.101868,7.1653892,7.2028806,7.2679658,7.3063741,7.365238,7.4018318,7.4653952,7.5016282,7.5659873,7.6097204,7.7029391,7.7663088,7.8012016,7.8658162,7.9014877,7.9650691,8.0037901,8.0665207,8.1031006,8.1650663,8.2032506,8.266559,8.3026224,8.3660611,8.4014708,8.4652899,8.5032417,8.5676234,8.6050276,8.6650722,8.7019933,8.8022026,8.8654845,8.9053138,9.0013393,9.0653817,9.1013024,9.165878,9.2031614,9.2666083,9.3031479,9.3664814,9.4015603,9.4659933,9.5015945,9.5651259,9.6013956,9.6655015,9.7038692,9.7659537,9.8040771,9.8671651,9.9021012,9.9662072,10.0032284,10.0654762,10.1022317,10.2043686,10.2654545,10.3029193,10.3653355,10.4041994,10.4656112,10.5029118,10.601611,10.665042,10.7017847,10.7657879,10.8038535,10.866027,10.9023226,11.0029105,11.0657831,11.1025804,11.1666275,11.2024661,11.2709578,11.3011496,11.3678871,11.4693776,11.5016132,11.602225,11.6656142,11.7017406,11.7650696,11.8013884,11.8657417,11.9012399,11.9650469,12.0031337,12.1021169,12.1668013,12.2021416]],[102,[0.0,0.0532041,0.0128406,0.0824013,0.0042019,0.073784,0.0658654,0.0960541,0.0263584,0.068574,0.0449033,0.0043216,0.0385203,0.0109339,0.058865,0.0717874,0.0126076,0.0425433,0.0675648,0.0625585,0.861133,0.3428856,0.4326238,0.8105084,1.8129687,2.1039226,3.0915962,3.8027292,4.1329106,4.7784936,4.7879783,5.4669826,5.4632694,5.3831342,6.125316,6.4059693,6.5744015,6.7287769,7.1003339,7.4403358,7.4409812,7.459524,7.6605273,7.6483569,7.9507649,8.0477459,8.4721866,8.7179405,9.5290784,10.4626717,11.6262187,12.4383581,12.7147384,13.3807267,14.0926129,14.5082162,14.2882791,14.6311236,14.7692872,14.7582683,15.1151233,15.6811562,15.9268797,16.1767353,16.1721749,16.297287,16.5741981,16.352508,16.9603824,17.3681716,17.3801451,17.323333,17.9041593,17.8907041,18.0850736,18.054817,18.6051414,18.5626744,18.9207623,19.1119974,19.0292684,19.3182011,19.6230119,19.5646189,19.4829665,19.5666985,19.4538089,19.3467356,19.7050123,19.6647901,20.494783,20.4475921,20.4296679,20.7746457,21.1536225,20.9929375,21.4079608,21.5235328,21.482191,21.3740059,21.5289676,21.5410357,21.6508302,21.3647587,20.200485,18.7301142,16.1460544,15.1320291,12.6563425,11.5755801,9.5155408,8.7198518,6.633828,5.7834009,4.6718006,3.9407168,2.1640549,2.1147426,1.4150375,1.0466026,0.203644,0.0627037,0.0107977,0.1596907,0.0233913,0.1606907,0.0949465,0.0163762,0.0387462,0.0640051,0.0877332,0.1769495,0.0391413,0.1029356,0.0999592,0.0769176,0.0331657,0.1409059,0.1501238,0.0366374,0.1212689,0.1492728,0.070049,0.1480595,0.0383806,0.1541799,0.0412297,0.1451012,0.0412701,0.1256599,0.017948,0.1247357,0.0962311,0.0648138,0.0727343],[0.0,0.0364085,0.100688,0.1365553,0.2004657,0.2373015,0.3004548,0.3366507,0.3999239,0.435815,0.4996365,0.5355984,0.5995864,0.6355336,0.6994981,0.7385536,0.8023358,0.8360272,0.9002933,0.935518,0.9996841,1.0356856,1.1011659,1.1412487,1.2007431,1.2375441,1.3008558,1.3367037,1.400499,1.4370499,1.5005957,1.5365933,1.600663,1.6371081,1.7005214,1.7366027,1.800633,1.836802,1.9027924,1.9364716,2.0004546,2.0361931,2.1006654,2.1375349,2.1995742,2.235884,2.3000912,2.3363469,2.40224,2.4379595,2.500587,2.5366784,2.6005739,2.636546,2.7005734,2.7364426,2.8004406,2.8362634,2.9008441,2.9365077,2.9999796,3.0365146,3.0997703,3.1365654,3.1996693,3.2366568,3.3009285,3.337332,3.3996692,3.4357582,3.5000788,3.5358881,3.5995931,3.6372458,3.6997063,3.7361059,3.7997982,3.8395495,3.9000182,3.9369431,4.0017489,4.036819,4.1008492,4.1375332,4.2006832,4.2364273,4.300012,4.3357017,4.3998133,4.4368782,4.5014569,4.5370775,4.6001542,4.636515,4.6997838,4.7358987,4.7998844,4.8362629,4.8998738,4.93583,5.0001932,5.0357373,5.1000936,5.135675,5.1998927,5.2361667,5.3000932,5.3372873,5.4009013,5.4367317,5.5005974,5.5377321,5.6038786,5.6372267,5.6997914,5.7362721,5.8006531,5.8361224,5.8999506,5.9359705,6.0006237,6.0361706,6.1004097,6.1371439,6.200035,6.2361963,6.3049928,6.3361845,6.401082,6.4368102,6.5009996,6.5369813,6.600903,6.6366679,6.7001458,6.7366735,6.8008176,6.837146,6.9010734,6.9370101,7.0009261,7.0368325,7.1000354,7.1382154,7.2003132,7.2367577,7.3008213,7.3370074,7.401004,7.4368886,7.5008861,7.5373443,7.600463,7.637018,7.7009477]],[109,[0.0,0.1076999,0.1350447,0.0326806,0.0300827,0.1415855,0.1153902,0.0361027,0.0138108,0.039427,0.235103,0.2003058,0.094323,0.0644805,0.1450356,0.1690554,0.0112348,0.1239864,0.1477031,0.0201075,0.1674947,0.1400237,0.2087344,0.1363308,0.1920103,0.1451051,0.1587212,0.2477808,0.2694846,0.1391631,0.0855952,0.1657041,0.1920744,0.393035,0.0259426,0.2158037,0.1162959,0.1328209,0.100903,0.183466,0.1828959,0.1023226,0.0930259,0.0666051,0.2739703,1.4283559,1.189485,2.223778,2.8146771,2.9787052,3.469971,4.1293377,4.8954861,5.1933847,6.5048932,7.1744379,7.7065322,8.0486611,8.5144976,9.0422304,9.7841873,10.1286331,10.6011611,10.7380562,10.7664429,11.0797237,11.3389699,11.5740378,12.0799456,12.9265582,13.3559447,13.6880716,13.9770858,14.2184776,14.9543292,15.1371231,15.4100194,15.9686837,16.3244709,16.7309789,16.9362011,17.4295259,17.6868971,17.8907656,17.9886448,18.3007999,18.6825852,18.7538929,19.1481767,19.2271922,19.5416807,19.572386,19.7892355,19.7640181,19.7598053,20.1582687,19.9800081,20.036807,20.3346299,20.2654356,20.4953636,20.4860979,20.6393974,20.7416155,20.7339996,20.6861117,20.5805141,20.9487715,21.1397756,21.2908152,21.1956027,20.3139198,17.3997502,12.9870624,4.5310205,1.675736,0.1250793,0.2254563,0.1510131,0.1707809,0.0329324,0.3511119,0.2793887,0.0194681,0.1140318,0.0348082,0.0076186,0.040263,0.2561789,0.1214353,0.0432199,0.2927158,0.0444947,0.2167995,0.3218302,0.2667363,0.096023,0.2567219,0.0973683,0.0173716,0.1811377,0.1062427,0.1485973],[0.0,0.0334322,0.067102,0.0993929,0.1317761,0.1640963,0.199369,0.2316278,0.2636288,0.300078,0.3316209,0.3634465,0.3995096,0.4314069,0.4634075,0.4992192,0.5313035,0.5636086,0.599766,0.6316897,0.6636341,0.6997383,0.7649159,0.7993609,0.863487,0.9034775,0.9314585,0.9641761,1.0019526,1.0354668,1.0646284,1.100652,1.1331067,1.164895,1.2014472,1.2322559,1.2676617,1.3004753,1.3650392,1.4000728,1.4314681,1.4672245,1.5000205,1.5330797,1.5993314,1.6331967,1.6632514,1.7314437,1.7647086,1.8048238,1.8319937,1.9025003,1.9350793,1.9634891,2.0324431,2.0637992,2.0995447,2.1323749,2.1642453,2.20012,2.2646443,2.300647,2.3645326,2.3998264,2.4320421,2.4658107,2.4995614,2.563401,2.6033969,2.6636533,2.6996322,2.7318321,2.7636077,2.8021693,2.8634504,2.8995761,2.932123,2.9639548,3.0001671,3.0646312,3.1011591,3.1334735,3.1660465,3.2322771,3.2645959,3.299636,3.3311223,3.370525,3.4317296,3.4633302,3.5000357,3.5646836,3.6002858,3.6329939,3.6650422,3.7324046,3.7648644,3.800238,3.8330494,3.8647263,3.9002359,3.9318972,3.9655852,3.9994255,4.0354025,4.0670667,4.100096,4.132302,4.1639678,4.2018983,4.2319523,4.2677926,4.3314377,4.3689746,4.4320927,4.4678533,4.5320584,4.5674658,4.6322927,4.6684557,4.7320914,4.7693397,4.8325013,4.8677482,4.9315082,4.967893,5.0316156,5.0673692,5.1316947,5.1677081,5.2315847,5.2674992,5.3312546,5.3691121,5.4324805,5.4681669,5.5332875,5.5726116,5.632107,5.6681987,5.732406,5.768158,5.8324551]],[66,[0.0,0.1168874,0.0115498,0.1459951,0.1761493,0.1713442,0.3539161,0.1857636,0.2890088,0.1833394,0.2413427,0.017623,0.133501,0.2812836,0.2429668,0.8942864,0.6841539,1.2540954,2.2741973,2.8825594,4.0052949,5.0759112,5.7741629,6.4311302,6.9193554,6.9318694,7.7448089,8.0116124,8.7724886,9.1836922,9.9010609,10.0358393,10.2584164,10.459124,11.2097461,11.3237298,12.6222765,13.0974491,13.4132132,13.795559,14.1661767,14.8705183,15.174895,15.1575709,15.5431079,15.8762962,15.9544798,16.4255735,16.6006116,16.8148132,17.1432763,17.4060775,17.6359143,17.8426319,17.9659144,18.1714275,18.326776,18.6922445,18.9484772,19.1807528,19.4274117,19.5078967,19.2921698,19.6314721,20.0304104,20.2387429,20.2928503,20.0840116,16.7566604,12.5820478,8.80126,6.2950931,0.6440309,0.3786126,0.4344783,0.517785,0.1399385,0.1976541,0.4264686,0.1606487,0.2705935,0.2424958,0.0273205,0.2136669],[0.0,0.0669323,0.0992386,0.135982,0.1987673,0.2349581,0.2976807,0.3343083,0.4004879,0.4343751,0.4993232,0.5338292,0.5994767,0.6342204,0.6980311,0.7351853,0.7977053,0.8340939,0.8978319,0.9338805,0.9982964,1.0335792,1.0977692,1.1340113,1.1994159,1.2337991,1.2999902,1.3342301,1.3990375,1.4342893,1.4981402,1.5350294,1.5982862,1.6355701,1.7027783,1.7369802,1.8345572,1.8977834,1.9338441,1.9982557,2.0338684,2.0988613,2.1350954,2.2000279,2.2354163,2.2990799,2.3372926,2.3984085,2.4343582,2.4980811,2.5397305,2.5977301,2.6363908,2.698301,2.735427,2.7985118,2.8345887,2.8987121,2.9370234,2.9987659,3.0378599,3.0985084,3.1371008,3.1980261,3.2351322,3.2973845,3.3378331,3.4338171,3.4973174,3.534233,3.5977818,3.6357869,3.7338416,3.797825,3.8342001,3.901612,3.9340282,4.000685,4.0373675,4.0984817,4.1352852,4.1990999,4.2344654,4.2981143]],[88,[0.0,0.0832987,0.1428943,0.0056087,0.1991289,0.0945809,0.0845119,0.0175819,0.1661368,0.0311189,0.0388268,0.0013016,0.0177493,0.0452509,0.0746998,0.1383778,0.2027937,0.1042495,0.0485901,0.114066,0.1298014,0.0065816,0.0851371,0.0069156,0.3892373,1.0347928,1.6590991,3.309302,4.4646691,5.1520976,5.5353139,5.8127907,6.4692379,6.8129241,8.0509052,7.9965148,8.8717082,9.3790861,10.1087593,10.6575657,11.3422041,11.7988227,12.2106721,12.6489668,13.0715282,13.5770686,13.937212,14.3746283,14.776605,15.2437525,15.3677508,15.6459163,15.5301856,15.99665,16.3407185,16.5479132,16.5879453,17.0527693,17.2461797,17.3569084,17.616927,17.5747746,17.6855289,17.9867139,18.1793992,18.6194198,18.618337,18.7292105,18.8930177,18.9874166,18.7845066,19.0308273,19.194898,19.2633876,19.1281358,19.1265266,19.1005638,19.1800635,19.153878,19.0994335,19.1268459,19.1574656,19.0725441,19.390512,19.5978846,19.4290609,19.5952263,19.8282587,20.1720419,20.1181537,20.0778245,20.0214452,19.925059,17.4414433,13.5422768,9.8510994,5.2932413,3.4252953,1.6414419,0.0897705,0.105774,0.0081883,0.1117781,0.1379966,0.0436023,0.3404639,0.1691579,0.1292636,0.1058605,0.037221,0.0127669,0.0435257,0.1218004],[0.0,0.1003919,0.1364395,0.2000133,0.2358924,0.2998183,0.3358191,0.3993703,0.43676,0.5001681,0.5361063,0.6003909,0.6351002,0.6990943,0.7351424,0.7986862,0.8350125,0.8669073,0.9011038,0.9346687,0.999722,1.0351923,1.1001029,1.1355999,1.1994984,1.2685916,1.3027938,1.3670657,1.4356674,1.467383,1.5349614,1.5719439,1.6351075,1.6698067,1.734811,1.7680525,1.8349836,1.8702857,1.9363853,1.9989577,2.0355468,2.0994776,2.1371042,2.1998647,2.2364953,2.2996184,2.3443115,2.4005147,2.4667716,2.5017957,2.5680592,2.5996992,2.639866,2.6992064,2.7371435,2.7996321,2.8357883,2.8994384,2.9363188,2.9991659,3.0350601,3.0985741,3.1363044,3.2006332,3.2668926,3.2994548,3.3370042,3.3991986,3.4356854,3.4697473,3.5362638,3.599232,3.636232,3.6992564,3.7672796,3.7987439,3.8669363,3.9347457,3.9683473,4.0346968,4.0673744,4.1007745,4.1704023,4.2003031,4.2680613,4.2996447,4.3376515,4.3996244,4.4350072,4.4708523,4.5018145,4.5382366,4.5990958,4.6679564,4.7012462,4.7358405,4.799537,4.8361762,4.868603,4.935582,4.9686938,5.0015616,5.0667079,5.1009035,5.1670752,5.2025566,5.2354224,5.3365445,5.398793,5.4348778,5.4745652,5.5086521,5.5671499]],[119,[0.0,0.1639021,0.1976763,0.1189618,0.1771875,0.0216081,0.0793369,0.1643348,0.1339187,0.1795327,0.102285,0.1623805,0.3647517,0.2666714,0.3582138,0.0748402,0.0489694,0.2667317,0.0528098,0.099206,0.4924107,0.8001137,1.1458682,1.885245,2.6071171,2.7201576,3.6822204,3.8085474,4.4169573,4.8041351,4.8787913,5.2016493,5.4579352,5.5758174,5.7408503,5.7290348,5.9384906,5.7406674,5.8724595,5.9307684,6.0730808,5.8692206,5.6652367,5.5511947,5.703466,5.5438995,5.641167,5.608919,5.6521739,6.0238879,6.0177533,6.2401093,6.3158512,5.7455668,5.8838778,6.0451538,5.9656302,6.0306761,6.0034389,6.2999043,6.0798483,6.2757346,6.4015093,6.5640505,6.59435,6.4391674,6.4926901,6.3705278,6.2181783,6.4096681,6.5019408,6.3942693,6.5287139,6.3206146,4.5646521,3.4224257,2.6508841,2.0415841,1.7673893,1.8343045,1.821687,1.5948187,1.6487411,1.9478468,1.8659388,1.979938,1.838461,2.5600968,3.2728142,3.4763598,4.3097936,5.1814117,6.108418,6.479567,7.9032723,8.7229451,9.0585661,9.9335518,10.4156406,11.7647217,12.3450096,12.5406165,13.2387557,13.443864,13.5547986,13.7858896,13.755688,13.6056144,13.6499811,13.9181172,13.9085559,13.8255936,14.0721744,14.3951591,14.4779172,14.7629766,14.9027334,14.8464007,15.3111988,15.3380359,15.2761662,15.2228766,15.1804885,15.0512299,14.9721243,14.9225276,14.7846589,14.3918948,14.2538666,14.1210504,14.3319084,14.5872777,14.5437406,13.7985441,13.7983285,13.946292,13.9153822,13.820138,14.0714561,12.8081866,10.2589533,2.9567937,0.121398,0.1071665,0.2129953,0.1735978,0.1333355,0.0262866,0.228918,0.0227402,0.4013528,0.1722382,0.1638874,0.0879179,0.2152178,0.14702,0.2286734,0.2788269,0.1091445,0.063078,0.194882,0.1952376,0.0854678,0.1947027],[0.0,0.0305238,0.131767,0.1974907,0.2303901,0.2942234,0.3296067,0.394706,0.4293869,0.4963255,0.5329438,0.5960552,0.6384287,0.6971614,0.7297985,0.7978586,0.8982974,0.9330279,0.9962992,1.0295481,1.0958853,1.1302469,1.2006411,1.2371996,1.2964747,1.3302195,1.3944166,1.4331231,1.4944017,1.5960658,1.637062,1.7346073,1.8345891,1.9298897,1.9951047,2.0305788,2.0987689,2.1974479,2.2333452,2.3355106,2.4296524,2.4969478,2.5322921,2.5948854,2.6350618,2.7335849,2.7952768,2.8359218,2.9319777,3.0026832,3.0348343,3.1303559,3.1956392,3.3311351,3.3972588,3.4350168,3.5304027,3.5951003,3.6360851,3.6951797,3.7297957,3.7954489,3.8365028,3.9385706,3.9999898,4.0369019,4.0978024,4.1355408,4.1981111,4.233422,4.3004569,4.3346866,4.4007562,4.4393512,4.5325524,4.5967827,4.6317762,4.7013117,4.7330725,4.799944,4.8333898,4.8980707,4.9331732,4.99792,5.0339845,5.1022366,5.1317091,5.2306505,5.296144,5.3307602,5.396499,5.4324052,5.4962832,5.5307385,5.6313932,5.6975138,5.730937,5.7967073,5.8333424,5.9296098,5.9973078,6.0309002,6.1032044,6.1373869,6.2326994,6.2933215,6.3330533,6.3989052,6.4323098,6.507288,6.5358059,6.59406,6.6329126,6.69352,6.7344863,6.8323977,6.8992741,6.9339453,7.0351803,7.0944431,7.1341049,7.1992066,7.2351691,7.2988751,7.3358163,7.4307595,7.4935936,7.596696,7.6332468,7.6989502,7.735538,7.7970154,7.8376979,7.9326272,7.9956341,8.0346347,8.1000845,8.1375938,8.1971352,8.296085,8.3312628,8.430616,8.4966073,8.5319202,8.6322372,8.6972665,8.7334856,8.796604,8.8336258,8.9330539,8.9979081,9.0415892,9.1008265,9.1324146,9.1971011,9.2936064,9.3341481,9.3932144,9.4309442,9.4935558,9.5312399,9.6300969,9.6944226,9.7337938]],[177,[0.0,0.0323816,0.1274179,0.131974,0.0889033,0.191545,0.1338465,0.0583485,0.0528978,0.0624867,0.0605935,0.0453617,0.0365034,0.0283626,0.0900285,0.2256499,0.0766433,0.1116305,0.0526189,0.0517347,0.0502122,0.0149162,0.0903815,0.1285457,0.322361,0.0374192,0.0207459,0.0327352,0.155994,0.1041489,0.1011119,0.036607,0.1835813,0.1360742,0.1179556,0.0723412,0.0935455,0.02031,0.2195278,0.4193632,1.7615709,2.2996053,2.3624119,3.0859658,3.4954868,3.7387781,3.8974872,3.9375631,4.3031291,4.2079562,4.3219547,4.5121145,4.5787804,4.5082647,4.6334162,4.6073912,4.6616711,4.4683116,4.3865595,4.4792205,4.1972989,4.2639789,4.1664132,4.0102014,4.2179737,4.3683042,4.3271703,4.5632689,4.6836466,4.5459316,4.6092249,4.5706447,4.3676266,4.2166102,4.2147555,4.3403203,4.4377075,4.3801407,4.1163952,4.3087243,4.5294132,4.3900369,4.4140399,4.4011497,4.4014202,4.2481391,4.3548736,4.7811247,4.6534285,5.1121278,4.9954814,4.7940237,4.7201935,4.5034889,4.9114522,4.6696656,4.6024459,4.7797711,4.5328121,4.8735329,5.0085633,4.600654,4.5891804,3.4504172,2.164125,1.1739981,0.8103006,0.8880165,0.5402356,0.9159967,0.959145,0.8082196,1.046481,1.1693168,1.5203009,1.7774205,2.1078463,2.9935736,3.8994119,5.5925216,6.3007721,7.4042811,8.2638162,9.2177607,9.6896129,10.7478824,11.252078,11.8253908,12.3007847,12.7695985,12.9449837,12.9701712,13.1688806,13.104208,13.2429082,13.268449,13.3636085,13.3474383,13.3616701,13.2742044,13.620643,13.7939501,13.8627697,14.5717176,14.5127076,14.2555905,14.1017751,14.172385,14.5430666,14.7762474,14.8582697,15.1291289,15.1559579,15.5131488,15.3742969,15.213258,15.021918,14.9653876,14.8791288,14.3970824,14.3830842,14.8176316,14.5874644,14.8704384,14.9247697,14.989375,14.5235405,14.9635732,14.6535409,14.8149547,14.7336494,15.0074861,15.2013272,15.4012291,15.6172099,15.476332,16.1857146,16.5144923,15.8964678,15.7198135,15.0499844,13.0809227,11.195227,4.9308158,2.5379815,0.0217252,0.1178907,0.0488298,0.1661205,0.0928747,0.0267928,0.0303288],[0.0,0.0619601,0.0977838,0.160931,0.1968351,0.2610798,0.296931,0.3610696,0.3973485,0.4609198,0.4968549,0.5608956,0.5968546,0.6613321,0.697511,0.7608674,0.7971018,0.8611373,0.8969347,0.9613393,0.9969115,1.0608397,1.0980977,1.1609619,1.19711,1.2615158,1.2971991,1.3610414,1.4031167,1.4620086,1.4981153,1.5612459,1.5970237,1.6611705,1.6969776,1.7610696,1.7972397,1.8607951,1.897188,1.9609082,1.9986595,2.062527,2.0974357,2.1614504,2.1972557,2.2609259,2.296958,2.3608156,2.3976827,2.4620513,2.4968201,2.5608857,2.5971136,2.6610337,2.6971805,2.7613444,2.7970933,2.8614637,2.8989074,2.9626313,2.9974548,3.0615182,3.0981519,3.1716272,3.1990915,3.2617988,3.2991274,3.3637579,3.3985791,3.463673,3.49778,3.5618139,3.5974799,3.66181,3.6977071,3.7617232,3.8007607,3.861945,3.8977443,3.9610535,3.9973717,4.0618393,4.0986515,4.1613087,4.1968912,4.2609723,4.2983392,4.3612857,4.3977588,4.4608639,4.4970768,4.5608972,4.5978242,4.6617066,4.6973867,4.7607622,4.798077,4.8613295,4.8969207,4.9617043,4.9972306,5.0610347,5.097319,5.1610581,5.1970578,5.260981,5.2970646,5.3611566,5.3977417,5.4610543,5.4970169,5.5616768,5.597994,5.6610563,5.698354,5.7617914,5.7987849,5.8609373,5.8968583,5.9609353,5.997264,6.0606854,6.0986907,6.1613784,6.1996824,6.2613498,6.2972051,6.3609126,6.3991663,6.4610583,6.4967668,6.5608214,6.5976189,6.6617438,6.6977669,6.7618129,6.7978907,6.8617006,6.8989735,6.9607531,6.9985115,7.0613744,7.0986396,7.1611683,7.1967808,7.2609945,7.2968839,7.3610647,7.3978744,7.4609685,7.4971846,7.5614941,7.5966711,7.6621147,7.7028702,7.7617985,7.7979608,7.8623794,7.8977621,7.9611109,7.9982184,8.0607688,8.0968885,8.1611328,8.196752,8.2611083,8.2970378,8.360765,8.3976598,8.461582,8.4982932,8.561649,8.5982932,8.6616584,8.6985113,8.7610528,8.7978941,8.8609166,8.8970931,8.9607388,8.9968427,9.0616246,9.0977969,9.1616423,9.1980277,9.2609464,9.2976432,9.3606997,9.3977501,9.460967,9.4972077,9.5613039]],[152,[0.0,0.1130567,0.1794509,0.089957,0.255517,0.193876,0.0931505,0.0769097,0.0879814,0.1039728,0.3179974,0.2461534,0.1501009,0.2546229,0.0032342,0.164742,0.082214,0.0738455,0.0217333,0.0062514,0.0262005,0.2834633,0.104246,0.300551,0.2658034,0.1843407,0.1339255,0.1663961,0.6708819,0.5229115,1.1603626,1.1794701,2.2682397,2.6680423,2.6106178,2.9695198,3.2549192,3.4643427,3.6813303,4.1512172,4.011045,4.2196439,4.1369648,4.0268897,4.1364227,4.3857209,4.5222706,4.604731,4.565345,4.6875492,4.6341416,4.7547513,5.1581889,5.088581,5.1305564,5.1580042,5.3467182,5.3626828,5.7352793,5.8059631,5.9704443,6.1069688,6.0794896,6.2442887,6.1356059,6.1640949,6.1115083,6.274757,6.3315042,6.3437307,6.3158691,6.2346741,6.3171301,6.4299559,6.6464065,6.7000102,6.5909729,6.7532335,6.6452003,6.3979005,5.9816566,4.7177207,2.8050173,2.3493719,2.2827633,1.9237973,1.7039823,1.6881391,1.6482987,1.732731,1.7742715,1.8841733,2.0400639,2.1040456,2.3250808,2.5308483,2.8170853,3.0938141,3.0661634,3.7912211,3.9430904,4.8357319,5.4148214,6.9929136,7.5437656,8.6001815,9.3127857,9.7663101,10.2329485,10.7129112,11.4133839,12.0733928,12.4576146,12.8544872,12.9913676,13.1698574,13.3076312,13.8163621,14.0234609,14.1985371,14.2418967,14.6125365,14.516632,14.868899,15.0241477,15.1077663,15.2985823,15.3405695,15.4638647,15.4647512,15.5347525,15.6986737,15.6738253,15.8916809,15.7558282,15.7157721,15.6351839,15.6925341,15.6628143,15.4732508,15.6262874,15.5998966,15.4517784,15.6449726,15.6169984,15.5082193,15.590842,15.5106629,15.6880155,15.6197446,15.7443183,15.666377,15.9119061,15.6670787,15.6009802,15.628509,15.571361,14.3074587,12.8623692,8.7815931,6.2883382,4.7042649,3.7636508,3.2431605,3.1296677,3.2668226,3.0476939,3.1869069,2.9398561,2.8296041,2.9287267,2.490541,1.8861757,1.1461889,0.2839653,0.1437911,0.3356621,0.3338878,0.288311,0.0714153,0.20053],[0.0,0.0356042,0.101543,0.1422708,0.1992277,0.2366558,0.3063621,0.3364997,0.4001944,0.4391591,0.4995663,0.5359016,0.599252,0.6357829,0.6996264,0.7363429,0.8011439,0.836435,0.900447,0.9362563,1.0001315,1.0363944,1.1048115,1.1377764,1.2001852,1.2360971,1.2995073,1.3371399,1.3997398,1.4368836,1.5022014,1.5446987,1.6392014,1.6997152,1.735446,1.7993359,1.835644,1.8992313,1.9363531,1.9996163,2.0364464,2.0994112,2.137503,2.199806,2.2363614,2.3002265,2.3386723,2.4003573,2.4377423,2.5014809,2.5375179,2.5998583,2.635976,2.6995057,2.7380079,2.8002398,2.8377734,2.900641,2.9373413,3.0000773,3.0363306,3.0692781,3.1355367,3.1677329,3.1991993,3.2703219,3.2998573,3.3358054,3.4004205,3.4670739,3.5017776,3.5375378,3.6001955,3.6395039,3.6996829,3.7373442,3.7683828,3.8001749,3.8693805,3.935545,3.968252,4.0367579,4.0992011,4.1390224,4.1701624,4.200011,4.2689055,4.305317,4.3684572,4.399961,4.4368811,4.5001983,4.5370262,4.6011944,4.6371571,4.7006713,4.7676964,4.8365542,4.8710214,4.9355148,4.9685537,5.0356753,5.1009952,5.1705824,5.2016533,5.2687409,5.3015594,5.3365358,5.4004272,5.4353849,5.4998933,5.5682699,5.60174,5.6353802,5.6996681,5.7360125,5.7689355,5.8006688,5.8670844,5.9019826,5.9676211,5.9998856,6.0379513,6.1004073,6.13916,6.2002786,6.2387476,6.3036927,6.3694357,6.4009993,6.4356307,6.5003141,6.5368894,6.5994212,6.6385148,6.7059714,6.7674076,6.8012464,6.8365922,6.9014372,6.9354412,6.9689129,7.0676587,7.1005784,7.1684805,7.200724,7.2352844,7.3001602,7.3378553,7.3681049,7.4030174,7.4685711,7.503604,7.5688434,7.604366,7.66841,7.704366,7.7680904,7.8050543,7.8673814,7.9064969,7.9677336,8.0045761,8.0686988,8.1053096,8.1680063,8.2051193,8.2680482,8.3062341,8.3693621,8.4045868,8.4686631,8.5063515,8.57322,8.6044508,8.669811,8.7043382,8.7687466,8.8045342,8.8690931,8.904231]],[156,[0.0,0.0390776,0.0941019,0.1353408,0.0158495,0.0292349,0.027581,0.1223435,0.0227155,0.0220857,0.0038289,0.0051331,0.116382,0.0547354,0.0285374,0.0474324,0.1802532,0.0037745,0.0755385,0.1169075,0.0851611,0.0847702,0.0239598,0.0485431,0.0308278,0.0574352,0.1611986,0.1270497,0.2356369,0.0893762,0.1445916,0.1147524,0.1677322,0.0750611,0.1136059,0.029784,0.0553438,0.0559084,0.045105,0.1203069,0.0469092,0.0905822,0.0360752,0.0805384,0.0763062,0.0988078,0.0127531,0.1779451,0.0691852,1.2156185,0.1624785,0.8886983,0.9446763,1.5595396,1.8217218,2.5009957,2.5989884,3.2559806,3.3078485,3.5840668,3.6664423,4.0457901,4.3317845,4.6604525,4.7151134,4.8905805,5.1109718,4.9463477,5.1362702,5.1138879,5.2591614,5.1384958,5.342797,5.3136269,5.4574493,5.3998498,5.2666904,5.3178687,5.5896446,5.3899333,5.5394775,5.461075,5.4726136,5.2692901,5.3245547,5.5048438,5.4502328,5.5338299,5.3598948,5.2369691,5.4295179,5.3496594,5.400129,5.2393402,5.4958915,5.4415669,5.8393227,5.7819888,5.7400793,5.7044214,5.7555585,5.787025,5.8684598,5.8258664,5.8427345,5.9158418,5.8820774,5.8670392,5.9092773,5.9162054,5.7923635,5.3805224,4.3233912,3.45069,2.667841,2.1747851,1.634209,1.6788358,1.675732,1.8118545,2.0596678,2.1957596,2.6845466,2.7306451,3.2161032,3.3816105,3.6023201,3.73625,4.670941,4.8650034,5.4643303,6.1222752,7.3332438,8.0986593,9.0663142,10.0065442,10.7474512,11.9617045,12.6124251,13.3909561,13.7335148,14.1680049,14.373645,14.9430652,15.1101035,15.6821857,15.910844,16.0038403,15.9891578,15.6213688,15.8487629,16.2465022,16.3548644,16.5329697,16.503306,16.9271467,16.9831637,16.6567361,16.887562,16.7675802,16.8133563,16.6278727,16.4784883,16.2643528,16.2257623,15.7785845,15.7163814,15.3899136,15.5365892,15.6607626,15.4157642,15.130522,15.0913377,15.0262432,15.0357692,15.0292156,14.8461649,14.9015603,14.5627891,14.2314754,14.1921201,13.997789,14.2309297,13.624661,13.6213674,12.5187118,11.3968989,8.1099721,5.7731303,3.8071605,2.9218101,2.141111,2.1761836,1.6114625,1.2459633,0.0435774,0.0026753,0.0593028,0.0052221,0.0636192,0.0104901,0.0102845,0.1908565,0.0047098,0.0345651],[0.0,0.0327553,0.0676235,0.1002384,0.1323947,0.1682591,0.2006036,0.2313959,0.2675689,0.2994488,0.3325624,0.367292,0.3992982,0.4346492,0.4993594,0.5315619,0.5676773,0.5994542,0.6313507,0.6683037,0.6994265,0.7312077,0.7683557,0.8009394,0.8337001,0.8709517,0.901039,0.9321594,0.9677935,1.0017401,1.032139,1.0682632,1.0995934,1.1681536,1.2025924,1.2324159,1.2701455,1.3045705,1.3682337,1.4003628,1.4340288,1.4741987,1.501713,1.535279,1.5696416,1.5997746,1.6331852,1.6690201,1.7025747,1.7678265,1.802437,1.8410564,1.9002907,1.9322467,1.9685081,2.0015669,2.0360107,2.0993542,2.1330573,2.1682269,2.2003667,2.2316248,2.2994093,2.3452533,2.3676935,2.4044775,2.4324172,2.46732,2.5333454,2.570135,2.6011784,2.6347808,2.7013942,2.7347115,2.7680986,2.8043962,2.8331135,2.8699631,2.9010289,2.9675811,3.0004176,3.0318026,3.0687742,3.1002057,3.1332972,3.1684454,3.2004616,3.2333809,3.2691534,3.3002387,3.3314965,3.3678607,3.3996058,3.4322589,3.4702839,3.5316532,3.5676949,3.6000992,3.6311965,3.6680192,3.7043631,3.7355279,3.800073,3.8373963,3.8998819,3.9357691,3.9993193,4.0354311,4.0996701,4.1360437,4.2003219,4.2360532,4.3002555,4.3360545,4.3994398,4.435575,4.4993659,4.5351804,4.5995865,4.636038,4.6997115,4.736499,4.7999201,4.8352602,4.8995198,4.9362506,5.0002008,5.0360126,5.0993701,5.1352837,5.1993025,5.2357764,5.2997554,5.3369173,5.4000329,5.4358063,5.4995283,5.5369332,5.637973,5.699785,5.7353634,5.7993196,5.8368868,5.9003134,5.9371343,6.0006503,6.0361922,6.1000841,6.1376848,6.1993046,6.2355564,6.2994107,6.3352642,6.3991372,6.4357212,6.4995351,6.5354611,6.5991021,6.6353671,6.6993718,6.7352112,6.7994349,6.838313,6.8994196,6.9359163,6.9994344,7.0356202,7.0991105,7.1360844,7.2003116,7.2356907,7.2992925,7.3354908,7.3994092,7.4354278,7.4992282,7.5360846,7.6004453,7.640704,7.6994875,7.7351109,7.7997307,7.8351771,7.9002146,7.9362571,8.0023302,8.0367212,8.1022674,8.1383566,8.1991644,8.2357183,8.3000534,8.3357529,8.3995064,8.4355229,8.4992737,8.5353493,8.5992139,8.6357244,8.7001851,8.7351654,8.7994656,8.8360194,8.8999162,8.9350923]],[66,[0.0,0.045111,0.075674,0.011381,0.0506169,0.019209,0.0972917,0.2103981,0.0349323,0.1142285,0.0268026,0.2393817,0.0457696,0.2476982,0.1057949,0.0200605,0.1410356,0.4626392,1.0576447,1.5754357,2.0002144,2.5157868,3.1292204,3.5659091,4.5903899,4.894843,6.001665,7.0147901,7.4365402,7.9997395,8.4307892,8.929567,9.2048169,9.5718108,10.0226431,11.2173209,11.4366639,11.8616368,12.6359247,13.1009192,13.7786281,13.9458898,14.4977189,14.8131478,15.4001946,15.9353555,16.0847563,16.2222625,16.1481044,16.8004411,17.0924568,17.2478041,17.5381722,17.6868846,17.9755358,18.1483526,18.3343866,18.3022232,18.5661091,18.8250223,19.2149733,19.4581009,19.7130994,19.865131,19.8369908,20.0274331,20.2650411,20.0769614,20.0097005,19.7902545,19.652156,19.5906569,17.9606082,15.2649506,12.493616,6.5362773,4.1965381,1.0342664,0.3345845,0.1116337,0.0765732,0.0439289,0.0099381,0.1299292,0.1511938,0.2137423,0.0540926,0.0572151,0.1415209,0.0470673],[0.0,0.0978515,0.164244,0.1987065,0.2614533,0.2971136,0.3616707,0.3969192,0.4619333,0.4975247,0.5624766,0.5979058,0.6612377,0.6970649,0.7608287,0.8044346,0.8638161,0.898726,0.9616372,0.9978863,1.0612061,1.0980194,1.1625464,1.1967769,1.2637887,1.3018762,1.3977406,1.4611361,1.4987378,1.5616646,1.6014908,1.6632154,1.7004832,1.7623696,1.803341,1.89669,1.9633464,1.9987107,2.063358,2.0980158,2.1678535,2.1996047,2.2621242,2.3006358,2.3972762,2.4612661,2.4974163,2.5608381,2.6028199,2.6977713,2.7619671,2.7978575,2.8612424,2.8983817,2.9615922,2.9987504,3.0618727,3.098855,3.1623696,3.1978301,3.2607819,3.2971321,3.3610439,3.3979485,3.4614598,3.4977587,3.5610984,3.5981207,3.6632145,3.6980675,3.7617756,3.7990366,3.8992401,3.9616941,3.9979274,4.0619728,4.0972001,4.1615435,4.1993287,4.2645489,4.300577,4.3667009,4.4019373,4.4974024,4.560666,4.5969186,4.6609852,4.7047518,4.7616439,4.7976852]],[102,[0.0,0.076026,0.1866512,0.0380815,0.0399832,0.0387511,0.0810855,0.0774822,0.2782973,0.1390656,0.1381469,0.0279052,0.1529827,0.1160398,0.0848855,0.3056725,0.1510598,0.0083427,0.0498582,0.0643423,0.2043293,0.0642313,0.1060702,0.1644898,0.1575629,0.2890283,0.5747652,1.0265315,1.5931961,2.3866731,3.0657711,3.5132395,3.9931781,4.2789665,4.7331033,5.4024119,5.6448577,6.2989164,6.2699065,7.4844844,7.8923057,8.6331901,8.8509311,9.3170966,9.7651297,10.31286,10.6540338,11.0855434,11.4445979,12.0717883,12.4826546,12.6846286,12.7253609,12.9183525,13.2594435,13.5454948,13.5726828,13.9124206,14.4625272,14.6523189,14.8148127,15.1163499,15.2416019,15.1826809,15.3706079,15.3750323,15.6849158,15.3860265,15.5959265,15.8244765,15.9054559,16.0722443,16.2930511,16.0438326,16.2492734,16.2320325,16.4389847,16.7681718,16.8792315,17.4438838,18.8047154,18.9366393,18.9747875,19.6843277,19.7311788,19.8661162,19.6195896,19.8950755,20.00324,20.1546887,20.5503598,20.4097906,20.7287156,20.7662943,21.1905048,20.9305255,21.0803856,20.9989276,21.0964188,21.4232257,21.1080792,21.5297488,21.6456911,20.920343,19.6510288,10.7772615,6.3830391,1.4941712,0.0754908,0.0233512,0.0193864,0.2230341,0.1411312,0.2565824,0.1758214,0.0391778,0.2075591,0.0183782,0.2981241,0.1033494,0.027244,0.0355197],[0.0,0.0608812,0.097344,0.1604774,0.1971309,0.2601897,0.2975721,0.3603012,0.3973618,0.4602016,0.4970158,0.5606276,0.5970476,0.6605176,0.6983322,0.760573,0.7970352,0.8601134,0.8987761,0.9602345,0.9967521,1.0610803,1.1050353,1.1604104,1.1986325,1.2635752,1.3068418,1.3690293,1.4042584,1.4616816,1.497998,1.5602383,1.5978803,1.6606006,1.7012676,1.7606089,1.7977991,1.8634302,1.8996114,1.9609813,2.000396,2.0604067,2.1028565,2.1616525,2.197459,2.2610556,2.2975238,2.3611425,2.3990248,2.4602082,2.498222,2.5602332,2.5970419,2.6606491,2.6986825,2.7603344,2.7989019,2.8611054,2.9000396,2.9604098,2.9977099,3.0611705,3.0972905,3.161072,3.2003765,3.261004,3.2975496,3.3607372,3.3981944,3.4605003,3.4969818,3.5603122,3.5991353,3.6600415,3.6978999,3.7601252,3.7978556,3.8616633,3.9003022,3.9600754,3.9997637,4.0600458,4.0982516,4.1606571,4.197495,4.2604267,4.2987496,4.3607504,4.3978284,4.4602107,4.5001455,4.5601032,4.5987993,4.6600196,4.6992729,4.7602441,4.7979926,4.860019,4.9000063,4.9606035,4.9979971,5.0605407,5.0976023,5.16025,5.1976303,5.2602199,5.2977768,5.3611094,5.3985388,5.4602694,5.499915,5.5280542,5.5658149,5.6313621,5.6611594,5.6989444,5.7284265,5.7617283,5.8291907,5.8605512,5.9000382,5.9282181]]];
  const shelf=$$('.study7'),scales=+$('.pairs7').dataset.scaleN;
  const fields=shelf.map(card=>{
@@ -5640,7 +6338,14 @@ function select(i,animate){
  paint()
 }
 $id('before11').onclick=()=>select(active-1,true);$id('after11').onclick=()=>select(active+1,true);
-$id('watch11').onclick=()=>show(atlas11.map(r=>({url:'assets/ed10/'+r.id+'.mp4',title:T(r.en+' · Camera + contact depth',r.zh+' · 实拍与接触深度')})),active);
+const pressQueue16=()=>atlas11.map(r=>({url:'assets/ed10/'+r.id+'.mp4',title:T(r.en+' · Camera + contact depth',r.zh+' · 实拍与接触深度')}));
+$id('watch11').onclick=()=>show(pressQueue16(),active,false,null,true);
+const pressQuery16=new URLSearchParams(location.search),idx16=atlas11.findIndex(o=>o.id===pressQuery16.get('press'));
+if(idx16>=0&&!location.hash){
+ const n16=Number(pressQuery16.get('frame'));
+ const j16=n16>0&&Number.isInteger(n16)&&n16<=raw13[atlas11[idx16].id][0].length?n16-1:atlas11[idx16].frame;
+ requestAnimationFrame(()=>{if(!dialog.open)show(pressQueue16(),idx16,false,atSample15(j16),true)})
+}
 canvas.onpointerdown=e=>{if(e.button!==0)return;drag=[rotation,tilt];startX=e.clientX;startY=e.clientY;canvas.setPointerCapture(e.pointerId)};
 canvas.onpointermove=e=>{if(!drag)return;rotation=drag[0]+(e.clientX-startX)*.011;tilt=Math.max(-.32,Math.min(.65,drag[1]+(startY-e.clientY)*.005));paint()};
 canvas.onpointerup=canvas.onlostpointercapture=canvas.onpointercancel=()=>drag=null;
@@ -5811,7 +6516,7 @@ if(cn){$id('loads14').setAttribute('aria-label','参考载荷');$$('.share14').f
  }
  $('#match12').onclick=explore;
  $('#enter12 a').onclick=e=>{e.preventDefault();explore()};
- $('#play12').onclick=()=>{motion(false);show(slides,index)};
+ $('#play12').onclick=()=>{motion(false);show(slides,index,false,null,true)};
  $('#prev12').onclick=()=>change(requested-1,true);$('#next12').onclick=()=>change(requested+1,true);play.onclick=()=>{if(!plates15.hidden)open15(false,false);motion(!running)};
  buttons.forEach((b,i)=>{
   b.onclick=()=>change(i,true);const o=items[i];b.setAttribute('aria-label',T(o.en,o.zh));b.dataset.label=T(o.en,o.zh);
@@ -5837,7 +6542,7 @@ if(cn){$id('loads14').setAttribute('aria-label','参考载荷');$$('.share14').f
   src15.dataset.frame=o.frame;
   $('#time15').textContent=sec.toFixed(2)+' s';
   $('#time15').title=T('Acquisition time','采集时间');
-  inspect15.ariaLabel=name+T(' · Inspect peak on the force curve at ',' · 查看力曲线峰值，采集时间 ')+sec.toFixed(2)+' s';
+  inspect15.ariaLabel=name+T(' · Inspect peak in 3D at ',' · 查看三维峰值，采集时间 ')+sec.toFixed(2)+' s';
   list15.forEach((v,k)=>{
    // Never leave the last material visible next to a new time/force while a still decodes.
    v.style.visibility='hidden';
@@ -5860,8 +6565,11 @@ if(cn){$id('loads14').setAttribute('aria-label','参考载荷');$$('.share14').f
  reveal15.onclick=()=>open15(true);
  $('#close15').onclick=()=>open15(false);
  hero.addEventListener('keydown',e=>{if(e.key==='Escape'&&!plates15.hidden)open15(false)});
- inspect15.onclick=()=>show(slides,index,false,atSample15(items[index].frame));
- if(deep15>=0){load(deep15);motion(false);display(deep15);open15(true,false)}
+ inspect15.onclick=()=>show(slides,index,false,atSample15(items[index].frame),true);
+ if(deep15>=0){load(deep15);motion(false);display(deep15);open15(true,false);
+  if(new URLSearchParams(location.search).get('replay')==='3d'&&!location.hash)
+   requestAnimationFrame(()=>{if(!dialog.open&&index===deep15)inspect15.click()})
+ }
  else {motion(running);display(0)}
 
  const shelf=$$('#profiles12 button');
@@ -6259,7 +6967,7 @@ $('#lang').onclick=()=>{
  const at=innerHeight*.35;
  const anchor=$$('main>section,#heroAtlas,#story11,#tac12,#fieldwork,#sheet7').filter(s=>{const b=s.getBoundingClientRect();return b.top<at&&b.bottom>at}).at(-1);
  u.hash=scrollY<75?'':anchor?'#'+anchor.id:'';
- const state={url:u.href,record15:active13('[data-subject15]','data-subject15'),channel15:active13('[data-channel15]','data-channel15'),id:active13('.print11','data-id'),step:active13('#steps11 button','data-index'),view:$('#camera11').getAttribute('aria-pressed'),source15:!$('#plates15').hidden,scene:active13('[data-scene12]','data-scene12'),motion:!$('#overture12').classList.contains('still12'),protocol:active13('[data-protocol]','data-protocol'),loads:active13('[data-newton]','data-newton'),shape:$('#shapeQuery13').value,group:$$('#geoGroups button').findIndex(b=>b.getAttribute('aria-pressed')==='true'),sheet:$('#viewPage13').value,filter,page,motion15,pairedOnly15,lookup:searchBox.value,how:active13('#fieldFilter10 button','data-mode'),sel:selected,frame:lastFrame,series:$$('[data-series][aria-pressed="true"]').map(b=>b.dataset.series),depth:active13('[data-depthview]','data-depthview'),pair14:atlasState14.get(),shortNotes:$('#rows14').classList.contains('short14'),shortShapes:$('#scans').classList.contains('short14'),sorted:$('#sortGain14').getAttribute('aria-pressed')};
+ const state={url:u.href,quiz16:challengeState16.save(),record15:active13('[data-subject15]','data-subject15'),channel15:active13('[data-channel15]','data-channel15'),id:active13('.print11','data-id'),step:active13('#steps11 button','data-index'),view:$('#camera11').getAttribute('aria-pressed'),source15:!$('#plates15').hidden,scene:active13('[data-scene12]','data-scene12'),motion:!$('#overture12').classList.contains('still12'),protocol:active13('[data-protocol]','data-protocol'),loads:active13('[data-newton]','data-newton'),shape:$('#shapeQuery13').value,group:$$('#geoGroups button').findIndex(b=>b.getAttribute('aria-pressed')==='true'),sheet:$('#viewPage13').value,filter,page,motion15,pairedOnly15,lookup:searchBox.value,how:active13('#fieldFilter10 button','data-mode'),sel:selected,frame:lastFrame,series:$$('[data-series][aria-pressed="true"]').map(b=>b.dataset.series),depth:active13('[data-depthview]','data-depthview'),pair14:atlasState14.get(),shortNotes:$('#rows14').classList.contains('short14'),shortShapes:$('#scans').classList.contains('short14'),sorted:$('#sortGain14').getAttribute('aria-pressed')};
  try{sessionStorage.setItem(key,JSON.stringify(state))}catch{}
  location.href=u.href
 };
@@ -6268,6 +6976,7 @@ try{stored=JSON.parse(sessionStorage.getItem(key));sessionStorage.removeItem(key
 if(stored?.url!==location.href)atlasState14.init();
 if(stored?.url===location.href){
  const s=stored;
+ challengeState16.load(s.quiz16);
  const pick=(sel,attr,val)=>$$(sel).find(b=>b.getAttribute(attr)===val)?.click();
  pick('.print11','data-id',s.id);pick('#steps11 button','data-index',s.step);
  if(s.view==='true')$('#camera11').click();
