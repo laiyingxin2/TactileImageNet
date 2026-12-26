@@ -2165,6 +2165,427 @@ html{scroll-padding-top:73px}
  #objects #scans span{font-size:13px}
  #objects #scans button{aspect-ratio:1/1.05}
 }
+/* Index and reading rhythm */
+#mast .navTools #index14{display:flex;align-items:center;gap:9px;height:42px;flex-shrink:0;line-height:1;font-weight:450;font-size:13px;color:#eee}
+#mast #index14 svg{height:21px;width:21px;stroke-width:1.55}
+#mast #index14:hover,#mobileIndex14:hover{color:#ff976d}
+#mast nav #mobileIndex14{display:none}
+#pageLine{height:2px}
+#mast .project11{flex-shrink:0}
+#drawer14{margin:auto;padding:0;background:#fafaf9;color:#171718;width:min(94vw,1090px);max-height:90dvh;border-radius:9px;border:none;box-shadow:0 30px 120px #0004;max-width:94vw;overflow:auto}
+#drawer14:not([open]){display:none!important}
+#drawer14[open]{display:block}
+#drawer14::backdrop{background:rgba(5,6,8,.6);backdrop-filter:blur(8px)}
+html:has(#drawer14[open]){overflow:hidden}
+#drawer14 .contents14{display:grid;grid-template-columns:32% 1fr}
+.illustration14{background:#101114 center / cover;color:#fff;padding:34px 30px;display:flex;flex-direction:column;justify-content:space-between}
+.illustration14 strong{font:510 clamp(24px,2.2vw,35px)/1.1 var(--text);letter-spacing:-.05em}
+#mark14{font:450 12px/1.4 var(--mono);text-transform:uppercase;letter-spacing:.08em}
+#mark14:before{content:"";display:inline-block;width:7px;height:7px;background:#ff6b35;margin-right:10px;vertical-align:2px}
+.toc14{min-width:0;padding:34px 40px 42px;position:relative}
+.toc14 h2{font:510 38px/1.12 var(--text);letter-spacing:-.043em;margin:0 0 32px;text-align:left}
+#close14{display:grid;place-items:center;position:absolute;top:31px;right:33px;min-width:42px;min-height:42px;border:1px solid #dadad7;border-radius:50%}
+#close14:hover{background:#ededeb}
+#chapters14{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:repeat(7,auto);grid-auto-flow:column;gap:0 30px}
+#chapters14 a{display:flex;gap:13px;align-items:center;min-height:56px;color:#202123;border-top:1px solid #dededc;font:480 clamp(14px,1.16vw,17px)/1.34 var(--text);text-align:left;padding:8px 0;text-decoration:none;transition:color .18s}
+#chapters14 a:hover,#chapters14 a[aria-current]{color:#b13a0c}
+#chapters14 a span{font:450 11px/1 var(--mono);letter-spacing:.02em;min-width:17px;color:#626365}
+#chapters14 a:after{margin-left:auto;content:"↘";font-size:15px;color:#858688;transition:transform .2s}
+#chapters14 a:hover:after{transform:translate(2px,2px);color:inherit}
+#chapters14 a[aria-current]:after{background:#fb6233;border-radius:50%;content:"";height:7px;width:7px}
+main section[tabindex="-1"]:focus,#story11:focus{outline:none}
+@media(min-width:951px) and (max-width:1240px){
+ #mast nav{gap:13px}
+ #mast nav a{font-size:12.5px}
+ #mast .navTools{gap:13px}
+ #mast .navTools .source11{padding-left:12px}
+ #mast .wrap{gap:15px}
+}
+@media(max-width:950px){
+ #mast .navTools #index14{display:none}
+ #mast nav.opened #mobileIndex14{display:flex;justify-content:space-between;min-height:44px;align-items:center;gap:6px;color:#ff9163;font-size:16px;border-bottom:1px solid #ffffff21}
+ #drawer14 .contents14{display:block}
+ #drawer14 .illustration14{display:none}
+ .toc14{padding:28px 31px}
+ #close14{top:20px;right:24px}
+}
+@media(max-width:620px){
+ #drawer14 .toc14{padding:24px 17px}
+ .toc14 h2{font-size:30px;margin-bottom:24px}
+ #close14{top:19px;right:14px}
+ #chapters14{gap:0 14px}
+ #chapters14 a{font-size:14px;min-height:59px;gap:7px;letter-spacing:-.015em}
+ #chapters14 a span{min-width:14px;font-size:10px}
+ #chapters14 a:after{display:none}
+ #chapters14 a[aria-current]{font-weight:630}
+}
+@media(prefers-reduced-motion:no-preference){
+ #drawer14[open]{animation:indexIn14 .23s ease-out both}
+ @keyframes indexIn14{from{opacity:.3;transform:translateY(9px)}to{opacity:1;transform:none}}
+}
+#numbers12 dl>div{position:relative}
+#numbers12 dd a{display:inline-flex;gap:8px;align-items:baseline}
+#numbers12 dd a:after{position:absolute;inset:-8px 0;content:""}
+#numbers12 dd a:before{position:absolute;content:"↘";right:9%;top:6px;color:#c44110;opacity:0;transition:opacity .2s,transform .2s}
+#numbers12 dl>div:hover a:before,#numbers12 dd a:focus-visible:before{opacity:1;transform:translate(3px,3px)}
+#numbers12 dl>div:is(:hover,:focus-within) dt{color:#a93912}
+#numbers12 dt{transition:color .2s}
+#profiles12 .wall12{background:#f7f7f6;gap:0;border-radius:4px}
+#profiles12 .wall12 button{border-radius:0;background:transparent;gap:8px;padding-bottom:13px;transition:background .28s}
+#profiles12 .wall12 button img{filter:grayscale(1) contrast(1.18) drop-shadow(1px 6px 5px #15151516)}
+#profiles12 .wall12 button:is(:hover,:focus-visible){background:#eeefec}
+#profiles12 .wall12 button:is(:hover,:focus-visible) img{filter:drop-shadow(0 5px 5px #0001)}
+#profiles12 .wall12 button span{font-weight:480}
+#profiles12 .wall12 button:after{position:absolute;content:"↗";right:9%;top:6%;opacity:0;font-size:16px}
+#profiles12 .wall12 button:is(:hover,:focus-visible):after{opacity:1}
+@media(max-width:950px){#numbers12 dd a:before{display:none}}
+#fieldNotes .pairs7.short14 .study7:nth-child(n+7),#objects #scans.short14 button:nth-child(n+17){display:none!important}
+.moreList14{justify-content:center;gap:11px;max-width:100%;margin:32px auto 7px;border:1px solid #c6c7c7;border-radius:50px;font:480 14px/1.3 var(--text);min-height:45px;padding:8px 19px;color:#171719;transition:background .2s,border-color .2s}
+.moreList14 svg{width:16px;height:16px}
+.moreList14:hover{background:#eeeeeb;border-color:#797979}
+.moreList14[aria-expanded=true] svg{transform:rotate(180deg)}
+#fieldFilter10,.pairs7 .study7,#shapeBar13{scroll-margin-top:1.4rem}
+#fieldNotes .legend10 span+span:before{border-color:#bf451c}
+#challenge #markers button{width:38px;height:38px;color:#58595a;border-color:#cacbc9}
+#challenge #markers button.solved{background:#fce5db;border-color:#f7b69f;color:#8d2703}
+#challenge #markers button[aria-pressed=true]{background:#161719;color:white;border-color:#161719}
+#challenge #answers button{border-color:#dedfdd}
+#challenge #answers button:hover{border-color:#da5423}
+#dynamics .eyebrow b,#dynamics #peakStory em,#phaseMarks [data-event=depthPeak] b{color:#ff986c}
+#phaseMarks button[data-event=depthPeak]:before{background:#ff986c}
+#dynamics #phaseMarks button{border-color:#5e5e60}
+#dynamics #phaseMarks button:hover{background:#303033}
+#dynamics .channels button{opacity:1}
+#dynamics .channels button[aria-pressed=false]{opacity:.7}
+#collection .clip{border-radius:3px}
+#collection #filters button,#fieldNotes #fieldFilter10 button{border-radius:40px;min-height:37px;padding-inline:15px;font-weight:480}
+#collection .find{border-radius:5px}
+#match .footnote{gap:12px;display:flex;flex-wrap:wrap}
+#match .matchedHint14{font-weight:480;color:#303033}
+#team .authors,#team .aff{display:flex;align-items:baseline;flex-wrap:wrap;margin-bottom:0}
+#team .credit h2{font-weight:480;letter-spacing:-.043em;text-wrap:balance}
+#team .authors{gap:9px 25px;margin-top:32px}
+#team .authors span,#team .aff span{display:inline-block}
+#team .authors span{font:495 clamp(17px,1.4vw,24px)/1.44 var(--text);letter-spacing:-.018em}
+#team .aff{gap:7px 22px;margin-top:23px}
+#team .aff span{font:405 clamp(14px,1vw,17px)/1.5 var(--text);color:#55565a}
+#team .aff sup,#team .authors sup{font:500 11px/1 var(--mono);letter-spacing:-.04em;color:#a53a15}
+#team sup{margin-inline:.24em;vertical-align:super}
+#team .caption{display:block;color:#515255;font-size:14px;margin:14px 0 0}
+#team .creditActions14{margin-top:32px;display:flex;align-items:center;gap:28px;flex-wrap:wrap}
+#team .creditActions14 a{font:510 15px/1.4 var(--text);color:#151517}
+#team .creditActions14 a:hover{text-decoration:underline;text-underline-offset:4px}
+#team .creditActions14 button{font:480 15px/1.4 var(--text);padding:11px 18px;border-radius:48px;background:#181819;color:#fff}
+#team .creditActions14 button:hover{background:#49494a}
+#textRef14{font:410 16px/1.65 var(--text);max-width:78ch;padding:20px 0 0;color:#3f4042;user-select:text}
+#textRef14[hidden]{display:none}
+html[lang=zh-CN] #team .credit h2{line-height:1.09;letter-spacing:-.043em}
+html[lang=zh-CN] main :is(.sectionhead p,.deck11,.hint14,#map11 p){text-wrap:pretty;line-break:strict}
+@media(max-width:740px){
+ #team .authors{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 10px;margin-top:23px}
+ #team .authors span{font-size:clamp(14px,3.95vw,18px)}
+ #team .authors sup{font-size:9px}
+ #team .aff{gap:6px 18px}
+ #team .aff span{font-size:13px}
+ #team .creditActions14{gap:12px 20px}
+ #team .creditActions14 button,#team .creditActions14 a{font-size:14px}
+ #profiles12 .wall12 button span{font-size:12px}
+ #collection #filters button,#fieldNotes #fieldFilter10 button{font-size:13px;padding-inline:11px}
+ #objects #scans.short14 button:nth-child(n+13){display:none!important}
+ #fieldNotes .pairs7.short14 .study7:nth-child(n+5){display:none!important}
+ #challenge #markers button{width:36px;height:36px}
+}
+@media(max-width:370px){
+ #fieldNotes #fieldFilter10 button{font-size:12px;padding-inline:9px}
+ #team .authors span{font-size:13px}
+ #profiles12 .wall12 button span{font-size:10.8px}
+}
+
+
+/* Contact desk. Both viewports share one angular offset, never a force scale. */
+#heroAtlas .top14,.top14 button,#compare14,.share14,.pairIntro14,.tools14,#loads14,#modes14,.line14,.line14 label,.bottom14,.hint14,.bottom14 button,.hint14 button,.moreList14{display:flex;align-items:center}
+#heroAtlas .top14{justify-content:space-between;gap:10px;margin-bottom:16px}
+#heroAtlas .top14 svg,#compare14 svg,.share14 svg,.line14 svg,.hint14 svg,.bottom14 svg,.moreList14 svg,#index14 svg,#close14 svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.65;stroke-linecap:round;stroke-linejoin:round}
+#heroAtlas .meta12{gap:10px}
+#compare14,#heroAtlas .share14,#single14,.hint14 button,.bottom14 button{color:#29292d;line-height:1.2;min-height:38px;font-family:var(--text);font-size:14px;font-weight:490;letter-spacing:0;text-transform:none;gap:7px;transition:color .18s}
+#compare14{margin-left:10px;padding:0 14px;border:1px solid #bdbdb9;border-radius:22px;transition:color .2s,background .2s,border-color .2s}
+#heroAtlas #compare14:hover{color:white;background:#202124;border-color:#202124}
+#compare14 svg{width:16px}
+#heroAtlas .meta12 .share14{width:38px;border:1px solid #bdbdb9;border-radius:50%;justify-content:center}
+#heroAtlas .share14:hover,#single14:hover,.hint14 button:hover,.bottom14 button:hover{color:#b63b12}
+#copyBox14{display:flex;align-items:center;justify-content:flex-start;gap:10px;font:480 13px/1.6 var(--text);color:#8f330d}
+#copyBox14:has(#copyLine14:not([hidden])),#copyBox14:has(#copyStatus14:not(:empty)){margin-bottom:15px}
+#copyLine14{padding:7px 10px;border:1px solid var(--rule);flex:1;min-width:0;max-width:45em;background:white;font-size:16px;cursor:text}
+#pair14[hidden],#heroAtlas.paired14>:is(#lead11,.bandhead11,#band11),#pair14 [hidden],#copyLine14[hidden],.moreList14[hidden]{display:none!important}
+#heroAtlas.paired14{padding-block:clamp(24px,3vw,48px)}
+#pairTitle14{font:510 clamp(35px,3.45vw,62px)/1.1 var(--text);letter-spacing:-.05em;margin:0;max-width:15em;outline:0}
+html[lang=zh-CN] #pairTitle14{letter-spacing:-.025em;line-height:1.27}
+#pair14 .pairIntro14{align-items:flex-end;justify-content:space-between;gap:4vw;padding:10px 0 clamp(22px,2.2vw,42px);border-bottom:1px solid #cacac9}
+#pair14 .pairIntro14 p{font-size:clamp(15px,1.12vw,19px);line-height:1.53;color:#525357;max-width:34em;margin:0;width:44%;text-wrap:pretty}
+#pair14 .tools14,.line14,.bottom14,.hint14{justify-content:space-between;gap:14px;flex-wrap:wrap}
+#pair14 .tools14{margin:20px 0}
+#loads14,#modes14{gap:4px}
+#loads14 span{margin-right:10px;font-size:14px;color:#525357}
+#loads14 button,#modes14 button{border-radius:5px;padding:0 14px;font:500 14px/1.24 var(--text);color:#3e3e41;min-height:39px;white-space:nowrap}
+#loads14 button{font-family:var(--mono);font-size:13px}
+#loads14 button:hover,#modes14 button:hover{background:#e6e6e4}
+#loads14 button[aria-pressed=true]{background:#161719;color:white}
+#modes14{background:#e9e9e7;border-radius:7px;padding:3px;gap:2px}
+#modes14 button{min-height:34px;font-size:13px}
+#modes14 button[aria-pressed=true]{background:white;box-shadow:0 1px 3px #07080915;color:#111113}
+#duet14{display:grid;grid-template-columns:1fr 1fr;gap:clamp(12px,1.6vw,32px)}
+.plate14{min-width:0;background:white;padding:clamp(14px,1.75vw,32px);border-radius:5px}
+.line14 label{position:relative;gap:14px;min-width:0;font-size:clamp(18px,1.52vw,27px);font-weight:520;letter-spacing:-.02em;cursor:pointer}
+.line14 label span{font:500 13px/1 var(--mono);display:grid;place-items:center;width:25px;height:25px;border:1px solid #cbcbd0;border-radius:50%;color:#49494e;flex-shrink:0}
+.line14 select{font:inherit;letter-spacing:inherit;appearance:none;cursor:pointer;color:var(--ink);background:transparent;border:0;border-bottom:1px solid #c6c6c6;height:40px;padding-right:24px;border-radius:0;text-overflow:ellipsis;max-width:100%;min-width:0}
+.line14 label svg{position:absolute;pointer-events:none;right:1px;width:14px}
+.line14 label:hover select{border-bottom-color:#de5020}
+.line14 output{font:470 clamp(15px,1.3vw,22px)/1.4 var(--mono);letter-spacing:-.035em}
+.line14 output:before{content:'|Fz|';font:420 12px/1.5 var(--mono);margin-right:12px;color:#68686b;vertical-align:2px;letter-spacing:0}
+.pairPic14{position:relative;isolation:isolate;aspect-ratio:1.75;margin:15px auto 19px;background-image:radial-gradient(#ccc9c79c .85px,transparent .85px);background-size:18px 18px}
+#duet14 canvas,#duet14 img{width:100%;height:100%;object-fit:contain;position:absolute;inset:0}
+#duet14 canvas{touch-action:pan-y;cursor:grab}
+#duet14 canvas:active{cursor:grabbing}
+.bottom14{border-top:1px solid #ddd;padding-top:9px}
+.bottom14 small{font:410 12.5px/1.45 var(--mono);color:#57585a;white-space:pre}
+.bottom14 button svg{width:14px}
+.hint14{margin-top:13px;font:420 14px/1.55 var(--text);color:#515255}
+.hint14 button,.bottom14 button{font-size:13px}
+@media(max-width:1050px){
+ .line14 label{font-size:17px;gap:8px}
+ .line14 output:before{display:none}
+ .line14{gap:8px}
+ .line14 select{max-width:180px}
+ #pair14 .pairIntro14 p{font-size:14px}
+}
+@media(max-width:740px){
+ #heroAtlas .meta12{font-size:10px;gap:7px}
+ #heroAtlas .meta12 .share14{width:34px;min-height:34px}
+ #compare14{padding-inline:11px;font-size:13px;min-height:34px;margin-left:auto}
+ #pair14 .pairIntro14{align-items:flex-start;flex-direction:column;gap:12px;padding-top:0}
+ #pair14 .pairIntro14 p{width:100%}
+ #pairTitle14{font-size:clamp(33px,7.7vw,46px);text-wrap:balance}
+ #pair14 .tools14{margin:14px 0;gap:10px}
+ #loads14{gap:2px}
+ #loads14 button{font-size:12px;padding-inline:10px}
+ #loads14 span{font-size:13px;margin-right:6px}
+ #modes14 button{padding-inline:12px}
+ #heroAtlas .top14 .share14,#heroAtlas #single14{font-size:13px}
+ #duet14{gap:7px}
+ .plate14{padding:11px 8px 7px}
+ .line14 label span{display:none}
+ .line14 label{width:100%;font-size:16px}
+ .line14 select{width:100%;max-width:none;font-size:16px;height:35px;padding-right:16px}
+ .line14 output{font-size:14px}
+ .line14 output:before{display:inline;margin-right:6px;font-size:11px}
+ .pairPic14{aspect-ratio:1.27;margin:7px 0}
+ .bottom14{gap:0;justify-content:center;padding-top:8px}
+ .bottom14 small{width:100%;text-align:center;font-size:11px}
+ .bottom14 button{font-size:12px;gap:3px}
+ .hint14{font-size:12px;gap:4px;margin-top:7px;flex-wrap:nowrap}
+ .hint14 button{white-space:nowrap;font-size:12px}
+}
+@media(max-width:360px){
+ #heroAtlas .meta12{letter-spacing:.035em}#heroAtlas .meta12 i{display:none}
+ #pair14 .top14{gap:4px}#heroAtlas .top14 .share14{font-size:12px}
+ .line14 label svg{width:12px}
+ .line14 select{font-weight:450}
+ #loads14 span{display:none}
+ .bottom14 button{font-size:11.5px}
+}
+/* Results: common columns for the two reports, with the published figures at left. */
+#evidence{--e14:#b43f17;--p14:#ff8452;--line14:#dfdfdc;--light14:#f6f6f4;--type14:clamp(15px,1.15vw,19px)}
+#evidence .sectionhead{align-items:center;gap:18px}
+#evidence .sectionhead h2{min-width:0;line-height:1.09;letter-spacing:-.048em}
+#evidence .sectionhead [data-picture]{flex:none;border-bottom:1px solid #949492;min-height:38px;align-self:center}
+#evidence .sectionhead [data-picture]:hover{border-color:var(--rust12);color:var(--e14)}
+#evidence .methodIntro{background:#121315;border-radius:3px;display:grid;grid-template-columns:minmax(0,1.32fr) minmax(0,1fr);gap:6%;padding:clamp(24px,3.2vw,58px) clamp(25px,3.55vw,64px);margin:0 0 18px;color:#fafafa}
+#evidence .methodIntro h3{font-size:clamp(24px,2.05vw,36px);line-height:1.16;text-wrap:balance}
+#evidence .methodIntro p{font-size:var(--type14);margin-top:14px;line-height:1.58;max-width:54ch;letter-spacing:-.006em;color:#d4d5d5;text-wrap:pretty}
+#evidence .crossScore{padding:0 0 0 clamp(28px,4.1vw,74px);gap:9px;margin:0;border:0;border-left:1px solid #ffffff38}
+#evidence .crossScore b,#evidence #efficiency .half,#evidence #simulated .gain{font:480 clamp(60px,5.65vw,104px)/.99 var(--text);letter-spacing:-.061em;font-variant-numeric:lining-nums}
+#evidence .crossScore b{color:white}
+#evidence .crossScore b span,#evidence #efficiency .half span,#evidence #simulated .gain span{color:var(--e14);font-size:.58em;font-weight:460;letter-spacing:-.044em;margin-left:.075em}
+#evidence #simulated .gain span{font-size:.47em;letter-spacing:-.035em;margin-left:.09em}
+#evidence .crossScore b span{color:var(--p14)}
+#evidence .crossScore>span{font-size:clamp(16px,1.29vw,22px);line-height:1.34;letter-spacing:-.01em;text-wrap:balance}
+#evidence .crossScore small{font:400 clamp(11px,.86vw,14px)/1.55 var(--mono);color:#c1c1c0}
+#evidence #findings{margin:0;padding:0 0 14px;gap:6px clamp(16px,2.2vw,38px);border-bottom:1px solid var(--line14)}
+#evidence #findings button{min-height:38px}
+#evidence #efficiency,#evidence #simulated .bench{display:grid;grid-template-columns:minmax(0,36fr) minmax(0,58fr);align-items:center;gap:6%;padding:0;margin:0}
+#evidence #simulated,#evidence #efficiency{padding-top:clamp(38px,4.3vw,78px);margin:0;scroll-margin-top:12px}
+#evidence #efficiency{padding-bottom:clamp(38px,4.3vw,78px)}
+#evidence #simulated{border-top:1px solid var(--line14)}
+#evidence #simulated .gain,#evidence #efficiency .half{color:#191a1c}
+#evidence #simulated .bench h3,#evidence #efficiency h3{font:540 clamp(23px,1.85vw,34px)/1.2 var(--text);letter-spacing:-.034em;text-wrap:balance;margin:20px 0 10px;max-width:30ch}
+#evidence:lang(zh-CN) :is(#simulated .bench,#efficiency,.methodIntro) h3{line-height:1.36;letter-spacing:-.015em}
+#evidence #simulated .bench p,#evidence #efficiency>div:first-child p{font-size:var(--type14);line-height:1.58;text-wrap:pretty;max-width:44ch;color:#4d4f52;letter-spacing:-.008em}
+#evidence #efficiency table{border-top:1px solid #292a2b;font-variant-numeric:tabular-nums}
+#evidence #efficiency table :is(th,td){padding:clamp(10px,1vw,15px) 6px;border-bottom:1px solid var(--line14);font:430 clamp(14px,1.1vw,19px)/1.33 var(--text);font-variant-numeric:tabular-nums;background:none}
+#evidence #efficiency table :is(th,td):first-child{text-align:left;padding-left:4px}
+#evidence #efficiency table thead th{font-weight:560;vertical-align:bottom}
+#evidence #efficiency table thead small{font:425 .88em/1.5 var(--mono);color:#56585c}
+#evidence #efficiency table tbody tr:hover{background:var(--light14)}
+#evidence #efficiency table tbody td:nth-child(2){color:#58595c}
+#evidence #efficiency table tbody td:nth-child(3){font-weight:550}
+#evidence #efficiency table :is(th,td):last-child{color:var(--e14);font-weight:560;padding-right:5px}
+#evidence #efficiency #units14{font-size:clamp(12px,.98vw,15px);line-height:1.5;color:#595a5c;margin:13px 0 0;text-wrap:pretty}
+#evidence #simulated .legend{display:flex;flex-wrap:wrap;justify-content:flex-start;gap:5px clamp(12px,1.5vw,22px);margin:0 0 10px;font:465 clamp(12px,.95vw,16px)/1.45 var(--text);color:#252628}
+#evidence #simulated .legend>span{display:inline-flex;align-items:center;white-space:nowrap}
+#evidence #simulated .legend span::before{width:13px;height:5px;border-radius:1px;margin-right:6px;background:#96989c}
+#evidence #simulated .legend span:nth-child(2)::before{background:#e45a25}
+#evidence #sortGain14{display:inline-flex;gap:6px;align-items:center;margin-left:auto;min-height:38px;color:#303134}
+#evidence #sortGain14 svg{width:16px;height:16px;stroke-width:1.65}
+#evidence #sortGain14:is([aria-pressed="true"],:hover){color:var(--e14);text-decoration:underline;text-underline-offset:4px}
+#evidence #bars{border-top:1px solid #292a2b}
+#evidence #simulated .bar{display:grid;grid-template-columns:9.7em minmax(0,1fr) 6.9em 4.35em;gap:clamp(10px,1.1vw,18px);border-bottom:1px solid var(--line14);margin:0;padding:12px 4px;color:#1b1b1c;font:465 clamp(13px,1vw,16px)/1.4 var(--text);font-variant-numeric:tabular-nums}
+#evidence #simulated .bar:hover{background:var(--light14)}
+#evidence #simulated .bar>span:first-child{width:auto;letter-spacing:-.012em}
+#evidence #simulated .bar>div{align-content:center;gap:3px;border-inline:1px solid #ddd;background:repeating-linear-gradient(to right,transparent 0 calc(25% - 1px),#ececea calc(25% - 1px) 25%)}
+#evidence #simulated .bar i{background:#96989c;display:block;height:5px;border-radius:0 1px 1px 0}
+#evidence #simulated .bar i+i{background:#e45a25}
+#evidence #simulated .bar b{display:flex;justify-content:space-between;gap:3px;color:#53555a;min-width:0;font:420 1em/1.35 var(--mono)}
+#evidence #simulated .bar em{font-weight:550;color:#161719}
+#evidence #simulated .delta14{color:var(--e14);font:510 1em/1.35 var(--mono);text-align:right;white-space:nowrap}
+#evidence #simulated .announce14{position:absolute;display:block;width:1px;height:1px;clip-path:inset(50%);white-space:nowrap;overflow:hidden}
+@media(max-width:950px){
+ #evidence #efficiency,#evidence #simulated .bench{grid-template-columns:minmax(0,1fr);gap:23px}
+ #evidence #efficiency h3,#evidence #simulated .bench h3,#evidence #efficiency>div:first-child p,#evidence #simulated .bench p{max-width:62ch}
+ #evidence .sectionhead{align-items:start}
+ #evidence .sectionhead [data-picture]{align-self:start}
+ #evidence .crossScore{padding-left:22px}
+}
+@media(max-width:740px){
+ #evidence .sectionhead{gap:8px;margin-bottom:18px}
+ #evidence .methodIntro{display:block;padding:23px 21px;margin-bottom:14px}
+ #evidence .methodIntro h3,#evidence #efficiency h3,#evidence #simulated .bench h3{font-size:22px}
+ #evidence .crossScore{border:0;border-top:1px solid #ffffff38;padding:19px 0 0;margin:20px 0 0;gap:7px}
+ #evidence .crossScore b,#evidence #efficiency .half,#evidence #simulated .gain{font-size:53px}
+ #evidence #findings{padding-bottom:10px;gap:2px 16px}
+ #evidence #efficiency table :is(th,td){font-size:clamp(11.5px,3.3vw,14px);padding:11px 3px}
+ #evidence #efficiency table thead th{overflow-wrap:normal}
+ #evidence #efficiency table tbody td{white-space:nowrap}
+ #evidence #efficiency table :is(th,td):first-child{padding-left:1px}
+ #evidence #efficiency table :is(th,td):last-child{padding-right:1px}
+ #evidence #efficiency #units14{font-size:12px}
+ #evidence #simulated .bar{padding-inline:1px;grid-template-columns:8em minmax(0,1fr) 6.25em 4.2em;gap:10px}
+}
+@media(max-width:490px){
+ #evidence #simulated .legend{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px}
+ #evidence #simulated .legend>span{grid-column:1}
+ #evidence #sortGain14{grid-column:2;grid-row:1/3;min-height:44px;align-self:center}
+ #evidence #simulated .bar{grid-template-columns:minmax(0,1fr) 5.9em 4.15em;grid-template-rows:auto auto;gap:8px 12px;padding:11px 0}
+ #evidence #simulated .bar>div{grid-column:1/-1;grid-row:2}
+ #evidence #simulated .bar b{grid-column:2;grid-row:1}
+ #evidence #simulated .delta14{grid-column:3;grid-row:1}
+ #evidence #simulated .bar i{height:4px}
+}
+@media(max-width:360px){
+ #evidence #findings button{font-size:12px}
+ #evidence #simulated .bar{font-size:12px;gap:8px}
+ #evidence .crossScore small{font-size:10.5px}
+}
+
+/* Native dialog: controls stay outside the image and the video transport. */
+#modal{color-scheme:dark;--rule:#ffffff38;--key:#ff9a70;--g14:clamp(12px,1.65vw,27px);width:min(93vw,1260px);max-width:98vw;max-height:95dvh;padding:0;border:1px solid #ffffff20;background:#121315;color:#fafafa;border-radius:9px;box-shadow:0 28px 96px #0007;overscroll-behavior:contain}
+#modal::backdrop{background:rgba(6,7,8,.85);backdrop-filter:blur(9px)}
+#modal>.line{padding:10px var(--g14);gap:16px}
+#modal #modalTitle{min-width:0;font:490 clamp(16px,1.42vw,23px)/1.32 var(--text);letter-spacing:-.023em;overflow-wrap:anywhere;text-wrap:balance}
+#modal:lang(zh-CN) #modalTitle{letter-spacing:0}
+#modal .round{width:40px;height:40px;background:transparent;color:#f5f5f5;border-color:#ffffff36}
+#modal #closeBtn{border-color:transparent}
+#modal :is(.round,.textbtn,#zoomTools14 button){transition:color .16s,background-color .16s,border-color .16s}
+#modal #preview{position:relative;overflow:hidden;background:#08090a;margin:0;border-block:1px solid #ffffff15;isolation:isolate}
+#modal #preview video,#modal #preview img{display:block;border-radius:0;max-height:none;width:100%;height:100%;object-fit:contain;background:transparent}
+#modal #preview video{height:min(68dvh,52vw);background:black}
+#modal #preview[data-image14]{height:min(70dvh,63vw);touch-action:none;user-select:none;-webkit-user-select:none;cursor:zoom-in}
+#modal #preview[data-image14=shape]{background:radial-gradient(ellipse at 50% 48%,#242629 0,#161719 58%,#0a0b0d)}
+#modal #preview[data-image14=figure]{background:#f8f8f7}
+#modal #preview[data-image14] img{transform-origin:50% 50%;pointer-events:none}
+#modal #preview[data-magnified14]{cursor:grab}
+#modal #preview[data-magnified14]:active{cursor:grabbing}
+#modal .mFoot{min-height:64px;gap:12px;justify-content:space-between}
+#modal .mFoot .row{gap:clamp(10px,1vw,18px)}
+#modal #mNo{white-space:nowrap;letter-spacing:0;color:#e8e8e7;font:430 13px/1.3 var(--mono);font-variant-numeric:tabular-nums}
+#modal .options{margin-left:auto}
+#modal .options .textbtn{min-height:40px;gap:7px;font-size:14px;font-weight:480;color:#dededf;letter-spacing:-.01em}
+#modal #getFile{color:white}
+#modal #zoomTools14{display:flex;align-items:center;justify-self:center;gap:0;min-width:0}
+#modal #zoomTools14 button{display:grid;place-items:center;border-radius:30px;height:40px;width:40px;flex:none;color:#f4f4f4}
+#modal #zoomTools14 svg{width:17px;height:17px}
+#modal #zoomTools14 #zoomReset14{width:64px;font:450 13px/1.25 var(--mono);font-variant-numeric:tabular-nums}
+#modal #zoomTools14 button[aria-disabled=true]{color:#797a7d;cursor:default}
+#modal.still14 .mFoot{display:grid;grid-template-columns:1fr auto 1fr}
+#modal.still14 #modNav{grid-column:1;grid-row:1}
+#modal.still14 #zoomTools14{grid-column:2;grid-row:1}
+#modal.still14 .options{grid-column:3;grid-row:1;justify-self:end}
+#modal :is(a,button):focus-visible{outline:2px solid #ffa275;outline-offset:1px}
+@media(hover:hover){
+ #modal .round:hover,#modal #closeBtn:hover,#modal #zoomTools14 button:not([aria-disabled=true]):hover{background:#ffffff17;color:white;transform:none;border-color:#ffffff60}
+ #modal .options .textbtn:hover,#modal #getFile:hover{color:#ffad89}
+}
+@media(max-width:770px){
+ #modal{width:97vw;--g14:12px}
+ #modal .mFoot .row{gap:9px}
+ #modal .mFoot .options{gap:16px}
+ #modal .options .textbtn{font-size:13px}
+ #modal #preview[data-image14]{height:min(59dvh,98vw)}
+ #modal #preview video{height:min(54dvh,66vw)}
+ #modal.still14 .mFoot{grid-template-columns:auto 1fr auto;gap:8px}
+ #modal.still14 .mFoot:not(:has(#modNav[hidden])) #getFile{font-size:0;gap:0;justify-content:center;width:38px}
+}
+@media(max-width:565px){
+ #modal>.line{gap:7px;padding:8px 10px}
+ #modal .round{width:38px;height:38px}
+ #modal .mFoot{min-height:56px;flex-wrap:wrap;justify-content:center}
+ #modal .mFoot .row{gap:6px}
+ #modal .mFoot .options{gap:14px;justify-content:center}
+ #modal:not(.still14) #modNav:not([hidden])+.options,#modal:not(.still14) .options{margin:0}
+ #modal:not(.still14) .mFoot:has(#cameraMode:not([hidden])) .options{width:100%;border-top:1px solid #ffffff1f;justify-content:space-between;gap:4px}
+ #modal .options .textbtn{font-size:12px}
+ #modal #mNo{font-size:11px}
+ #modal #zoomTools14 button{width:34px}
+ #modal #zoomTools14 #zoomReset14{width:48px;font-size:12px}
+ #modal.still14 .mFoot{gap:4px;padding:8px}
+ #modal.still14 .mFoot #getFile{font-size:0;gap:0;justify-content:center;width:36px}
+ #modal.still14 .mFoot:has(#modNav[hidden]){grid-template-columns:1fr auto 1fr}
+}
+@media(max-width:370px){
+ #modal.still14 .mFoot{padding-inline:5px;gap:2px}
+ #modal.still14 #modNav{gap:3px}
+ #modal.still14 .round{width:33px;height:36px}
+ #modal.still14 #zoomTools14 button{width:30px}
+ #modal.still14 .mFoot #getFile{width:32px}
+ #modal #mNo{font-size:10.5px;letter-spacing:-.045em}
+ #modal #zoomTools14 #zoomReset14{width:41px;font-size:11px}
+}
+@media(max-height:560px) and (orientation:landscape){
+ #modal{max-height:98dvh}
+ #modal>.line{min-height:0;padding:3px 11px;gap:4px}
+ #modal #modalTitle{font-size:15px}
+ #modal .mFoot{min-height:0}
+ #modal .round,#modal #zoomTools14 button,#modal .options .textbtn{min-height:34px;height:34px}
+ #modal #preview video,#modal #preview[data-image14]{height:calc(96dvh - 88px)}
+ #modal:not(.still14) .mFoot:has(#cameraMode:not([hidden])) .options{width:auto;border-top:0;gap:9px}
+}
+
+#chapters14 b{font:inherit}
+#chapters14 a:focus-visible{outline-offset:-2px}
+#mast #mobileIndex14{font-size:14px}
+#heroAtlas #lead11 .opening11 .meta12{letter-spacing:.09em}
+#heroAtlas .opening11 .meta12>span{white-space:nowrap}
+#heroAtlas .opening11 h2{margin-top:.24em}
+#heroAtlas .meta12 .share14{min-height:38px}
+#heroAtlas #loadChoice>span{white-space:nowrap}
+#challenge .line.sectionhead{gap:22px}
+#challenge #answer,#challenge #question{letter-spacing:-.015em}
+@media(max-width:740px){
+ #heroAtlas #lead11 .opening11 .meta12{letter-spacing:.045em}
+ #heroAtlas .opening11 .meta12>span{font-size:10.5px}
+ #heroAtlas .opening11 h2{margin-top:.36em}
+ #heroAtlas .meta12 .share14{min-height:34px}
+}
+
 </style>
 <link rel="canonical" href="https://laiyingxin2.github.io/TactileImageNet/">
 <meta property="og:url" content="https://laiyingxin2.github.io/TactileImageNet/">
@@ -2186,10 +2607,10 @@ html{scroll-padding-top:73px}
 <div class="wrap line"><a class="project11" href="#top" aria-label="TactileImageNet"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none" stroke="#166553" stroke-width="2.7" stroke-linecap="round">
 <path d="M5 18C10 0 35-3 43 16M3 28C8 27 6 9 24 9C37 9 41 20 43 26M4 35C16 30 8 15 24 15C36 15 31 30 44 32M9 40C23 31 14 21 24 21C30 21 24 35 41 39M16 44C23 37 24 31 24 28C24 35 30 42 34 44M23 45L25 41L28 45"/>
 </svg><span>TactileImageNet</span></a>
-<nav id="primary13" aria-label="Sections"><a href="#heroAtlas" data-cn="图谱">Atlas</a><a href="#standard" data-cn="采集协议">Protocol</a><a href="#dynamics" data-cn="动态分析">Dynamics</a><a href="#collection" data-cn="素材库">Gallery</a><a href="#evidence" data-cn="实验结果">Results</a><a href="#objects" data-cn="几何">Shapes</a><a href="#team" data-cn="作者">Authors</a></nav>
+<nav id="primary13" aria-label="Sections"><a href="#heroAtlas" data-cn="图谱">Atlas</a><a href="#standard" data-cn="采集协议">Protocol</a><a href="#dynamics" data-cn="动态分析">Dynamics</a><a href="#collection" data-cn="素材库">Gallery</a><a href="#evidence" data-cn="实验结果">Results</a><a href="#objects" data-cn="几何">Shapes</a><a href="#team" data-cn="作者">Authors</a><button id="mobileIndex14" aria-haspopup="dialog" aria-controls="drawer14" aria-expanded="false"><span data-cn="全部章节">All sections</span><span aria-hidden="true">+</span></button></nav>
 <div class="navTools"><button id="lang" aria-label="Switch language"><svg aria-hidden="true"><use href="#globe"/></svg><span>ZH</span></button>
 <a class="source11" href="https://github.com/laiyingxin2/TactileImageNet" target="_blank" rel="noopener" aria-label="Website source on GitHub">GitHub <span aria-hidden="true">↗</span></a>
-<button id="navToggle" aria-controls="primary13" aria-label="Menu" aria-expanded="false"><svg aria-hidden="true"><use href="#menu"/></svg></button></div></div><div id="pageLine"></div></header>
+<button id="index14" title="Contents" aria-label="Open all sections" aria-haspopup="dialog" aria-controls="drawer14" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5h12M9 12h12M9 19h12M3 5h1M3 12h1M3 19h1"/></svg></button><button id="navToggle" aria-controls="primary13" aria-label="Menu" aria-expanded="false"><svg aria-hidden="true"><use href="#menu"/></svg></button></div></div><div id="pageLine"></div></header>
 <main>
 <section aria-labelledby="ti12" id="overture12">
 <div id="mount12" aria-hidden="true"><img width="2520" height="1260" class="in12" fetchpriority="high" src="assets/ed12/landscape-0.jpg" alt="">
@@ -2220,11 +2641,11 @@ html{scroll-padding-top:73px}
 </div></div>
 </section>
 <section id="numbers12" aria-label="Dataset scope"><dl class="wrap">
-<div><dt>10M<span>+</span></dt><dd data-cn="多模态数据对">Multimodal pairs</dd></div>
-<div><dt>18.5M</dt><dd data-cn="触觉帧">Tactile frames</dd></div>
-<div><dt>20K<span>+</span></dt><dd data-cn="物体样本">Object samples</dd></div>
-<div><dt>13</dt><dd data-cn="材料类别">Material classes</dd></div>
-<div><dt>4</dt><dd data-cn="光学触觉传感器">Tactile sensors</dd></div>
+<div><dt>10M<span>+</span></dt><dd><a href="#records7" data-cn="多模态数据对">Multimodal pairs</a></dd></div>
+<div><dt>18.5M</dt><dd><a href="#impression" data-cn="触觉帧">Tactile frames</a></dd></div>
+<div><dt>20K<span>+</span></dt><dd><a href="#collection" data-cn="物体样本">Object samples</a></dd></div>
+<div><dt>13</dt><dd><a href="#collection" data-cn="材料类别">Material classes</a></dd></div>
+<div><dt>4</dt><dd><a href="#sensors" data-cn="光学触觉传感器">Tactile sensors</a></dd></div>
 </dl></section>
 <section class="wrap" id="profiles12">
 <div class="line"><span class="meta12" data-cn="三维形状精选">Selected geometries</span><a class="more12" href="#objects"><span data-cn="浏览 72 件物体">View all 72 shapes</span> ↘</a></div>
@@ -2240,13 +2661,22 @@ html{scroll-padding-top:73px}
 </section>
 <section id="cover">
 <div class="wrap" id="heroAtlas" tabindex="-1">
+<div id="copyBox14"><span role="status" id="copyStatus14"></span><input id="copyLine14" hidden readonly aria-label="View link"></div>
+<section id="pair14" aria-labelledby="pairTitle14" hidden>
+ <div class="top14"><button id="single14"><svg viewBox="0 0 24 24"><path d="M20 12H4m7-7-7 7 7 7"/></svg><span data-cn="返回单样本">Single view</span></button><button class="share14" aria-label="Copy link to comparison"><svg viewBox="0 0 24 24"><path d="m9 15 6-6m-3-3 2-2a4.3 4.3 0 0 1 6 6l-3 3m-5 5-2 2a4.3 4.3 0 0 1-6-6l3-3"/></svg><span data-cn="复制对比链接">Copy comparison link</span></button></div>
+ <div class="pairIntro14"><h2 id="pairTitle14" tabindex="-1" data-cn="同一档位，两种印迹。">Two surfaces, one reference.</h2><p data-cn="选择 5、10 或 15 N，查看两次按压在加载阶段最接近该载荷的帧。峰值力与深度标尺分别以各自的记录为准。">At 5, 10 or 15 N, each view shows the closest frame during loading. Peak force and depth scale are specific to each press.</p></div>
+ <div class="tools14"><div id="loads14" role="group" aria-label="Reference load"><span data-cn="参考载荷">Reference</span><button>5 N</button><button>10 N</button><button>15 N</button><button data-cn="各自峰值">Peak</button></div>
+ <div id="modes14"><button id="depth14" data-cn="相对深度">Relative depth</button><button id="cam14" data-cn="实拍">Camera</button></div></div>
+ <div id="duet14"></div>
+ <div class="hint14"><span data-cn="转动任一浮雕，可同步查看两个视角。">Drag either relief to rotate both views.</span><button id="reset14"><svg viewBox="0 0 24 24"><path d="M3 10a9 9 0 1 1 2 8M3 4v6h6"/></svg><span data-cn="复位">Reset view</span></button></div>
+</section>
 <div id="lead11">
 <div class="opening11">
-<div class="meta12"><i></i><span data-cn="触觉印迹图谱">Contact atlas</span></div>
+<div class="meta12"><i></i><span data-cn="触觉印迹图谱">Contact atlas</span><button id="compare14" aria-controls="pair14"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h7v16H3zM14 4h7v16h-7z"/></svg><span data-cn="双样本对比">Compare</span></button><button class="share14" title="Copy view link" aria-label="Copy view link"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 15 6-6m-3-3 2-2a4.3 4.3 0 0 1 6 6l-3 3m-5 5-2 2a4.3 4.3 0 0 1-6-6l3-3"/></svg></button></div>
 <h2 data-cn="改变力度，观察印迹。">Vary the load.<br>Read the imprint.</h2>
 <p class="deck11" data-cn="选择一种表面，拖动法向力曲线观察印迹变化。切换到实拍，查看同一时刻的接触。">Choose a surface. Drag along its force curve to see how the imprint changes, or switch to the camera at the same instant.</p>
 <div class="routes11"><button id="watch11"><svg aria-hidden="true" viewBox="0 0 20 20"><path d="M5 3.5v13L16 10z" fill="currentColor" stroke="none"/></svg><span data-cn="回看按压">Watch the press</span></button>
-<a href="#match"><span data-cn="对比不同表面">Compare surfaces</span><span aria-hidden="true">↘</span></a>
+<a href="#match"><span data-cn="标准化采集">Capture protocol</span><span aria-hidden="true">↘</span></a>
 </div></div>
 
 <figure class="spec11">
@@ -2285,8 +2715,8 @@ html{scroll-padding-top:73px}
 <div id="facets11">
 <a href="#actions"><div class="arcs11" aria-hidden="true"><svg viewBox="0 0 210 86"><g fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 14v54m-11-11 11 11 11-11M8 77h26M69 20v48M57 32l12-12 12 12M57 56l12 12 12-12M98 44h48m-13-12 13 12-13 12m-23-24L98 44l12 12M198 46a20 20 0 1 1-17-21m-7-11 9 12-13 5"/></g></svg></div><b data-cn="七种标准动作">Seven actions</b><p data-cn="按压、四向滑动和双向旋转。">One press, four slides and two rotations.</p></a>
 <a href="#dynamics"><div class="arcs11" id="sig11"><svg aria-label="Can lid: relative depth and normal load" viewBox="0 0 210 86" fill="none" stroke-width="2.15" stroke-linecap="round" stroke-linejoin="round"><path stroke="#b75026" d="M3.0,71.9L5.1,66.7L6.6,64.1L9.6,67.2L11.9,67.6L13.3,65.5L15.2,64.8L16.4,66.9L18.6,63.9L19.9,63.9L22.0,65.8L23.2,61.1L25.4,57.3L26.7,57.3L28.8,60.4L30.3,60.1L32.2,61.8L33.5,62.2L35.6,64.4L36.9,64.4L39.1,31.9L40.3,40.8L43.8,26.9L45.9,25.5L47.3,22.7L50.5,19.2L52.6,18.0L54.1,18.0L57.3,18.0L59.5,16.8L60.7,16.1L62.9,17.5L64.1,16.8L66.3,16.8L67.6,17.1L69.7,17.8L73.1,18.5L74.3,18.7L76.5,18.5L77.8,18.5L79.9,18.7L81.3,17.5L83.3,17.5L84.5,17.8L86.7,17.8L88.2,16.4L91.3,17.3L93.5,17.3L95.1,17.3L98.1,17.3L100.3,16.8L101.5,16.8L105.1,16.4L107.1,15.9L108.3,16.1L110.5,16.1L111.8,15.4L113.9,15.4L115.3,15.6L117.3,15.6L118.6,14.7L120.7,14.7L122.0,14.7L125.3,14.7L127.5,14.7L128.8,14.5L130.9,14.2L132.1,14.0L134.4,14.0L137.7,14.0L139.0,14.5L141.1,14.2L142.8,14.2L145.7,14.0L147.9,14.0L149.1,14.5L151.3,14.0L152.5,14.0L154.8,14.0L156.1,14.0L158.1,14.2L159.6,14.0L161.6,14.0L162.8,14.0L166.1,14.0L168.5,14.0L170.7,14.0L173.0,14.0L175.1,14.0L176.4,14.0L178.6,14.0L180.0,14.0L181.9,14.0L183.2,14.0L185.3,14.0L186.8,14.7L188.8,17.5L190.0,18.2L192.1,23.2L193.4,26.7L196.8,38.5L199.0,50.2L200.2,49.8L203.6,49.8L205.8,50.7L207.0,55.4"/><path stroke="#136655" d="M3.0,74.0L5.1,73.5L6.6,73.6L9.6,73.9L11.9,73.9L13.3,73.8L15.2,73.8L16.4,73.4L18.6,73.9L19.9,73.7L22.0,73.3L23.2,73.9L25.4,73.7L26.7,73.6L28.8,73.9L30.3,73.6L32.2,73.6L33.5,73.7L35.6,73.8L36.9,73.9L39.1,72.1L40.3,71.6L43.8,66.2L45.9,63.0L47.3,61.9L50.5,56.3L52.6,54.7L54.1,53.2L57.3,51.4L59.5,50.8L60.7,50.3L62.9,49.5L64.1,48.9L66.3,48.3L67.6,47.6L69.7,47.0L73.1,45.6L74.3,45.1L76.5,44.6L77.8,43.9L79.9,42.1L81.3,42.1L83.3,40.6L84.5,40.4L86.7,40.4L88.2,40.1L91.3,39.2L93.5,37.8L95.1,37.8L98.1,36.5L100.3,35.7L101.5,35.3L105.1,34.3L107.1,34.0L108.3,33.6L110.5,32.2L111.8,31.7L113.9,31.6L115.3,30.8L117.3,29.0L118.6,28.5L120.7,27.4L122.0,27.5L125.3,27.0L127.5,26.7L128.8,26.7L130.9,26.7L132.1,26.1L134.4,24.6L137.7,23.7L139.0,23.2L141.1,23.7L142.8,23.0L145.7,22.2L147.9,20.9L149.1,20.8L151.3,19.8L152.5,20.1L154.8,18.8L156.1,17.1L158.1,15.9L159.6,16.2L161.6,15.8L162.8,15.4L166.1,15.0L168.5,14.8L170.7,15.6L173.0,16.0L175.1,14.7L176.4,14.0L178.6,14.1L180.0,14.9L181.9,16.9L183.2,20.3L185.3,34.5L186.8,43.5L188.8,56.1L190.0,60.7L192.1,66.2L193.4,69.7L196.8,73.8L199.0,74.0L200.2,73.6L203.6,73.8L205.8,74.0L207.0,73.7"/></svg></div><b data-cn="同步多模态信号">Synchronized signals</b><p data-cn="沿同一时轴追踪触觉、力和运动。">Touch, load and motion on one clock.</p></a>
-<a href="#sensors"><div class="sensors11"><img loading="lazy" src="assets/sensors/gelsight-mini.png" alt=""><img loading="lazy" src="assets/sensors/xense.png" alt=""><img loading="lazy" src="assets/sensors/tac3d.png" alt=""><img loading="lazy" src="assets/sensors/dm-tac-x.png" alt=""></div><b data-cn="四款触觉传感器">Four tactile sensors</b><p data-cn="用同一平台控制动作和载荷。">A shared rig and loading protocol.</p></a>
-<a href="#objects"><div class="forms11"><img loading="lazy" src="assets/ed11/shape-011.svg" alt=""><img loading="lazy" src="assets/ed11/shape-324.svg" alt=""><img loading="lazy" src="assets/ed11/shape-367.svg" alt=""></div><b data-cn="从接触到形状">Object geometry</b><p data-cn="从局部接触看到完整物体。">Explore the shapes behind the prints.</p></a>
+<a href="#sensors"><div class="sensors11"><img decoding="async" data-asset14="assets/sensors/gelsight-mini.png" alt=""><img decoding="async" data-asset14="assets/sensors/xense.png" alt=""><img decoding="async" data-asset14="assets/sensors/tac3d.png" alt=""><img decoding="async" data-asset14="assets/sensors/dm-tac-x.png" alt=""></div><b data-cn="四款触觉传感器">Four tactile sensors</b><p data-cn="用同一平台控制动作和载荷。">A shared rig and loading protocol.</p></a>
+<a href="#objects"><div class="forms11"><img decoding="async" data-asset14="assets/ed11/shape-011.svg" alt=""><img decoding="async" data-asset14="assets/ed11/shape-324.svg" alt=""><img decoding="async" data-asset14="assets/ed11/shape-367.svg" alt=""></div><b data-cn="从接触到形状">Object geometry</b><p data-cn="从局部接触看到完整物体。">Explore the shapes behind the prints.</p></a>
 </div>
 </div></div>
 </section>
@@ -2336,7 +2766,7 @@ html{scroll-padding-top:73px}
    <div class="viewType"><button data-depthview="relief" data-cn="深度浮雕">Depth relief</button><button data-depthview="recorded" data-cn="传感器图像">Sensor image</button></div>
   </div>
   <div id="matchesRow"></div>
-  <div class="line footnote"><span id="viewNote"></span><a class="textbtn" href="#dynamics"><span data-cn="查看完整受力过程">Explore the full press</span><svg aria-hidden="true"><use href="#right"/></svg></a></div>
+  <div class="line footnote"><span id="viewNote"></span><span class="matchedHint14" data-cn="选择上方任一表面，从对应的实测帧回看按压。">Select a surface above to open the recording at that frame.</span></div>
  </div>
  <div id="actions" class="sub" hidden>
  <p class="plain" data-cn="在同一物体上查看七个动作：按压的目标是 20 N，四向滑动与顺逆时针旋转均有 5 N 和 15 N 两档目标预载。">Follow seven actions on one object. The press targets 20 N. Each slide and rotation uses two target preloads, 5 N and 15 N.</p>
@@ -2681,7 +3111,7 @@ html{scroll-padding-top:73px}
  <div class="line sectionhead"><h2 data-cn="接触如何变化？">How does contact change?</h2><p data-cn="拖动曲线，对照左侧的相机画面与右侧的接触深度。按压以 20 N 为目标，滑动和旋转各含 5 N 和 15 N 两档目标预载。">Drag a trace to compare the camera view on the left with contact depth on the right. Presses target 20 N. Slides and rotations target preloads of 5 N and 15 N.</p></div>
 <div class="legend10"><span data-cn="实测 |Fz| · 0–25 N">Measured |Fz| · 0–25 N</span><span data-cn="目标载荷">Target load</span></div>
 <div class="index7"><div id="fieldFilter10"><button data-mode="all" aria-pressed="true" data-cn="全部 24">All 24</button><button data-mode="press" aria-pressed="false" data-cn="按压 12">Press 12</button><button data-mode="slide" aria-pressed="false" data-cn="滑动 6">Slide 6</button><button data-mode="rotate" aria-pressed="false" data-cn="旋转 6">Rotate 6</button></div><button class="btn7" id="runField7"><svg aria-hidden="true"><use href="#play"/></svg><span data-cn="顺序播放">Play selection</span></button></div>
-<div class="pairs7" data-scale-n="25">
+<div id="rows14" class="pairs7" data-scale-n="25">
 <article class="study7" data-motion="press">
  <div class="name7"><small>01</small><h3 data-cn="易拉罐顶盖">Can lid</h3><span data-cn="按压">Press</span></div>
  <button class="still7" data-pair7="assets/ed10/lid-press.mp4" data-name="Can lid" data-zh="易拉罐顶盖" aria-label="Open Can lid video">
@@ -2947,6 +3377,7 @@ html{scroll-padding-top:73px}
   <output><b>21.65 N</b><span>5.10 s</span></output>
  </div><div class="mark10"><button class="atPeak10" data-cn="峰值 21.65 N">Peak 21.65 N</button><span data-cn="目标 20 N">Target 20 N</span></div></article>
 </div><div class="foot7"><p data-cn="各曲线共用 0–25 N 纵轴。横轴是每段的原始采集时间。虚线为目标，红点为当前帧实测值。">Every trace uses the same 0–25 N scale. Time follows each recording’s acquisition clock. Dashed lines mark targets; the red dot shows the measured load.</p><a href="#objects" class="jump7"><span data-cn="物体图谱">Object gallery</span><span aria-hidden="true">↓</span></a></div>
+<button class="moreList14" id="moreStudies14" aria-controls="rows14" aria-expanded="false"><span></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 9l7 7 7-7"/></svg></button>
 <details class="key10"><summary data-cn="示例选择与读数">How the examples were selected</summary><p data-cn="这里展示的是说明采集流程的实例。按压从接近零开始，在 18–22 N 范围持续至少 0.25 秒，然后回撤。滑动和旋转分别在 4–6 N 和 13.5–16.5 N 连续保持至少 0.6 秒。阶段按钮跳到各段中点，峰值按钮跳到整段实测最大值。以上范围用于主页选片，不是数据集的验收标准。">These examples illustrate the protocol. Presses rise from near zero, spend at least 0.25 s within 18–22 N and release. For slides and rotations, we selected recordings with at least 0.6 s each at 4–6 N and 13.5–16.5 N. Stage buttons jump to the middle of each hold. Peak shows the highest measured load in the recording. These ranges guide the gallery selection, not dataset inclusion.</p></details>
 </div></section>
 <section class="ch7 pale" id="objects"><div class="wrap section">
@@ -3013,6 +3444,7 @@ html{scroll-padding-top:73px}
 <span hidden data-scan7="assets/ed12/shape-321.svg" data-name="Umbrella" data-zh="雨伞"></span>
 <span hidden data-scan7="assets/ed12/shape-003.svg" data-name="Brush rack rail" data-zh="毛笔架支撑栏"></span>
 <div id="geoGroups" role="group" aria-label="Geometry collections"></div><div id="scans"></div>
+<button class="moreList14" id="moreScans14" aria-controls="scans" aria-expanded="false"><span></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 9l7 7 7-7"/></svg></button>
 <div class="index7" id="sheet7"><span data-cn="468 张采集视图">468 object views</span><span data-cn="每页 48 张">48 per page</span></div><div id="atlas"><button hidden data-specimen="assets/objects/object_131.jpg" aria-label="View 1"></button>
 <button hidden data-specimen="assets/diverse/object_002.jpg" aria-label="View 2"></button>
 <button hidden data-specimen="assets/diverse/object_003.jpg" aria-label="View 3"></button>
@@ -3549,15 +3981,16 @@ html{scroll-padding-top:73px}
 <div class="eyebrow"><b>11</b><span data-cn="论文和作者">Paper &amp; authors</span></div>
 <div class="credit line"><h2>TactileImageNet: A Large-Scale Omnimodal Dataset for Tactile Representation Learning</h2>
 </div>
-<p class="authors">Yingxin Lai<sup>1,5 *</sup> &nbsp; Yafei Zhou<sup>2,5 *</sup> &nbsp; Jianghua Duan<sup>5</sup> &nbsp; Yao Yao<sup>4</sup> &nbsp; Siyu Zhu<sup>3</sup> &nbsp; Jianfei Yang<sup>6</sup> &nbsp; Shuicheng Yan<sup>7</sup> &nbsp; Weihao Yuan<sup>4,5 †</sup></p>
-<p class="aff"><sup>1</sup> Xiamen University &nbsp; <sup>2</sup> Great Bay University &nbsp; <sup>3</sup> Fudan University &nbsp; <sup>4</sup> Nanjing University &nbsp; <sup>5</sup> Daimon Robotics &nbsp; <sup>6</sup> Nanyang Technological University &nbsp; <sup>7</sup> National University of Singapore</p>
+<p class="authors"><span>Yingxin Lai<sup>1,5 *</sup></span><span>Yafei Zhou<sup>2,5 *</sup></span><span>Jianghua Duan<sup>5</sup></span><span>Yao Yao<sup>4</sup></span><span>Siyu Zhu<sup>3</sup></span><span>Jianfei Yang<sup>6</sup></span><span>Shuicheng Yan<sup>7</sup></span><span>Weihao Yuan<sup>4,5 †</sup></span></p>
+<p class="aff"><span><sup>1</sup> Xiamen University</span><span><sup>2</sup> Great Bay University</span><span><sup>3</sup> Fudan University</span><span><sup>4</sup> Nanjing University</span><span><sup>5</sup> Daimon Robotics</span><span><sup>6</sup> Nanyang Technological University</span><span><sup>7</sup> National University of Singapore</span></p>
 <p class="caption" data-cn="* 共同第一作者　 † 通讯作者">* Equal contribution &nbsp;&nbsp; † Corresponding author</p>
 
-<p style="margin-top:20px"><a href="https://github.com/laiyingxin2/TactileImageNet" target="_blank" rel="noopener" data-cn="项目主页源码 ↗">Website source ↗</a></p></section></main>
+<div class="creditActions14"><button id="cite14" data-cn="复制引用信息" aria-describedby="textRef14">Copy reference</button><a href="https://github.com/laiyingxin2/TactileImageNet" target="_blank" rel="noopener" data-cn="项目主页源码 ↗">Website source ↗</a></div><p id="textRef14" hidden>Yingxin Lai, Yafei Zhou, Jianghua Duan, Yao Yao, Siyu Zhu, Jianfei Yang, Shuicheng Yan, and Weihao Yuan. TactileImageNet: A Large-Scale Omnimodal Dataset for Tactile Representation Learning. https://laiyingxin2.github.io/TactileImageNet/</p></section></main>
 <footer class="wrap line"><a class="project11" href="#top" aria-label="TactileImageNet"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none" stroke="#166553" stroke-width="2.7" stroke-linecap="round">
 <path d="M5 18C10 0 35-3 43 16M3 28C8 27 6 9 24 9C37 9 41 20 43 26M4 35C16 30 8 15 24 15C36 15 31 30 44 32M9 40C23 31 14 21 24 21C30 21 24 35 41 39M16 44C23 37 24 31 24 28C24 35 30 42 34 44M23 45L25 41L28 45"/>
 </svg><span>TactileImageNet</span></a>
 <a class="textbtn" href="#top"><span data-cn="回到顶部">Back to top</span> ↑</a></footer>
+<dialog id="drawer14" aria-labelledby="title14"><div class="contents14"><div class="illustration14" aria-hidden="true"><strong>TactileImageNet</strong><span id="mark14"></span></div><div class="toc14"><h2 id="title14" data-cn="全部章节">Contents</h2><button id="close14" aria-label="Close contents"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg></button><div id="chapters14"><a href="#heroAtlas"><span>A</span><b data-cn="触觉印迹图谱">Contact atlas</b></a><a href="#story11"><span>B</span><b data-cn="采集原理">Design principles</b></a><a href="#impression"><span>00</span><b data-cn="按压回放">Press replay</b></a><a href="#standard"><span>01</span><b data-cn="标准化采集">Standardized capture</b></a><a href="#dynamics"><span>02</span><b data-cn="动态分析">Signal dynamics</b></a><a href="#sensors"><span>03</span><b data-cn="触觉传感器">Tactile sensors</b></a><a href="#collection"><span>04</span><b data-cn="采集素材库">Recording gallery</b></a><a href="#evidence"><span>05</span><b data-cn="实验结果">Results</b></a><a href="#fieldNotes"><span>06</span><b data-cn="接触研究">Contact studies</b></a><a href="#objects"><span>07</span><b data-cn="物体形状图谱">Object geometry</b></a><a href="#challenge"><span>08</span><b data-cn="凭触觉猜物">Guess by touch</b></a><a href="#records7"><span>09</span><b data-cn="多模态记录">Aligned records</b></a><a href="#letters"><span>10</span><b data-cn="字母印迹">Letter imprints</b></a><a href="#team"><span>11</span><b data-cn="论文和作者">Paper &amp; authors</b></a></div></div></div></dialog>
 <dialog aria-labelledby="modalTitle" id="modal"><div class="line"><h3 id="modalTitle"></h3><button class="round" aria-label="Close" id="closeBtn"><svg aria-hidden="true"><use href="#close"/></svg></button></div>
 <div id="preview"></div>
 <div class="line mFoot"><div class="row" id="modNav"><button class="round back" id="stepBack" aria-label="Previous"><svg aria-hidden="true"><use href="#right"/></svg></button><span id="mNo" class="mono"></span><button class="round" id="stepNext" aria-label="Next"><svg aria-hidden="true"><use href="#right"/></svg></button></div><div class="row options"><button class="textbtn" id="cameraMode"></button><button class="textbtn" id="queue"></button><a download class="textbtn" id="getFile"><svg aria-hidden="true"><use href="#download"/></svg><span data-cn="下载">Download</span></a></div></div></dialog>
@@ -3581,7 +4014,17 @@ const dialog=$('#modal'),wall=$('#clips'),pair=$('#pair'),compare=$('#compare'),
 const duo=$('#duo'),animated=$('#animated'),theater=$('#theater');
 const activeFlags=new Map(),previewers=new Set();
 let liveEnabled=!reduce,wallEnabled=false,active=4,headToken=0;
-const blockPlayback=()=>dialog.open||document.hidden;
+const drawerOpen14=$('#drawer14');
+const blockPlayback=()=>dialog.open||drawerOpen14.open||document.hidden;
+let atlasState14,restoreGrids14;
+function frameKeys14(el,current,max,set){
+ el.onkeydown=e=>{
+  if(e.ctrlKey||e.metaKey||e.altKey)return;
+  const n=current(),k={ArrowRight:n+1,ArrowUp:n+1,ArrowLeft:n-1,ArrowDown:n-1,Home:0,End:max}[e.key];
+  if(k===undefined)return;e.preventDefault();set(Math.max(0,Math.min(max,k)))
+ }
+}
+
 if(cn){
  document.documentElement.lang='zh-CN';
  $$('[data-cn]').forEach(e=>e.textContent=e.dataset.cn);$('#lang span').textContent='EN';
@@ -3614,6 +4057,7 @@ const observer=new IntersectionObserver(entries=>{
 },{threshold:0});
 [theater,sensor,pair,compare].forEach(v=>observer.observe(v));
 document.addEventListener('visibilitychange',refresh);
+new MutationObserver(refresh).observe(drawerOpen14,{attributes:true,attributeFilter:['open']});
 function monitor(v){posters13.observe(v);previewers.add(v);observer.observe(v)}
 function unwatch(v){posters13.unobserve(v);v.pause();observer.unobserve(v);previewers.delete(v);activeFlags.delete(v);v.removeAttribute('src');v.load()}
 // file: URLs may open in the native media viewer. Do not navigate away from the page.
@@ -3951,10 +4395,10 @@ const getNear=(i,fraction)=>{
   $('#seePress').title=T('Open detailed analysis','打开动态分析');
   c.setAttribute('aria-label',subject(i)+T(' · Relative depth. Drag or use arrow keys.',' · 相对深度。可拖动或用方向键旋转。'));
   const r=records[i];let path=pathFor(r.force.map(f=>Math.abs(f[2])),r.time,340,30,5,25);
-  $('#miniCurve').innerHTML='<path d="'+path+'L340 37H0Z" fill="#ded9cd"/><path d="M0 11H340" fill="none" stroke="#ba0327" stroke-dasharray="4 4" stroke-width=".9"/><path d="'+path+'" stroke="#393630" fill="none" stroke-width="1.9"/><line id="miniHead" y1="1" y2="39" stroke="#e4032b" stroke-width="1.8"/><circle id="headDot" r="4" fill="#e4032b"/>';
+  $('#miniCurve').innerHTML='<path d="'+path+'L340 37H0Z" fill="#ded9cd"/><path d="M0 11H340" fill="none" stroke="#c9491e" stroke-dasharray="4 4" stroke-width=".9"/><path d="'+path+'" stroke="#393630" fill="none" stroke-width="1.9"/><line id="miniHead" y1="1" y2="39" stroke="#e4032b" stroke-width="1.8"/><circle id="headDot" r="4" fill="#e4032b"/>';
   view()
  }
- range.max=1000;range.oninput=()=>{finish();k=getNear(i,+range.value/1000);view()};
+ frameKeys14(range,()=>k,143,value=>{finish();k=value;view()});range.max=1000;range.oninput=()=>{finish();k=getNear(i,+range.value/1000);view()};
  $('#pressView').onclick=play.onclick=()=>running?finish():playFrom(k===kinematics[i].peak||k>141?0:k,143,k===kinematics[i].peak||k>141?6000:6000*(143-k)/144);
  $('#peakPrev').onclick=()=>pick(-1);$('#peakNext').onclick=()=>pick(1);
  $('#seePress').onclick=()=>{finish();choose(i,k);location.hash='dynamics'};
@@ -3998,11 +4442,11 @@ function mark(frame){
 function chart(r){
  let graph='',d=kinematics[selected];
  for(let j=0;j<=4;j++)graph+='<path d="M0 '+(14+31.5*j)+'H850" stroke="#ded4c2" opacity=".22" stroke-dasharray="4 5"/>';
- const colors=['#fcf7e7','#ff6877','#d9be6b'];
+ const colors=['#faf9f5','#ff986c','#91c4ec'];
  lines.forEach((label,j)=>{
   const path=pathFor(r.time.map((t,k)=>channel(j,selected,k)),r.time,850,126,14,maxReadout(j,selected));
   const b=$('[data-series='+label+']');b.style.setProperty('--line',colors[j]);
-  const on=j!==2;b.setAttribute('aria-pressed',on);
+  const on=b.hasAttribute('aria-pressed')?b.getAttribute('aria-pressed')==='true':j!==2;b.setAttribute('aria-pressed',on);
   graph+='<g id="line'+j+'" opacity="'+(on?1:0)+'"><path d="'+path+'" fill="none" stroke="'+colors[j]+'" stroke-width="2.6" vector-effect="non-scaling-stroke" stroke-linejoin="round"/><circle id="dot'+j+'" r="5.5" fill="'+colors[j]+'" stroke="#1d1c18" stroke-width="2"/></g>';
   b.onclick=()=>{const show=b.getAttribute('aria-pressed')!=='true';
    if(!show&&$$('.channels button[aria-pressed=true]').length===1)return;
@@ -4035,6 +4479,7 @@ pair.onplay=()=>{compare.pause();sensor.pause();toggle.innerHTML=icon('pause');c
 pair.onpause=()=>{toggle.innerHTML=icon('play');cancelAnimationFrame(raf)};
 pair.onended=()=>mark(143);
 toggle.onclick=pair.onclick=()=>{if(!pair.paused){pair.pause();return}if(lastFrame===records[selected].refFrame||lastFrame>=142)seek(0);safePlay(pair)};
+frameKeys14(scrub,()=>lastFrame,143,n=>{pair.pause();seek(n)});
 scrub.oninput=()=>{pair.pause();seek(getNear(selected,+scrub.value/1000))};
 $('#toRelief').onclick=()=>{pair.pause();runLive(false);liveRecord(selected,false,lastFrame);if(!theater.classList.contains('enlarged'))toggleWide()};
 order.forEach(i=>{
@@ -4117,7 +4562,7 @@ function playAction10(j,play=false){
  const read=k=>{
   k=Math.max(0,Math.min(n-1,k));$('#actionValue10').textContent='|Fz| '+f[k].toFixed(2)+' N · '+t[k].toFixed(2)+' s';
   compare.dataset.frame=k;
-  const pct=t[k]/t[n-1];bar.value=Math.round(10000*pct);bar.style.background='linear-gradient(to right,#ba0327 '+100*pct+'%,#dedcd8 '+100*pct+'%)';
+  const pct=t[k]/t[n-1];bar.value=Math.round(10000*pct);bar.style.background='linear-gradient(to right,#cb4b1d '+100*pct+'%,#dedcd8 '+100*pct+'%)';
   bar.setAttribute('aria-valuetext',$('#actionValue10').textContent)
  };
  $('#actUnit10').textContent=j?T('Targets 5 / 15 N','目标 5 / 15 N'):T('Target 20 N','目标 20 N');
@@ -4140,6 +4585,7 @@ function playAction10(j,play=false){
   if(!compare.paused){compare.pause();return}
   if(compare.ended||+compare.dataset.frame===peak||+compare.dataset.frame===n-1){compare.onloadedmetadata=null;compare.currentTime=0;read(0)}safePlay(compare)
  };
+ frameKeys14(bar,()=>+compare.dataset.frame,n-1,go);
  bar.oninput=()=>{const wanted=+bar.value/10000*t[n-1];let k=0;for(let j=1;j<n;j++)if(Math.abs(t[j]-wanted)<Math.abs(t[k]-wanted))k=j;go(k)};
  bar.onkeydown=e=>{if(['ArrowRight','ArrowLeft','ArrowUp','ArrowDown'].includes(e.key)){e.preventDefault();go(Math.max(0,Math.min(n-1,+compare.dataset.frame+(['ArrowRight','ArrowUp'].includes(e.key)?1:-1))))}};
  compare.onplay=()=>{btn.innerHTML=icon('pause');pair.pause();sensor.pause();cancelAnimationFrame(job10);step()};
@@ -4227,7 +4673,7 @@ new IntersectionObserver(([e])=>{on=e.isIntersecting;status()}).observe(root);
 if(tabs.length){
  status();$('[data-protocol="compareLab"]').addEventListener('click',()=>{if(!streams.length)fill(0)});
  document.addEventListener('visibilitychange',status);
- const state13=new MutationObserver(status);state13.observe(dialog,{attributes:true,attributeFilter:['open']});state13.observe(theater,{attributes:true,attributeFilter:['class']})
+ const state13=new MutationObserver(status);state13.observe(drawerOpen14,{attributes:true,attributeFilter:['open']});state13.observe(dialog,{attributes:true,attributeFilter:['open']});state13.observe(theater,{attributes:true,attributeFilter:['class']})
 }
 })();
 
@@ -4270,7 +4716,7 @@ function visit(i){
  $('#reveal').onclick=()=>{if(done){replies=[];visit(0)}else{replies[i]=-1;visit(i)}};
  $('#nextStudy').onclick=()=>visit((i+1)%5)
 }
-visit(0)
+near13($('#challenge'),()=>{if(!$('#mysteryImage').getAttribute('src'))visit(0)})
 })();
 
 const searchBox=$('#lookup');searchBox.placeholder=T('Object or action','搜索物体或动作');searchBox.setAttribute('aria-label',T('Search objects or actions in English or Chinese','中英文搜索物体或动作'));
@@ -4292,14 +4738,15 @@ $('#printBack').onclick=()=>scrollPrints(-1);$('#printNext').onclick=()=>scrollP
 
 ;(()=>{
  const bar=$('#mast'),meter=$('#pageLine');
- const links=$$('nav a'),targets=links.map(a=>$(a.hash));
+ const links=$$('#primary13 a'),targets=$$('#chapters14 a').map(a=>$(a.hash));
+ const owners14=[0,1,0,1,2,1,3,4,3,5,3,3,3,6];
  function arrange(){update()}
  let busy=false,prevSection13=-2;
  function update(){
   busy=false;const h=document.documentElement.scrollHeight-innerHeight,pt=window.scrollY;
   let idx=-1;targets.forEach((t,i)=>{if(t.getBoundingClientRect().top<=Math.min(innerHeight*.46,335))idx=i});
   bar.classList.toggle('pinned',pt>40);meter.style.transform='scaleX('+Math.max(0,Math.min(1,pt/Math.max(h,1)))+')';
-  if(h-pt<8)idx=targets.length-1;
+  if(idx>=0)idx=owners14[idx];if(h-pt<8)idx=links.length-1;
   if(prevSection13===idx)return;prevSection13=idx;
   links.forEach((l,i)=>{if(idx===i)l.setAttribute('aria-current','location');else l.removeAttribute('aria-current')})
  }
@@ -4365,7 +4812,7 @@ $('#printBack').onclick=()=>scrollPrints(-1);$('#printNext').onclick=()=>scrollP
   $('#viewNote').textContent=kind==='relief'?T("Top: camera. Bottom: depth relative to each object's own peak. Labels show measured force.","上为实拍，下为按各自记录峰值归一化的深度。标注为实测力。"):T('Top: camera. Bottom: recorded tactile map. Labels show measured force.','上为实拍，下为对应的触觉图。标注为实测力。')
  }
  switches.forEach(b=>b.onclick=()=>depthView(b.dataset.depthview));depthView('relief');
- $$('[data-newton]').forEach(b=>b.onclick=()=>setLoad(+b.dataset.newton));setLoad(10);
+ $$('[data-newton]').forEach(b=>b.onclick=()=>setLoad(+b.dataset.newton));near13($('#standard'),()=>{if(!matchesById[0].hasAttribute('data-k'))setLoad(10)});
  function jumpTab(){const h=location.hash.slice(1);
   for(let key of ['protocol'])for(let b of $$('[data-'+key+']')){
    if(b.dataset[key]===h){b.click();b.closest('section').scrollIntoView()}
@@ -4403,6 +4850,7 @@ $('#printBack').onclick=()=>scrollPrints(-1);$('#printNext').onclick=()=>scrollP
  const guard=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)e.target.pause()}));
  new MutationObserver(()=>{if(dialog.open)pause()}).observe(dialog,{attributes:true,attributeFilter:['open']});
  document.addEventListener('visibilitychange',()=>{if(document.hidden)pause()});
+ new MutationObserver(()=>{if(drawerOpen14.open)pause()}).observe(drawerOpen14,{attributes:true,attributeFilter:['open']});
  shelf.forEach((card,i)=>{
   const [peak,f,t]=traces[i],n=f.length,x=j=>t[j]/t[n-1],y=v=>46-44*v/scales;
   const v=card.querySelector('video'),slider=card.querySelector('input'),marker=card.querySelector('.trace7 i'),toggle=card.querySelector('.toggle7');
@@ -4541,9 +4989,9 @@ function swatch(el,r){
  }
  ctx.putImageData(pix,0,0)
 }
-function render(){
- pending=0;
- const r=atlas11[active],frame=step===3?r:r.earlier[step];generate(frame,r);
+function render(){pending=0;surface14(canvas,g,atlas11[active],step,rotation,tilt)}
+function surface14(canvas,g,r,step,rotation,tilt){
+ const frame=step===3?r:r.earlier[step];generate(frame,r);
  canvas.dataset.source=r.id;canvas.dataset.index=frame.frame;
  const theta=r.yaw+rotation,pitch=.575+tilt,cos=Math.cos(theta),sin=Math.sin(theta),e=Math.sin(pitch),zscale=r.height*Math.cos(pitch);
  const p=palettes[r.color],w=canvas.width,h=canvas.height;
@@ -4577,7 +5025,9 @@ const plates=atlas11.map((r,i)=>{
  const b=document.createElement('button');b.className='print11';b.dataset.id=r.id;b.setAttribute('aria-label',T('View ','查看')+T(r.en,r.zh));b.innerHTML='<canvas width="288" height="216" aria-hidden="true"></canvas><span>'+T(r.en,r.zh)+'</span>';
  swatch(b.firstChild,r);
  const cover=document.createElement('div');cover.className='onHover11';cover.setAttribute('aria-hidden','true');
- const peak=new Image();peak.loading='lazy';peak.alt='';peak.src=local('assets/ed10/'+r.id+'-cam.jpg');cover.appendChild(peak);b.appendChild(cover);
+ const peak=new Image();peak.loading='lazy';peak.alt='';
+ const reveal=()=>{if(!peak.hasAttribute('src'))peak.src=local('assets/ed10/'+r.id+'-cam.jpg')};
+ b.addEventListener('pointerenter',reveal,{once:true});b.addEventListener('focus',reveal,{once:true});cover.appendChild(peak);b.appendChild(cover);
  band.appendChild(b);b.onclick=()=>select(i,true);return b
 });
 const rgbPath=(r,j)=>j===3?'assets/ed10/'+r.id+'-cam.jpg':'assets/ed11/'+r.id+'-'+j+'.jpg';
@@ -4658,7 +5108,7 @@ function select(i,animate){
   b.onclick=()=>loadFrame(j);controls.appendChild(b)
  });
  const pal=palettes[r.color];$id('legend11').style.setProperty('--atlas-ramp','linear-gradient(90deg,'+pal.join(',')+')');
- loadFrame(3);
+ loadFrame(step);
  $id('counter11').textContent=zero(active+1)+' / '+atlas11.length;
  plates.forEach((b,i)=>b.setAttribute('aria-pressed',i===active));
  if(animate){
@@ -4677,6 +5127,115 @@ canvas.ondblclick=()=>{rotation=tilt=0;paint()};
 canvas.onkeydown=e=>{let n=['ArrowLeft','ArrowRight','ArrowUp','ArrowDown','Home'].indexOf(e.key);if(n<0)return;e.preventDefault();if(n===4){rotation=tilt=0}else{rotation+=[-.14,.14,0,0][n];tilt=Math.max(-.32,Math.min(.65,tilt+[0,0,.09,-.09][n]))}paint()};
 band.onkeydown=e=>{if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();select(active+(e.key==='ArrowRight'?1:-1),true);plates[active].focus({preventScroll:true})}};
 select(0,false);
+// Two existing measurements, one reference setting. No interpolation of loads or times.
+const panel14=$id('pair14'),pairNodes14=[],trip14={a:0,b:13,level:3,camera:false,turn:0,bend:0};
+let req14=0,drag14=null;
+const lab14=r=>T(r.en,r.zh),isPair14=()=>!panel14.hidden;
+function draw14(){
+ req14=0;
+ if(!isPair14()||trip14.camera)return;
+ for(const o of pairNodes14){
+  const c=o.canvas;
+  surface14(c,c.getContext('2d'),atlas11[trip14[o.key]],trip14.level,trip14.turn,trip14.bend);
+ }
+}
+function schedule14(){if(!req14)req14=requestAnimationFrame(draw14)}
+function resetPair14(){trip14.turn=0;trip14.bend=0;schedule14()}
+for(const [i,key]of ['a','b'].entries()){
+ const row=document.createElement('div'),letter=key.toUpperCase();
+ row.className='plate14';
+ row.innerHTML='<div class="line14"><label><span>'+letter+'</span><select aria-label="'+T('Surface ','表面 ')+letter+'"></select><svg viewBox="0 0 16 16"><path d="m3 6 5 5 5-5"/></svg></label><output></output></div><div class="pairPic14"><canvas tabindex="0" width="1080" height="666"></canvas><img alt="" hidden></div><div class="bottom14"><small></small><button><svg viewBox="0 0 16 16"><path stroke="none" fill="currentColor" d="M4 2.5V14L13 8z"/></svg>'+T('Play recording','回看按压')+'</button></div>';
+ $id('duet14').append(row);
+ const q=s=>row.querySelector(s),selector=q('select'),c=q('canvas');
+ for(const [k,r] of atlas11.entries())selector.add(new Option(lab14(r),String(k)));
+ const o={key,selector,canvas:c,photo:q('img'),out:q('output'),tag:q('small'),play:q('button')};
+ pairNodes14.push(o);
+ selector.onchange=()=>{const alt=key==='a'?'b':'a';if(+selector.value===trip14[alt])trip14[alt]=trip14[key];trip14[key]=+selector.value;paintPair14()};
+ c.onpointerdown=e=>{if(e.button||!e.isPrimary)return;drag14=[e.clientX,e.clientY,trip14.turn,trip14.bend];c.setPointerCapture(e.pointerId)};
+ c.onpointermove=e=>{if(!drag14)return;const [x,y,a,t]=drag14;trip14.turn=a+(e.clientX-x)*.011;trip14.bend=Math.max(-.32,Math.min(.65,t+(y-e.clientY)*.005));schedule14()};
+ c.onpointerup=c.onpointercancel=c.onlostpointercapture=()=>drag14=null;
+ c.ondblclick=resetPair14;
+ c.onkeydown=e=>{let n=['ArrowLeft','ArrowRight','ArrowUp','ArrowDown','Home'].indexOf(e.key);if(n<0)return;
+  e.preventDefault();if(n===4)return resetPair14();trip14.turn+=[-.14,.14,0,0][n];trip14.bend=Math.max(-.32,Math.min(.65,trip14.bend+[0,0,.09,-.09][n]));schedule14()};
+ o.play.onclick=()=>show(pairNodes14.map(p=>{const d=atlas11[trip14[p.key]];return {title:lab14(d)+T(' · Camera + contact depth',' · 实拍与接触深度'),url:'assets/ed10/'+d.id+'.mp4'}}),i)
+}
+function paintPair14(){
+ const j=trip14.level;
+ $$('#loads14 button').forEach((b,i)=>b.setAttribute('aria-pressed',i===j));
+ $id('depth14').setAttribute('aria-pressed',!trip14.camera);
+ $id('cam14').setAttribute('aria-pressed',trip14.camera);
+ $('.hint14').hidden=trip14.camera;
+ for(const o of pairNodes14){
+  const ix=trip14[o.key],r=atlas11[ix],m=j===3?r:r.earlier[j],value=m.N.toFixed(2)+' N',name=lab14(r);
+  o.selector.value=String(ix);
+  o.out.textContent=value;o.out.setAttribute('aria-label',T('Measured normal force: ','实测法向力：')+value);
+  o.tag.textContent=T('Time  ','采集时间  ')+raw13[r.id][0][m.frame].toFixed(2)+' s';
+  o.play.setAttribute('aria-label',T('Play recording of ','播放记录：')+name);
+  o.canvas.hidden=trip14.camera;o.photo.hidden=!trip14.camera;
+  if(trip14.camera){
+   o.photo.src=local(rgbPath(r,j));o.photo.dataset.index=m.frame;o.photo.alt=name+' · '+value
+  }
+  o.canvas.setAttribute('aria-label',name+' · '+value+T('. Drag or use arrows to rotate both views.','。拖动或使用方向键同步旋转。'))
+ }
+ schedule14()
+}
+$$('#loads14 button').forEach((b,i)=>b.onclick=()=>{trip14.level=i;paintPair14()});
+$id('cam14').onclick=()=>{trip14.camera=true;paintPair14()};
+$id('depth14').onclick=()=>{trip14.camera=false;paintPair14()};
+$id('reset14').onclick=resetPair14;
+function enter14(settings,scroll=true){
+ Object.assign(trip14,settings);panel14.hidden=false;core.classList.add('paired14');paintPair14();
+ if(scroll){core.scrollIntoView({block:'start',behavior:'instant'});$id('pairTitle14').focus({preventScroll:true})}
+}
+function leave14(scroll){
+ if(!isPair14())return;
+ panel14.hidden=true;core.classList.remove('paired14');
+ step=trip14.level;actual=trip14.camera;select(trip14.a,true);
+ if(scroll){core.scrollIntoView({block:'start',behavior:'instant'});$id('compare14').focus({preventScroll:true})}
+}
+$id('compare14').onclick=()=>enter14({a:active,b:active===trip14.b?(active===0?13:0):trip14.b,level:step,camera:actual,turn:0,bend:0});
+$id('single14').onclick=()=>leave14(true);
+function viewParams14(){
+ const pair=isPair14(),m=pair?trip14.level:step;
+ const u=new URL(location.href);
+ if(location.protocol==='file:'){u.href='https://laiyingxin2.github.io/TactileImageNet/'}
+ u.search='';u.hash='heroAtlas';
+ if(cn)u.searchParams.set('lang','zh');
+ u.searchParams.set('touch',atlas11[pair?trip14.a:active].id);
+ if(pair)u.searchParams.set('against',atlas11[trip14.b].id);
+ u.searchParams.set('load',['5','10','15','peak'][m]);
+ if(pair?trip14.camera:actual)u.searchParams.set('view','camera');
+ return u.href
+}
+const copyInput14=$id('copyLine14'),copyStatus14=$id('copyStatus14');
+let copyTimer14;
+$$('.share14').forEach(b=>b.onclick=async()=>{
+ const url=viewParams14();clearTimeout(copyTimer14);copyInput14.hidden=true;
+ try{
+  await navigator.clipboard.writeText(url);copyStatus14.textContent=T('View link copied','视图链接已复制');
+  copyTimer14=setTimeout(()=>copyStatus14.textContent='',2000)
+ }catch{
+  copyStatus14.textContent=T('Copy this link','复制此链接');copyInput14.hidden=false;copyInput14.value=url;copyInput14.focus();copyInput14.select()
+ }
+});
+copyInput14.onblur=()=>{copyInput14.hidden=true;copyStatus14.textContent=''};
+copyInput14.onkeydown=e=>{if(e.key==='Escape')copyInput14.blur()};
+atlasState14={
+ get:()=>isPair14()?{...trip14}:null,
+ leave:()=>leave14(false),
+ apply:config=>{if(config&&atlas11[config.a]&&atlas11[config.b]&&config.a!==config.b&&[0,1,2,3].includes(config.level))enter14(config,false)},
+ init:()=>{
+ const q=new URLSearchParams(location.search),pos=k=>atlas11.findIndex(o=>o.id===q.get(k));
+ const a=pos('touch'),b=pos('against');if(a<0)return;
+ const n=['5','10','15','peak'].indexOf(q.get('load')),j=n<0?3:n;
+ actual=q.get('view')==='camera';step=j;select(a,false);
+ const picked=plates[a];band.scrollLeft=picked.offsetLeft-(band.clientWidth-picked.offsetWidth)/2;
+ if(b>=0&&a!==b)enter14({a,b,level:j,camera:actual,turn:0,bend:0},false);
+ }
+};
+if(cn){$id('loads14').setAttribute('aria-label','参考载荷');$$('.share14').forEach(b=>{b.ariaLabel=b.textContent.trim()||'复制当前视图链接';b.title=b.ariaLabel});copyInput14.ariaLabel='视图链接'}
+
+
 })();
 ;(()=>{
  const items=[{"en":"Crinkled fabric","zh":"泡泡皱","src":"crinkle-press","frame":86,"force":21.4085179},{"en":"Rough bark","zh":"粗糙树皮","src":"bark-press","frame":165,"force":20.5559126},{"en":"Fork tines","zh":"叉齿","src":"fork-press","frame":83,"force":20.9550877},{"en":"Notebook coil","zh":"笔记本线圈","src":"coil-press","frame":100,"force":20.4738013},{"en":"Dry leaf","zh":"干树叶","src":"dry-leaf-press","frame":126,"force":21.1873181}],hero=$('#overture12'),pics=$$('#mount12 img'),buttons=$$('[data-scene12]'),play=$('#motion12');
@@ -4685,7 +5244,7 @@ select(0,false);
  const delay=9600;
  function schedule(){
   clearTimeout(timer);progress?.cancel();
-  const moving=running&&visible&&!document.hidden&&!dialog.open;
+  const moving=running&&visible&&!blockPlayback();
   hero.classList.toggle('still12',!moving);
   if(moving){
    if(!reduce)progress=buttons[index].lastElementChild.animate([{transform:'scaleX(.02)'},{transform:'scaleX(1)'}],{duration:delay,fill:'forwards'});
@@ -4725,7 +5284,7 @@ select(0,false);
   p.decode().then(()=>{if(key===seq)display(i)}).catch(()=>{if(key===seq)motion(false)})
  }
  function explore(){
-  motion(false);$('#band11 .print11[data-id="'+items[index].src+'"]').click();$('#legend11').click();
+  motion(false);atlasState14.leave();$('#band11 .print11[data-id="'+items[index].src+'"]').click();$('#steps11 button:last-child').click();$('#legend11').click();
   const el=$('#heroAtlas');el.focus({preventScroll:true});el.scrollIntoView({block:'start',behavior:reduce?'instant':'smooth'})
  }
  $('#match12').onclick=explore;
@@ -4743,7 +5302,7 @@ select(0,false);
  hero.addEventListener('touchstart',e=>touch=e.touches.length===1?e.touches[0]:null,{passive:true});
  hero.addEventListener('touchend',e=>{if(touch){let t=e.changedTouches[0],dx=touch.clientX-t.clientX;if(Math.abs(dx)>47&&Math.abs(t.clientY-touch.clientY)<Math.abs(dx)*.62)change(requested+(dx<0?1:-1),true);touch=null}},{passive:true});
  new IntersectionObserver(([e])=>{const inView=e.isIntersecting&&e.intersectionRatio>=.12;if(visible!==inView){visible=inView;schedule()}},{threshold:[0,.12]}).observe(hero);
- document.addEventListener('visibilitychange',schedule);dialog.addEventListener('close',schedule);
+ document.addEventListener('visibilitychange',schedule);dialog.addEventListener('close',schedule);new MutationObserver(schedule).observe(drawerOpen14,{attributes:true,attributeFilter:['open']});
  hero.addEventListener('focusin',e=>{if(e.target.matches(':focus-visible')&&running&&e.target!==play)motion(false)});
  motion(running);display(0);
  const shelf=$$('#profiles12 button');
@@ -4843,6 +5402,260 @@ select(0,false);
 })();
 
 ;(()=>{
+// The index follows sections in actual reading order, including the sections between primary links.
+;(()=>{
+ const drawer=$('#drawer14'),openers=[$('#index14'),$('#mobileIndex14')],anchors=$$('#drawer14 a'),sections=anchors.map(a=>$(a.hash));
+ let current='';
+ function showContents(){
+  if(dialog.open||drawer.open)return;
+  document.querySelector('#drawer14 .illustration14').style.backgroundImage='linear-gradient(180deg,#090a0be8,#090a0b08 60%,#090a0bbe),url("'+$('#mount12 .in12').src+'")';
+  $('#mark14').textContent=$('#material12').textContent;
+  const now=sections.filter(t=>t.getBoundingClientRect().top<=Math.min(innerHeight*.44,310)).at(-1);
+  current=now?.id||'';
+  anchors.forEach(a=>{if(a.hash==='#'+current)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current')});
+  drawer.showModal();openers.forEach(b=>b.setAttribute('aria-expanded','true'));$('#close14').focus({preventScroll:true});
+ }
+ openers.forEach(b=>{b.onclick=()=>{if($('#primary13').classList.contains('opened'))$('#navToggle').click();showContents()}});
+ drawer.addEventListener('close',()=>openers.forEach(b=>b.setAttribute('aria-expanded','false')));
+ drawer.addEventListener('click',e=>{if(e.target===drawer)drawer.close()});
+ $('#close14').onclick=()=>drawer.close();
+ anchors.forEach(a=>a.onclick=e=>{
+  if(e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;
+  e.preventDefault();drawer.close();const dest=$(a.hash);
+  if(location.hash!==a.hash)history.pushState(null,'',a.hash);
+  dest.setAttribute('tabindex','-1');dest.focus({preventScroll:true});dest.scrollIntoView({block:'start',behavior:'instant'});
+ });
+ if(cn){
+  $('#index14').title='目录';$('#index14').setAttribute('aria-label','打开完整目录');$('#close14').setAttribute('aria-label','关闭目录');
+  $('#primary13').setAttribute('aria-label','主要章节');$('#reset13').title='重置视角';
+ }
+ // Long stretches of similar cards have an explicit overview and full listing.
+ function spread(root,b,controls,selector,visible,total){
+  const preview=$L=>root.classList.toggle('short14',$L);
+  const set=v=>{
+   preview(v);b.setAttribute('aria-expanded',String(!v));
+   b.querySelector('span').textContent=v?visible:total;
+  };
+
+  b.onclick=()=>{
+   if(root.classList.contains('short14')){
+    const next=[...root.querySelectorAll(selector)].find(x=>!x.getClientRects().length);
+    set(false);if(next){next.scrollIntoView({block:'center',behavior:'instant'});(next.matches('button')?next:next.querySelector('button'))?.focus({preventScroll:true})}
+   }else{
+    root.querySelectorAll('video').forEach(v=>v.pause());set(true);
+    controls.scrollIntoView({block:'start',behavior:'instant'});controls.querySelector('button')?.focus({preventScroll:true})
+   }
+  };
+  return set
+ }
+ const area=$('.pairs7'),grid14=$('#scans'),f14=$('#moreStudies14'),g14=$('#moreScans14');
+ const studies=spread(area,f14,$('#fieldFilter10'),'.study7',T('Show all 24 traces','查看全部 24 条曲线'),T('Show highlights','收起曲线'));
+ const scans14=spread(grid14,g14,$('#shapeBar13'),'button',T('Show all 72 shapes','查看全部 72 个形状'),T('Show highlights','收起形状'));
+ function studyUpdate(compact){
+  const all=$('#fieldFilter10 [aria-pressed="true"]').dataset.mode==='all';
+  f14.hidden=!all;studies(compact&&all);
+ }
+ function scanUpdate(compact){
+  const all=$('#geoGroups button').getAttribute('aria-pressed')==='true'&&!$('#shapeQuery13').value;
+  g14.hidden=!all;scans14(compact&&all);
+ }
+ $$('#fieldFilter10 button').forEach(b=>b.addEventListener('click',()=>studyUpdate(false)));
+ $$('button#geoTab,#geoGroups button,#clearShapes13,#shapeNone13 button').forEach(b=>b.addEventListener('click',()=>scanUpdate(false)));
+ $('#shapeQuery13').addEventListener('input',()=>scanUpdate(false));
+ $('#shapeQuery13').addEventListener('keydown',e=>{if(e.key==='Escape')scanUpdate(false)});
+ $('#profiles12 .more12').addEventListener('click',()=>{
+  $('#clearShapes13').click();scanUpdate(false)
+ });
+ studyUpdate(true);scanUpdate(true);
+ restoreGrids14=(st,sh)=>{studyUpdate(st);scanUpdate(sh)};
+ // Load the actual, full-size geometry only where it can be seen.
+ const cards=$$('.wall12 img[data-asset14],#facets11 img[data-asset14]');
+ const lazy=new IntersectionObserver(es=>es.forEach(e=>{
+  if(e.isIntersecting){const img=e.target;img.src=local(img.dataset.asset14);lazy.unobserve(img)}
+ }),{rootMargin:'180px 0px'});
+ cards.forEach(img=>lazy.observe(img));
+})();
+
+// Keep the published aggregate independent of the rounded, per-task scores.
+;(()=>{
+ const section=$('#evidence'),chart=$('#bars'),rows=Array.from(chart.children);
+ const method=section.querySelector('.methodIntro'),head=section.querySelector('.sectionhead h2');
+ head.lang='en';
+ method.querySelector('h3').textContent=T('How does the surface move?','接触表面如何运动？');
+ const metric=method.querySelector('.crossScore b');
+ const percent=document.createElement('span');
+ percent.textContent='%';metric.textContent=metric.textContent.replace('%','');metric.append(percent);
+ const title=section.querySelector('#efficiency h3'),summary=section.querySelector('#efficiency>div:first-child p');
+ title.textContent=T('Half the training data, lower error on all four targets.','训练数据减半，四项预测误差更低。');
+ summary.textContent=T('In the data-scaling study, DTT uses 50% of the training data and AnyTouch 2 uses 100%.','数据规模实验中，DTT 使用 50% 的训练数据，AnyTouch 2 使用全部训练数据。');
+ const table=section.querySelector('.tableArea table');
+ table.setAttribute('aria-label',T('Physical prediction errors by training data fraction','不同训练数据比例下的物理量预测误差'));
+ table.nextElementSibling.id='units14';table.setAttribute('aria-describedby','units14');
+ for(const h of table.tHead.rows[0].cells)h.scope='col';
+ for(const row of table.tBodies[0].rows){
+  const h=document.createElement('th');h.scope='row';h.textContent=row.cells[0].textContent;row.cells[0].replaceWith(h)
+ }
+ const body=section.querySelector('#simulated .bench>div:first-child p');
+ body.textContent=T('Across eight tasks with the same ACT architecture and training budget, mean success rises from 51.8% with AnyTouch 2 to 63.6% with DTT Fusion.','在相同 ACT 架构和训练预算下，将 AnyTouch 2 换成 DTT Fusion，八项任务的平均成功率从 51.8% 提升至 63.6%。');
+ const pp=T('percentage points','个百分点');
+ for(const label of section.querySelectorAll('.gain span'))label.title=pp;
+ const legend=section.querySelector('#simulated .legend'),sort=document.createElement('button'),status=document.createElement('span');
+ sort.id='sortGain14';sort.type='button';sort.setAttribute('aria-controls','bars');sort.setAttribute('aria-pressed','false');
+ sort.innerHTML=T('Sort by gain','按提升排序')+'<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 5h9M3 10h6M3 15h3M15 4v12m-3-3 3 3 3-3"/></svg>';
+ status.className='announce14';status.setAttribute('role','status');
+ legend.append(sort);chart.after(status);
+ chart.setAttribute('role','list');chart.setAttribute('aria-label',T('UniVTAC success rates','UniVTAC 各任务成功率'));
+ rows.forEach((row,i)=>{
+  const [en,zh,a,b]=scores[i],delta=b-a;
+  row.dataset.gain=String(delta);row.setAttribute('role','listitem');
+  row.querySelector('div').setAttribute('aria-hidden','true');
+  const gain=document.createElement('strong');gain.className='delta14';
+  gain.textContent=(delta>0?'+':'')+delta+' pp';gain.title=T('Gain: ','提升：')+delta+' '+pp;
+  row.append(gain);
+  // Read the method with each value, even when the visual legend has scrolled away.
+  const sr=document.createElement('span');sr.className='announce14';
+  sr.textContent='ACT + AnyTouch 2: '+a+'%. ACT + DTT Fusion: '+b+'%. '+gain.title+'.';
+  row.querySelector('b').setAttribute('aria-hidden','true');gain.setAttribute('aria-hidden','true');
+  row.append(sr)
+ });
+ sort.onclick=()=>{
+  const descending=sort.getAttribute('aria-pressed')!=='true';
+  const ordered=descending?[...rows].sort((a,b)=>Number(b.dataset.gain)-Number(a.dataset.gain)):rows;
+  const old=rows.map(row=>row.getBoundingClientRect().top);
+  chart.replaceChildren(...ordered);
+  sort.setAttribute('aria-pressed',String(descending));
+  status.textContent=descending?T('Tasks sorted by gain, highest first.','已按成功率提升从高到低排序。'):T('Original task order restored.','已恢复原任务顺序。');
+  if(matchMedia('(prefers-reduced-motion: reduce)').matches||!rows[0]?.animate)return;
+  const offsets=rows.map((row,i)=>old[i]-row.getBoundingClientRect().top);
+  rows.forEach((row,i)=>{if(offsets[i])row.animate([{transform:'translateY('+offsets[i]+'px)'},{transform:'none'}],{duration:225,easing:'cubic-bezier(.22,.61,.36,1)'})})
+ };
+})();
+
+// Inspect stills without interfering with the existing dialog queue or native video controls.
+;(()=>{
+ const frame=$('#preview'),tools=document.createElement('div');
+ tools.id='zoomTools14';tools.hidden=true;tools.setAttribute('role','group');
+ tools.setAttribute('aria-label',T('Image magnification','图像缩放'));
+ $('#modNav').after(tools);
+ const control=(id,label,path)=>{
+  const b=document.createElement('button');b.type='button';b.id=id;b.title=label;
+  b.setAttribute('aria-label',label);b.setAttribute('aria-controls','preview');
+  if(path)b.innerHTML='<svg aria-hidden="true" viewBox="0 0 20 20"><path d="'+path+'"/></svg>';
+  tools.appendChild(b);return b
+ };
+ const minus=control('zoomOut14',T('Zoom out (−)','缩小（−）'),'M3 10H17'),
+ fit=control('zoomReset14',T('Fit to window (0)','恢复原始视图（0）')),
+ plus=control('zoomIn14',T('Zoom in (+)','放大（+）'),'M3 10H17M10 3V17');
+ $('#modalTitle').setAttribute('aria-live','polite');
+ $('#modalTitle').setAttribute('aria-atomic','true');
+ const pointers=new Map(),max=4,clamp=(v,b)=>Math.max(-b,Math.min(b,v));
+ let img=null,z=1,x=0,y=0,start=null,pinch=null,lastTap=null;
+ function draw(){
+  if(!img)return;
+  const w=frame.clientWidth,h=frame.clientHeight,iw=img.naturalWidth||w,ih=img.naturalHeight||h;
+  const fitScale=Math.min(w/iw,h/ih)*z;
+  x=clamp(x,Math.max(0,(iw*fitScale-w)/2));
+  y=clamp(y,Math.max(0,(ih*fitScale-h)/2));
+  img.style.transform='translate3d('+x+'px,'+y+'px,0) scale('+z+')';
+  frame.toggleAttribute('data-magnified14',z>1);
+  fit.textContent=Math.round(z*100)+'%';
+  fit.setAttribute('aria-label',fit.textContent+T(', reset zoom (0)','，重置缩放（0）'));
+  minus.setAttribute('aria-disabled',String(z<=1));plus.setAttribute('aria-disabled',String(z>=max))
+ }
+ function zoom(target,cx=0,cy=0){
+  if(!img)return;
+  const next=Math.max(1,Math.min(max,target));
+  x=cx+(x-cx)*next/z;y=cy+(y-cy)*next/z;z=next;draw()
+ }
+ minus.onclick=()=>zoom(z-.5);plus.onclick=()=>zoom(z+.5);fit.onclick=()=>zoom(1);
+ function refresh14(){
+  pointers.clear();start=pinch=lastTap=null;x=y=0;z=1;
+  img=frame.querySelector('img');tools.hidden=!img;
+  dialog.classList.toggle('still14',!!img);
+  frame.removeAttribute('data-magnified14');
+  const anchor=$('#getFile');
+  anchor.setAttribute('aria-label',anchor.hasAttribute('download')?T('Download','下载文件'):T('Open file in a new tab','在新标签页打开文件'));
+  if(!img){delete frame.dataset.image14;return}
+  const url=queue[pos]?.url||'';
+  frame.dataset.image14=/\.svg$/i.test(url)?'shape':/\.png$/i.test(url)?'figure':'photo';
+  img.draggable=false;
+  if(!img.complete)img.addEventListener('load',draw,{once:true});
+  draw()
+ }
+ new MutationObserver(refresh14).observe(frame,{childList:true});
+ if(window.ResizeObserver)new ResizeObserver(()=>{if(img)draw()}).observe(frame);
+ else window.addEventListener('resize',draw);
+ // Arrow navigation and Escape belong to the original viewer.
+ dialog.addEventListener('keydown',e=>{
+  if(!img||!dialog.open||e.ctrlKey||e.metaKey||e.altKey||e.isComposing)return;
+  const b=e.key==='+'||e.key==='='?plus:e.key==='-'?minus:e.key==='0'?fit:null;
+  if(b){e.preventDefault();b.click()}
+ });
+ const at=e=>({x:e.clientX,y:e.clientY});
+ function pair(){
+  const [a,b]=pointers.values(),r=frame.getBoundingClientRect();
+  return {x:(a.x+b.x)/2-r.left-r.width/2,y:(a.y+b.y)/2-r.top-r.height/2,d:Math.max(1,Math.hypot(a.x-b.x,a.y-b.y))}
+ }
+ frame.addEventListener('pointerdown',e=>{
+  if(!img||e.button!==0||pointers.size>=2)return;
+  frame.setPointerCapture(e.pointerId);pointers.set(e.pointerId,at(e));
+  if(pointers.size===1)start={...at(e),left:x,top:y};
+  else {pinch=pair();lastTap=start=null}
+ });
+ frame.addEventListener('pointermove',e=>{
+  if(!img||!pointers.has(e.pointerId))return;
+  pointers.set(e.pointerId,at(e));
+  if(pinch&&pointers.size===2){
+   const p=pair();
+   x+=p.x-pinch.x;y+=p.y-pinch.y;
+   zoom(z*p.d/pinch.d,p.x,p.y);pinch=p
+  }else if(start&&z>1){
+   x=start.left+e.clientX-start.x;y=start.top+e.clientY-start.y;draw()
+  }
+ });
+ function end(e){
+  if(!pointers.delete(e.pointerId)||!img)return;
+  const down=start;
+  start=pinch=null;
+  if(pointers.size){
+   start={...pointers.values().next().value,left:x,top:y,continuation:true};return
+  }
+  if(!down||down.continuation||e.type!=='pointerup')return;
+  const dx=e.clientX-down.x,dy=e.clientY-down.y;
+  if(z===1&&queue.length>1&&Math.abs(dx)>Math.max(38,frame.clientWidth*.1)&&Math.abs(dx)>Math.abs(dy)*1.7){
+   advance(dx<0?1:-1);return
+  }
+  if(Math.hypot(dx,dy)>8){lastTap=null;return}
+  const r=frame.getBoundingClientRect(),now=performance.now();
+  if(e.pointerType!=='mouse'&&(!lastTap||now-lastTap.t>330||Math.hypot(lastTap.x-e.clientX,lastTap.y-e.clientY)>26)){
+   lastTap={...at(e),t:now};return
+  }
+  if(e.pointerType==='mouse'&&lastTap&&now-lastTap.t<310){lastTap=null;return}
+  lastTap=e.pointerType==='mouse'?{...at(e),t:now}:null;
+  zoom(z>1?1:2,e.clientX-r.left-r.width/2,e.clientY-r.top-r.height/2)
+ }
+ for(const type of ['pointerup','pointercancel','lostpointercapture'])frame.addEventListener(type,end);
+})();
+
+;(()=>{
+ const b=$('#cite14'),src=$('#textRef14');let timer;
+ b.onclick=async()=>{
+  clearTimeout(timer);
+  try{
+   await navigator.clipboard.writeText(src.textContent);
+   b.textContent=T('Reference copied','已复制引用信息');
+   timer=setTimeout(()=>b.textContent=T('Copy reference','复制引用信息'),1900)
+  }catch{
+   src.hidden=!src.hidden;
+   b.textContent=src.hidden?T('Copy reference','复制引用信息'):T('Hide reference','收起引用信息');
+   if(!src.hidden){const r=document.createRange();r.selectNodeContents(src);const sel=getSelection();sel.removeAllRanges();sel.addRange(r)}
+  }
+ };
+ const query=$('#lookup');
+ query.addEventListener('keydown',e=>{if(e.key==='Enter'&&!e.isComposing&&matches.length){e.preventDefault();show(matches,page*12)}});
+ if(cn){$('#mNo').setAttribute('aria-label','当前序号');$('#copyLine14').setAttribute('aria-label','视图链接')}
+})();
+
 const menu=$('#navToggle'),nav=$('#primary13'),small=matchMedia('(max-width:950px)');
 function toggle13(open,restore=false){
  nav.classList.toggle('opened',open);
@@ -4879,12 +5692,13 @@ $('#lang').onclick=()=>{
  const at=innerHeight*.35;
  const anchor=$$('main>section,#heroAtlas,#story11,#tac12,#fieldwork,#sheet7').filter(s=>{const b=s.getBoundingClientRect();return b.top<at&&b.bottom>at}).at(-1);
  u.hash=scrollY<75?'':anchor?'#'+anchor.id:'';
- const state={url:u.href,id:active13('.print11','data-id'),step:active13('#steps11 button','data-index'),view:$('#camera11').getAttribute('aria-pressed'),scene:active13('[data-scene12]','data-scene12'),motion:!$('#overture12').classList.contains('still12'),protocol:active13('[data-protocol]','data-protocol'),loads:active13('[data-newton]','data-newton'),shape:$('#shapeQuery13').value,group:$$('#geoGroups button').findIndex(b=>b.getAttribute('aria-pressed')==='true'),sheet:$('#viewPage13').value,filter,page,lookup:searchBox.value,how:active13('#fieldFilter10 button','data-mode'),sel:selected};
+ const state={url:u.href,id:active13('.print11','data-id'),step:active13('#steps11 button','data-index'),view:$('#camera11').getAttribute('aria-pressed'),scene:active13('[data-scene12]','data-scene12'),motion:!$('#overture12').classList.contains('still12'),protocol:active13('[data-protocol]','data-protocol'),loads:active13('[data-newton]','data-newton'),shape:$('#shapeQuery13').value,group:$$('#geoGroups button').findIndex(b=>b.getAttribute('aria-pressed')==='true'),sheet:$('#viewPage13').value,filter,page,lookup:searchBox.value,how:active13('#fieldFilter10 button','data-mode'),sel:selected,frame:lastFrame,series:$$('[data-series][aria-pressed="true"]').map(b=>b.dataset.series),depth:active13('[data-depthview]','data-depthview'),pair14:atlasState14.get(),shortNotes:$('#rows14').classList.contains('short14'),shortShapes:$('#scans').classList.contains('short14'),sorted:$('#sortGain14').getAttribute('aria-pressed')};
  try{sessionStorage.setItem(key,JSON.stringify(state))}catch{}
  location.href=u.href
 };
 let stored;
 try{stored=JSON.parse(sessionStorage.getItem(key));sessionStorage.removeItem(key)}catch{}
+if(stored?.url!==location.href)atlasState14.init();
 if(stored?.url===location.href){
  const s=stored;
  const pick=(sel,attr,val)=>$$(sel).find(b=>b.getAttribute(attr)===val)?.click();
@@ -4893,11 +5707,16 @@ if(stored?.url===location.href){
  if(s.scene!=='0'||!s.motion)pick('[data-scene12]','data-scene12',s.scene);
  pick('[data-protocol]','data-protocol',s.protocol);pick('[data-newton]','data-newton',s.loads);
  pick('#fieldFilter10 button','data-mode',s.how);
- if(s.sel!==selected&&order.includes(s.sel))choose(s.sel);
+ if(order.includes(s.sel)&&s.frame>=0)choose(s.sel,s.frame);
+ pick('[data-depthview]','data-depthview',s.depth);
+ if(s.series?.length)for(const visible of [true,false])for(const b of $$('[data-series]'))if(s.series.includes(b.dataset.series)===visible&&(b.getAttribute('aria-pressed')==='true')!==visible)b.click();
+ if(s.sorted==='true')$('#sortGain14').click();
  if(s.shape){$('#shapeQuery13').value=s.shape;$('#shapeQuery13').dispatchEvent(new Event('input'))}
  if(s.group>0)$$('#geoGroups button')[s.group]?.click();
  if(s.sheet!=='1'){$('#viewPage13').value=s.sheet;$('#viewPage13').dispatchEvent(new Event('change'))}
  if(s.lookup||s.page||s.filter!=='all'){filter=s.filter;page=s.page;searchBox.value=s.lookup;grid()}
+ restoreGrids14(s.shortNotes,s.shortShapes);
+ atlasState14.apply(s.pair14);
  if(location.hash){const dest=document.getElementById(location.hash.slice(1));requestAnimationFrame(()=>dest?.scrollIntoView({block:'start',behavior:'instant'}))}
 }
 })();
