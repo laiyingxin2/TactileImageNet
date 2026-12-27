@@ -1,0 +1,28 @@
+UniVTAC reference demonstration clips
+Source: byml/UniVTAC, https://huggingface.co/datasets/byml/UniVTAC
+Revision: e1aee7b0c95543b535e0146b2de3ee1bc6ddaabd (isaac45)
+Attribution: UniVTAC authors and contributors. Dataset license: MIT.
+The eight reference clips use episode 5 for each task. Camera and marker
+frames are tiled and encoded for display at 24 frames/s. This is the
+presentation rate, not a measurement of simulation time. Each clip shows
+the reference task. Success rates are separately reported study results.
+
+MIT License
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
